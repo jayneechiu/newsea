@@ -1,262 +1,8 @@
 {
-  "updatedAt": "2026-11-27T21:58:27+00:00",
+  "updatedAt": "2026-11-29T21:17:59+00:00",
   "cards": [
     {
-      "id": "reddit-1y6qwmb",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ink",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL 67% of Americans play video games regularly and the average age of a gamer is 37",
-      "context": "It seems that the gaming world is a multigenerational affair, with boomers holding their own amid the younger crowd.",
-      "takeaways": [
-        "Boomers surprisingly rank high in gaming time, just behind Gen Alpha.",
-        "Mobile games significantly inflate the overall gaming statistics.",
-        "There's a curious double standard regarding time spent on gaming versus phone use."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "11.5K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1y6qwmb/til_67_of_americans_play_video_games_regularly/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "今天我了解到67%的美国人定期玩视频游戏，平均年龄为37岁",
-          "context": "看起来游戏世界是一个跨世代的盛宴，婴儿潮一代在年轻人中也占有一席之地。",
-          "takeaways": [
-            "婴儿潮一代在游戏时间上出乎意料地名列前茅，仅次于Z世代。",
-            "手机游戏显著提高了整体游戏统计数据。",
-            "人们在游戏与手机使用时间上的双重标准颇为有趣。"
-          ],
-          "trendLabel": "11.5K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y6kj8o",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ink",
-      "eyebrow": "r/AskReddit",
-      "headline": "Divorced people, what was the small, stupid argument that told you it was actually over?",
-      "context": "Sometimes, it's the small, seemingly trivial moments that reveal the cracks in a relationship long before the big breakup.",
-      "takeaways": [
-        "Counseling sessions can expose deep communication issues.",
-        "A simple comment can reveal underlying dissatisfaction.",
-        "Pets may become unexpected points of contention."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "6.6K upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1y6kj8o/divorced_people_what_was_the_small_stupid/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "离婚的人，是什么小争吵让你意识到其实已经结束了？",
-          "context": "有时候，似乎微不足道的瞬间会在大分手前揭露关系中的裂缝。",
-          "takeaways": [
-            "咨询会议可能暴露出深层的沟通问题。",
-            "简单的评论可以揭示潜在的不满。",
-            "宠物可能成为意想不到的争论点。"
-          ],
-          "trendLabel": "6.6K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y6nq2i",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "coral",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Before clicking on \"submit\", ALWAYS select all your text and copy it",
-      "context": "Ever lost a heartfelt message to the digital void? Here's a simple tip to keep your words safe before hitting send.",
-      "takeaways": [
-        "Always copy your text before submitting to avoid losing it.",
-        "Consider drafting in an offline document for extra security.",
-        "Use clipboard history features to safeguard your content."
-      ],
-      "topics": [
-        "lifeprotips"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "2.3K upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1y6nq2i/lpt_before_clicking_on_submit_always_select_all/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "生活小窍门：提交前请务必复制你的文本",
-          "context": "曾经有过心情文字消失在数字虚空的经历吗？在发送之前，这里有个简单的提示可以保护你的文字。",
-          "takeaways": [
-            "提交前务必复制你的文本，以免丢失。",
-            "考虑在离线文档中撰写，以增加安全性。",
-            "使用剪贴板历史功能保护你的内容。"
-          ],
-          "trendLabel": "2.3K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y6cz8q",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "violet",
-      "eyebrow": "r/Dallas",
-      "headline": "This is more beautiful than a burger with an ice cold Dr Pepper",
-      "context": "When a burger and Dr Pepper can't compete with the beauty of the open road, you know it’s a special day.",
-      "takeaways": [
-        "Dr Pepper ads are getting increasingly over the top.",
-        "Many are reminiscing about the joy of driving without stress.",
-        "Traffic can quickly ruin the bliss of a peaceful drive."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "1.5K upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1y6cz8q/this_is_more_beautiful_than_a_burger_with_an_ice/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "这比汉堡配冰镇德克士可乐更美",
-          "context": "当汉堡和德克士可乐无法与开阔的公路之美竞争时，你就知道今天特别。",
-          "takeaways": [
-            "德克士可乐的广告越来越夸张了。",
-            "很多人怀念无压力驾驶的乐趣。",
-            "交通拥堵会迅速破坏平静驾驶的快乐。"
-          ],
-          "trendLabel": "1.5K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y70hlo",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "coral",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL a man in the UK suffered from chronic pain, had no bowel movements, and was \"continually vomiting\" after a 2020 surgery. A doctor later discovered the patient's small intestine had been connected back into his stomach, creating a deadly circular digestive system.",
-      "context": "A surgical mishap led to a man living with a deadly digestive loop—cautionary tales in the operating room are often more than just stories.",
-      "takeaways": [
-        "Surgeons are expected to avoid serious mistakes, but errors can happen even in meticulous procedures.",
-        "Doctors often celebrate when normal bowel function resumes post-surgery, indicating successful reconnections."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "10.2K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1y70hlo/til_a_man_in_the_uk_suffered_from_chronic_pain/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "今天我知道：英国一名男子在2020年手术后遭受慢性疼痛，肠道错误连接导致致命循环消化系统。",
-          "context": "一次外科失误让一名男子生活在致命的消化循环中——手术室中的警示故事往往不止是故事。",
-          "takeaways": [
-            "外科医生被期望避免严重错误，但即使在细致的手术中也可能发生失误。",
-            "医生通常会庆祝手术后正常的肠道功能恢复，表明连接成功。"
-          ],
-          "trendLabel": "10.2K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y6t7m5",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "coral",
-      "eyebrow": "r/AskReddit",
-      "headline": "Hospital and emergency room workers what’s a common household item you refuse to keep in your own home because of what you’ve seen at work?",
-      "context": "Hospital workers share the household items they've sworn off after witnessing too many accidents at work—what's on their no-go list?",
-      "takeaways": [
-        "Many refuse to own motorcycles, trampolines, or anything cone-shaped due to safety concerns.",
-        "Strict household rules often include mandatory swimming lessons and seatbelt use."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "2.1K upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1y6t7m5/hospital_and_emergency_room_workers_whats_a/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "医院和急诊室工作人员：由于在工作中看到的事情，你们拒绝在家中保留的常见家居用品是什么？",
-          "context": "医院工作人员分享了他们在工作中目睹过太多事故后发誓不再拥有的家居用品——他们的禁忌清单是什么？",
-          "takeaways": [
-            "许多人因安全考虑而拒绝拥有摩托车、蹦床或任何锥形物品。",
-            "严格的家庭规则通常包括强制游泳课程和使用安全带。"
-          ],
-          "trendLabel": "2.1K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y70f5g",
+      "id": "reddit-1y8djzi",
       "lane": [
         "for-you",
         "everyone",
@@ -264,99 +10,13 @@
       ],
       "cardType": "community-insight",
       "theme": "lime",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT Thinking about getting a pet for the holidays? Foster first. A shelter animal gets a home for the holidays, and you find out if your family is really ready. You might even find a new best friend in the process",
-      "context": "Thinking about a holiday pet? Try fostering first—it's like pet-sitting with bonus benefits, minus the commitment of a lifetime.",
-      "takeaways": [
-        "Fostering helps find the right pet without long-term commitment.",
-        "Some shelters cover food and vet expenses, but not all.",
-        "Fostering can lead to unexpected adoptions, as many fall in love."
-      ],
-      "topics": [
-        "lifeprotips"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "425 upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1y70f5g/lpt_thinking_about_getting_a_pet_for_the_holidays/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "生活小贴士：考虑在假期养宠物？先尝试寄养。",
-          "context": "考虑在假期养宠物？先尝试寄养——这就像宠物看护，有额外的好处，但没有终身承诺。",
-          "takeaways": [
-            "寄养有助于在不长期承诺的情况下找到合适的宠物。",
-            "一些收容所会提供食品和兽医费用，但并非所有。",
-            "寄养可能导致意外收养，因为很多人会爱上这些动物。"
-          ],
-          "trendLabel": "425 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y6haq5",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "lime",
-      "eyebrow": "r/Dallas",
-      "headline": "How bout dem Cowboys!!!",
-      "context": "The Cowboys once again demonstrated their knack for turning wins into losses at crucial moments—who could have predicted that?",
-      "takeaways": [
-        "The Cowboys have a history of disappointing performances in crucial games.",
-        "Fans anticipated the loss, knowing the stakes were high.",
-        "The team's defense consistently fails to deliver when it matters most."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "975 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1y6haq5/how_bout_dem_cowboys/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "牛仔队怎么样！！！",
-          "context": "牛仔队再次展示了在关键时刻将胜利变为失利的能力——谁能预测到这一点？",
-          "takeaways": [
-            "牛仔队在关键比赛中的表现一直让人失望。",
-            "球迷们预料到会输，知道这场比赛至关重要。",
-            "球队的防守在关键时刻始终无法发挥作用。"
-          ],
-          "trendLabel": "975 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y6r1vm",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ink",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL that 3M made artificial turf. Its name, Tartan Track or Tartan Turf, is a reference to the company's Scotch Tape. 3M exited the business because the a) the patents expired and b) the material is so durable that there is little demand for replacement.",
-      "context": "Did you know 3M once made artificial turf? Turns out, their durable creations didn't need replacing, leading to their exit from the business.",
+      "headline": "TIL a Victorian collector's friend thought he was too irresponsible to care for a real cat, so he gifted him a life-sized wooden one instead. The collector loved it so much that he kept it beside his fireplace and replaced its whiskers every single year.",
+      "context": "A Victorian collector's wooden cat was a purrfect gift, but it raises questions about his actual cat care skills.",
       "takeaways": [
-        "3M's Tartan products were considered groundbreaking in the 1960s.",
-        "The name 'Tartan Bahn' is still used for rubber running tracks in Germany.",
-        "3M is known for its over-engineered materials in various applications."
+        "Keeping a wooden cat by the fireplace might suggest his friend had a point.",
+        "The charm of a carved kitty has many wishing for their own.",
+        "It's amusing to think a Victorian could be deemed irresponsible for a cat."
       ],
       "topics": [
         "todayilearned"
@@ -368,67 +28,24 @@
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1y6r1vm/til_that_3m_made_artificial_turf_its_name_tartan/"
+          "url": "https://reddit.com/r/todayilearned/comments/1y8djzi/til_a_victorian_collectors_friend_thought_he_was/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我学到：3M制造了人造草坪，名为Tartan Track或Tartan Turf，源于该公司的胶带。",
-          "context": "你知道3M曾经制造人造草坪吗？结果是，他们耐用的产品不需要更换，导致他们退出了这个市场。",
+          "headline": "有人认为维多利亚时期的收藏家太不负责任，无法照顾真实的猫，因此送给他一只木制猫。",
+          "context": "维多利亚时期收藏家的木制猫是完美的礼物，但这引发了他实际照顾猫的能力的质疑。",
           "takeaways": [
-            "3M的Tartan产品在1960年代被认为是突破性的。",
-            "‘Tartan Bahn’这个名称仍在德国用于橡胶跑道。",
-            "3M因其在各种应用中过度设计的材料而闻名。"
+            "在壁炉旁放一只木猫或许说明他的朋友说得没错。",
+            "雕刻的小猫魅力十足，许多人希望拥有一只。",
+            "想象一个维多利亚人被认为对猫不负责任，实在令人发笑。"
           ],
           "trendLabel": "6.4K 赞"
         }
       }
     },
     {
-      "id": "reddit-1y6vq6e",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "gold",
-      "eyebrow": "r/AskReddit",
-      "headline": "What is a subtle sign that someone is going to be a terrible partner once the honeymoon phase ends?",
-      "context": "Ever notice the warning signs lurking beneath the romance? Let's explore subtle clues that hint at a future partner from hell.",
-      "takeaways": [
-        "An inability to apologize may signal deeper issues in conflict resolution.",
-        "Grand gestures may distract from neglecting everyday acts of love.",
-        "How they handle disappointment can reveal their respect for your boundaries."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "600 upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1y6vq6e/what_is_a_subtle_sign_that_someone_is_going_to_be/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "什么是一个人在蜜月期结束后会成为糟糕伴侣的微妙迹象？",
-          "context": "你是否注意到浪漫背后潜藏的警告信号？让我们探讨一下未来糟糕伴侣的微妙线索。",
-          "takeaways": [
-            "无法道歉可能暗示解决冲突时存在更深层次的问题。",
-            "华丽的举动可能掩盖了日常爱的忽视。",
-            "他们如何处理失望可以揭示他们对你界限的尊重。"
-          ],
-          "trendLabel": "600 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y6vgeh",
+      "id": "reddit-1y8dqp7",
       "lane": [
         "for-you",
         "everyone",
@@ -436,13 +53,56 @@
       ],
       "cardType": "community-insight",
       "theme": "ink",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Descale your coffee maker and kettle monthly with plain white vinegar to keep them heating fast and quiet",
-      "context": "Descale your coffee maker and kettle monthly with vinegar, unless you enjoy waiting for your coffee and listening to a symphony of gurgles.",
+      "eyebrow": "r/AskReddit",
+      "headline": "Millennials, which career looked rock-solid when you picked it in your 20s but turned out to be anything but?",
+      "context": "Turns out some career paths that seemed foolproof in our 20s were more like an elaborate game of musical chairs.",
       "takeaways": [
-        "Citric acid is a vinegar alternative for sensitive coffee makers.",
-        "Water hardness affects how often you need to descale.",
-        "Always check manufacturer instructions to avoid damaging your machine."
+        "Many careers, like scientific research and academia, face job instability despite their perceived reliability.",
+        "Education roles can feel like a survival game with job security always at stake.",
+        "Fields like journalism have drastically changed, making once viable paths much less secure."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1.7K upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1y8dqp7/millennials_which_career_looked_rocksolid_when/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "千禧一代，哪种职业在你20岁时看起来坚如磐石，但结果却并非如此？",
+          "context": "原来一些在我们20岁时看似无懈可击的职业，实际上更像是一场精心设计的音乐椅游戏。",
+          "takeaways": [
+            "许多职业，如科学研究和学术，尽管看似可靠，但面临着职位不稳定的问题。",
+            "教育行业的工作安全感常常像一场生存游戏。",
+            "像新闻行业这样的领域发生了巨大的变化，使得曾经可行的职业道路变得不那么稳固。"
+          ],
+          "trendLabel": "1.7K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1y8bpcu",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: Stop explaining yourself to people who are committed to misunderstanding you.",
+      "context": "Ever feel like you're explaining your life choices to a brick wall? Maybe it's time to stop trying so hard.",
+      "takeaways": [
+        "You can't convince someone who is determined to misunderstand you.",
+        "The JADE technique suggests not justifying yourself to high conflict individuals.",
+        "Agreeing to disagree can be a valuable de-escalation tool."
       ],
       "topics": [
         "lifeprotips"
@@ -450,28 +110,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "162 upvotes",
+      "trendLabel": "1.4K upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1y6vgeh/lpt_descale_your_coffee_maker_and_kettle_monthly/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1y8bpcu/lpt_stop_explaining_yourself_to_people_who_are/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "生活小窍门：每月用白醋除垢咖啡机和水壶，以保持加热迅速和安静",
-          "context": "每月用醋除垢咖啡机和水壶，除非你喜欢等待咖啡和听到咕噜声的交响乐。",
+          "headline": "生活小贴士：停止向决意误解你的人解释自己。",
+          "context": "有没有觉得自己在向一堵墙解释人生选择？也许是时候停止这种努力了。",
           "takeaways": [
-            "对于敏感的咖啡机，柠檬酸是醋的替代品。",
-            "水的硬度影响你多久需要除垢一次。",
-            "始终检查制造商说明，以避免损坏机器。"
+            "你无法说服那些决意误解你的人。",
+            "JADE技术建议不要向高冲突的人辩解。",
+            "同意不同意可以是一个宝贵的降温工具。"
           ],
-          "trendLabel": "162 赞"
+          "trendLabel": "1.4K 赞"
         }
       }
     },
     {
-      "id": "reddit-1y6lrkf",
+      "id": "reddit-1y8iotg",
       "lane": [
         "for-you",
         "everyone",
@@ -480,11 +140,12 @@
       "cardType": "local-trend",
       "theme": "gold",
       "eyebrow": "r/Dallas",
-      "headline": "Freedom Friday Post",
-      "context": "It's Freedom Friday, the one day a week when r/Dallas users can chat about anything—no topic too wild.",
+      "headline": "Final Boss of Dallas Traffic",
+      "context": "Is it a truck or a climbing challenge? Discover how some drivers tackle the heights of Dallas traffic with style.",
       "takeaways": [
-        "Muscle Cleaning Services offers owner-operated cleaning across Dallas with high customer ratings.",
-        "Users share their thoughts on various news events and personal updates."
+        "Small drivers make for entertaining entrances into massive trucks.",
+        "Many find oversized trucks unnecessary and even dangerous.",
+        "Creative parking strategies are required for these behemoths."
       ],
       "topics": [
         "dallas"
@@ -492,22 +153,324 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "3 upvotes",
+      "trendLabel": "540 upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1y6lrkf/freedom_friday_post/"
+          "url": "https://reddit.com/r/Dallas/comments/1y8iotg/final_boss_of_dallas_traffic/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "自由星期五帖子",
-          "context": "欢迎来到自由星期五帖子，这是r/Dallas用户讨论任何话题的地方，毫无禁忌。",
+          "headline": "达拉斯交通的最终Boss",
+          "context": "这是一辆卡车还是一项攀爬挑战？看看一些司机如何以风格应对达拉斯的交通高度。",
           "takeaways": [
-            "Muscle Cleaning Services提供全方位的清洁服务，客户评分很高。",
-            "用户分享对各类新闻事件和个人更新的看法。"
+            "小个子司机爬进巨型卡车的过程很有趣。",
+            "许多人认为超大卡车不必要，甚至危险。",
+            "这些巨型车需要创造性的停车策略。"
           ],
-          "trendLabel": "3 赞"
+          "trendLabel": "540 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1y8iify",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "lime",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL that unlike gentlemen who satisfied honor by firing into the sky, future President Andrew Jackson wrote an 1819 dueling guide telling a friend to hold his fire until he could shoot his opponent through the brain, ending with a pledge that if his own pistol fired, he would kill his opponent.",
+      "context": "Andrew Jackson had a unique take on dueling etiquette, preferring precision over chivalry, which apparently didn't make him a better person.",
+      "takeaways": [
+        "Jackson's duel with Dickinson showcased his willingness to take extreme measures for victory.",
+        "Comments suggest Jackson's character was questionable despite his dueling prowess.",
+        "One commenter humorously referenced a quote from 'Firefly' about mercy and goodness."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "4K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1y8iify/til_that_unlike_gentlemen_who_satisfied_honor_by/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天我了解到，与那些通过向天空开火来满足荣誉的绅士不同，未来总统安德鲁·杰克逊在1819年写了一本决斗指南，告诉朋友在他能射中对方的大脑之前不要开火，并承诺如果他的手枪开火，他就会杀死对手。",
+          "context": "安德鲁·杰克逊对决斗礼仪有独特见解，偏好精准而非骑士精神，这显然并没有让他成为更好的人。",
+          "takeaways": [
+            "杰克逊与迪金森的决斗展示了他为了胜利愿意采取极端措施。",
+            "评论表明，尽管杰克逊在决斗方面技艺高超，但他的人品可疑。",
+            "有评论者幽默地提到《火飞》中的一句话，关于仁慈和伟大的定义。"
+          ],
+          "trendLabel": "4K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1y8hdw6",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "coral",
+      "eyebrow": "r/AskReddit",
+      "headline": "To those who had to stop taking glp-1 medications, why’d you stop and have you kept the weight off since?",
+      "context": "When the insurance card runs out, so does the weight loss magic for many GLP-1 users, as reality sets back in.",
+      "takeaways": [
+        "Insurance issues often force users to stop GLP-1 medications.",
+        "Many struggle to maintain weight loss after discontinuation.",
+        "Health complications can lead to stopping the medication abruptly."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1.4K upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1y8hdw6/to_those_who_had_to_stop_taking_glp1_medications/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "那些不得不停止使用GLP-1药物的人，为什么停止的？你们保持住体重了吗？",
+          "context": "当保险卡失效时，许多GLP-1用户的减肥魔法也随之消失，现实重新回归。",
+          "takeaways": [
+            "保险问题常常迫使用户停止使用GLP-1药物。",
+            "很多人停止后难以保持减重效果。",
+            "健康问题可能导致突然停止使用药物。"
+          ],
+          "trendLabel": "1.4K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1y8e3sw",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ocean",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: Always check the hotel's own website right before booking on a travel site",
+      "context": "Before clicking pay, check the hotel's site; you might score a better deal or free perks and avoid third-party headaches.",
+      "takeaways": [
+        "Direct hotel bookings can offer better deals and easier support.",
+        "Polite inquiries to the front desk may reveal special offers.",
+        "Not all hotel websites are user-friendly or cheaper."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "210 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1y8e3sw/lpt_always_check_the_hotels_own_website_right/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "生活小贴士：在旅行网站预订前始终检查酒店的官方网站",
+          "context": "在点击支付之前，查看酒店的网站；你可能会获得更好的优惠或免费服务，避免第三方的麻烦。",
+          "takeaways": [
+            "直接预订酒店可能提供更好的优惠和更便捷的支持。",
+            "礼貌地询问前台可能会发现特殊优惠。",
+            "并非所有酒店网站都友好或更便宜。"
+          ],
+          "trendLabel": "210 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1y8l1in",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "lime",
+      "eyebrow": "r/Dallas",
+      "headline": "NTTA keeps taking $40 out of my account when it doesn't need to.  What is the logic that determines when and why they do this?",
+      "context": "Ever wonder why NTTA keeps siphoning $40 from your account? Spoiler: it's not always logical.",
+      "takeaways": [
+        "Replenishment should only occur when your balance falls to $10 or below.",
+        "You can adjust the replenishment amount on the NTTA website.",
+        "Consider avoiding toll roads if the charges are too high."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "29 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1y8l1in/ntta_keeps_taking_40_out_of_my_account_when_it/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "NTTA在不需要时为何不断从我的账户中扣除40美元？",
+          "context": "你是否想知道为何NTTA不停地从你的账户中提取40美元？剧透：这并不总是合乎逻辑。",
+          "takeaways": [
+            "当你的余额降到10美元或以下时，才应该补充资金。",
+            "你可以在NTTA网站上调整补充金额。",
+            "如果收费过高，考虑避免使用收费道路。"
+          ],
+          "trendLabel": "29 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1y8ir0s",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "coral",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL the corner of the JCPenney at Pheasant Lane Mall in New Hampshire was cut off and re-bricked because it crossed into Massachusetts. As a result, the mall's stores do not have to charge Massachusetts sales tax.",
+      "context": "In a tax showdown, a JCPenney in New Hampshire gets a corner makeover to dodge Massachusetts sales tax—mall politics at its finest.",
+      "takeaways": [
+        "The mall's layout cleverly avoids Massachusetts sales tax.",
+        "Local lore about tax battles adds to the mall's charm.",
+        "Increased foot traffic likely benefits the mall's businesses."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1.9K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1y8ir0s/til_the_corner_of_the_jcpenney_at_pheasant_lane/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "TIL新罕布什尔州Pheasant Lane Mall的JCPenney角落被切除并重砖，因为它跨越了马萨诸塞州。",
+          "context": "在一场税收对峙中，新罕布什尔州的JCPenney为了避开马萨诸塞州的销售税进行了角落改造——购物中心政治的最佳体现。",
+          "takeaways": [
+            "购物中心的布局巧妙地避免了马萨诸塞州的销售税。",
+            "关于税收斗争的地方传说增添了购物中心的魅力。",
+            "增加的客流量可能使购物中心的商家受益。"
+          ],
+          "trendLabel": "1.9K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1y8jpre",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "violet",
+      "eyebrow": "r/AskReddit",
+      "headline": "Gamers who aren’t playing GTA6 or the OOT remake, what are you playing instead?",
+      "context": "While some await the next big release, others find themselves lost in their Steam libraries and modded adventures.",
+      "takeaways": [
+        "Many gamers are experiencing analysis paralysis while browsing their game libraries.",
+        "Baldur's Gate 3 is a popular choice, especially with mods.",
+        "Classic MMORPGs like WoW and RuneScape remain beloved alternatives."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1.1K upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1y8jpre/gamers_who_arent_playing_gta6_or_the_oot_remake/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "不玩GTA6或OOT重制版的玩家，你们在玩什么？",
+          "context": "当一些人期待下一个大作时，其他人却在Steam库和改版冒险中迷失了自己。",
+          "takeaways": [
+            "许多玩家在浏览游戏库时感到选择困难。",
+            "《博德之门3》尤其受欢迎，特别是与各种mod一起。",
+            "经典的MMORPG如《魔兽世界》和《RuneScape》依然是受欢迎的替代选择。"
+          ],
+          "trendLabel": "1.1K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1y8hfis",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "coral",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT Allowing yourself a little indiscipline will make being disciplined more palatable.",
+      "context": "Sometimes a slice of pizza is the secret ingredient to sticking with your healthy meal plan—who knew discipline could have a cheat day?",
+      "takeaways": [
+        "An all-or-nothing approach often leads to quitting; moderation is key.",
+        "Consistency in treating yourself makes discipline feel more rewarding.",
+        "Plan regular indulgences to keep your goals enjoyable."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "109 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1y8hfis/lpt_allowing_yourself_a_little_indiscipline_will/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "LPT：偶尔放纵自己会让自律变得更加愉快。",
+          "context": "有时候，一片披萨是坚持健康饮食计划的秘诀——谁知道自律也可以有放纵的一天？",
+          "takeaways": [
+            "全有或全无的方式常常导致放弃；适度是关键。",
+            "定期放纵自己会让自律感觉更有回报。",
+            "计划定期的放纵使目标变得更有趣。"
+          ],
+          "trendLabel": "109 赞"
         }
       }
     }
