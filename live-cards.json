@@ -1,51 +1,8 @@
 {
-  "updatedAt": "2026-11-29T21:17:59+00:00",
+  "updatedAt": "2026-12-02T11:48:49+00:00",
   "cards": [
     {
-      "id": "reddit-1y8djzi",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "lime",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL a Victorian collector's friend thought he was too irresponsible to care for a real cat, so he gifted him a life-sized wooden one instead. The collector loved it so much that he kept it beside his fireplace and replaced its whiskers every single year.",
-      "context": "A Victorian collector's wooden cat was a purrfect gift, but it raises questions about his actual cat care skills.",
-      "takeaways": [
-        "Keeping a wooden cat by the fireplace might suggest his friend had a point.",
-        "The charm of a carved kitty has many wishing for their own.",
-        "It's amusing to think a Victorian could be deemed irresponsible for a cat."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "6.4K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1y8djzi/til_a_victorian_collectors_friend_thought_he_was/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "有人认为维多利亚时期的收藏家太不负责任，无法照顾真实的猫，因此送给他一只木制猫。",
-          "context": "维多利亚时期收藏家的木制猫是完美的礼物，但这引发了他实际照顾猫的能力的质疑。",
-          "takeaways": [
-            "在壁炉旁放一只木猫或许说明他的朋友说得没错。",
-            "雕刻的小猫魅力十足，许多人希望拥有一只。",
-            "想象一个维多利亚人被认为对猫不负责任，实在令人发笑。"
-          ],
-          "trendLabel": "6.4K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y8dqp7",
+      "id": "reddit-1yait8j",
       "lane": [
         "for-you",
         "everyone",
@@ -53,142 +10,13 @@
       ],
       "cardType": "community-insight",
       "theme": "ink",
-      "eyebrow": "r/AskReddit",
-      "headline": "Millennials, which career looked rock-solid when you picked it in your 20s but turned out to be anything but?",
-      "context": "Turns out some career paths that seemed foolproof in our 20s were more like an elaborate game of musical chairs.",
-      "takeaways": [
-        "Many careers, like scientific research and academia, face job instability despite their perceived reliability.",
-        "Education roles can feel like a survival game with job security always at stake.",
-        "Fields like journalism have drastically changed, making once viable paths much less secure."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "1.7K upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1y8dqp7/millennials_which_career_looked_rocksolid_when/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "千禧一代，哪种职业在你20岁时看起来坚如磐石，但结果却并非如此？",
-          "context": "原来一些在我们20岁时看似无懈可击的职业，实际上更像是一场精心设计的音乐椅游戏。",
-          "takeaways": [
-            "许多职业，如科学研究和学术，尽管看似可靠，但面临着职位不稳定的问题。",
-            "教育行业的工作安全感常常像一场生存游戏。",
-            "像新闻行业这样的领域发生了巨大的变化，使得曾经可行的职业道路变得不那么稳固。"
-          ],
-          "trendLabel": "1.7K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y8bpcu",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "gold",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Stop explaining yourself to people who are committed to misunderstanding you.",
-      "context": "Ever feel like you're explaining your life choices to a brick wall? Maybe it's time to stop trying so hard.",
-      "takeaways": [
-        "You can't convince someone who is determined to misunderstand you.",
-        "The JADE technique suggests not justifying yourself to high conflict individuals.",
-        "Agreeing to disagree can be a valuable de-escalation tool."
-      ],
-      "topics": [
-        "lifeprotips"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "1.4K upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1y8bpcu/lpt_stop_explaining_yourself_to_people_who_are/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "生活小贴士：停止向决意误解你的人解释自己。",
-          "context": "有没有觉得自己在向一堵墙解释人生选择？也许是时候停止这种努力了。",
-          "takeaways": [
-            "你无法说服那些决意误解你的人。",
-            "JADE技术建议不要向高冲突的人辩解。",
-            "同意不同意可以是一个宝贵的降温工具。"
-          ],
-          "trendLabel": "1.4K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y8iotg",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "gold",
-      "eyebrow": "r/Dallas",
-      "headline": "Final Boss of Dallas Traffic",
-      "context": "Is it a truck or a climbing challenge? Discover how some drivers tackle the heights of Dallas traffic with style.",
-      "takeaways": [
-        "Small drivers make for entertaining entrances into massive trucks.",
-        "Many find oversized trucks unnecessary and even dangerous.",
-        "Creative parking strategies are required for these behemoths."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "540 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1y8iotg/final_boss_of_dallas_traffic/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "达拉斯交通的最终Boss",
-          "context": "这是一辆卡车还是一项攀爬挑战？看看一些司机如何以风格应对达拉斯的交通高度。",
-          "takeaways": [
-            "小个子司机爬进巨型卡车的过程很有趣。",
-            "许多人认为超大卡车不必要，甚至危险。",
-            "这些巨型车需要创造性的停车策略。"
-          ],
-          "trendLabel": "540 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y8iify",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "lime",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL that unlike gentlemen who satisfied honor by firing into the sky, future President Andrew Jackson wrote an 1819 dueling guide telling a friend to hold his fire until he could shoot his opponent through the brain, ending with a pledge that if his own pistol fired, he would kill his opponent.",
-      "context": "Andrew Jackson had a unique take on dueling etiquette, preferring precision over chivalry, which apparently didn't make him a better person.",
+      "headline": "TIL about the \"Decisive Action Training Environment\", or DATE World, a fictional universe created by the US military to use in training its soldiers. Set in an alternate history of earth, its purpose is to ensure that \"real-world countries cannot be an adversarial country\".",
+      "context": "Ever wondered where soldiers train without upsetting real countries? Welcome to DATE World, where imaginary battles are the norm.",
       "takeaways": [
-        "Jackson's duel with Dickinson showcased his willingness to take extreme measures for victory.",
-        "Comments suggest Jackson's character was questionable despite his dueling prowess.",
-        "One commenter humorously referenced a quote from 'Firefly' about mercy and goodness."
+        "Tours in fictional countries like Atropia and Ariana are common among military personnel.",
+        "DATE World is utilized by NATO forces, not just the US military.",
+        "Many veterans enjoy playful references to their experiences in these imaginary war zones."
       ],
       "topics": [
         "todayilearned"
@@ -196,200 +24,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "4K upvotes",
+      "trendLabel": "6.8K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1y8iify/til_that_unlike_gentlemen_who_satisfied_honor_by/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yait8j/til_about_the_decisive_action_training/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我了解到，与那些通过向天空开火来满足荣誉的绅士不同，未来总统安德鲁·杰克逊在1819年写了一本决斗指南，告诉朋友在他能射中对方的大脑之前不要开火，并承诺如果他的手枪开火，他就会杀死对手。",
-          "context": "安德鲁·杰克逊对决斗礼仪有独特见解，偏好精准而非骑士精神，这显然并没有让他成为更好的人。",
+          "headline": "今天我了解到“决定性行动训练环境”，或称DATE世界，这是美军为训练士兵而创造的虚构宇宙。",
+          "context": "你有没有想过士兵们在哪里训练而不冒犯真实国家？欢迎来到DATE世界，虚构战斗成为常态。",
           "takeaways": [
-            "杰克逊与迪金森的决斗展示了他为了胜利愿意采取极端措施。",
-            "评论表明，尽管杰克逊在决斗方面技艺高超，但他的人品可疑。",
-            "有评论者幽默地提到《火飞》中的一句话，关于仁慈和伟大的定义。"
+            "在阿特罗比亚和阿里亚纳等虚构国家进行训练对军人来说很常见。",
+            "DATE世界不仅被美国军队使用，北约部队也在使用。",
+            "许多退伍军人喜欢调侃他们在这些虚构战区的经历。"
           ],
-          "trendLabel": "4K 赞"
+          "trendLabel": "6.8K 赞"
         }
       }
     },
     {
-      "id": "reddit-1y8hdw6",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "coral",
-      "eyebrow": "r/AskReddit",
-      "headline": "To those who had to stop taking glp-1 medications, why’d you stop and have you kept the weight off since?",
-      "context": "When the insurance card runs out, so does the weight loss magic for many GLP-1 users, as reality sets back in.",
-      "takeaways": [
-        "Insurance issues often force users to stop GLP-1 medications.",
-        "Many struggle to maintain weight loss after discontinuation.",
-        "Health complications can lead to stopping the medication abruptly."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "1.4K upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1y8hdw6/to_those_who_had_to_stop_taking_glp1_medications/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "那些不得不停止使用GLP-1药物的人，为什么停止的？你们保持住体重了吗？",
-          "context": "当保险卡失效时，许多GLP-1用户的减肥魔法也随之消失，现实重新回归。",
-          "takeaways": [
-            "保险问题常常迫使用户停止使用GLP-1药物。",
-            "很多人停止后难以保持减重效果。",
-            "健康问题可能导致突然停止使用药物。"
-          ],
-          "trendLabel": "1.4K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y8e3sw",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ocean",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Always check the hotel's own website right before booking on a travel site",
-      "context": "Before clicking pay, check the hotel's site; you might score a better deal or free perks and avoid third-party headaches.",
-      "takeaways": [
-        "Direct hotel bookings can offer better deals and easier support.",
-        "Polite inquiries to the front desk may reveal special offers.",
-        "Not all hotel websites are user-friendly or cheaper."
-      ],
-      "topics": [
-        "lifeprotips"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "210 upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1y8e3sw/lpt_always_check_the_hotels_own_website_right/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "生活小贴士：在旅行网站预订前始终检查酒店的官方网站",
-          "context": "在点击支付之前，查看酒店的网站；你可能会获得更好的优惠或免费服务，避免第三方的麻烦。",
-          "takeaways": [
-            "直接预订酒店可能提供更好的优惠和更便捷的支持。",
-            "礼貌地询问前台可能会发现特殊优惠。",
-            "并非所有酒店网站都友好或更便宜。"
-          ],
-          "trendLabel": "210 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y8l1in",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "lime",
-      "eyebrow": "r/Dallas",
-      "headline": "NTTA keeps taking $40 out of my account when it doesn't need to.  What is the logic that determines when and why they do this?",
-      "context": "Ever wonder why NTTA keeps siphoning $40 from your account? Spoiler: it's not always logical.",
-      "takeaways": [
-        "Replenishment should only occur when your balance falls to $10 or below.",
-        "You can adjust the replenishment amount on the NTTA website.",
-        "Consider avoiding toll roads if the charges are too high."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "29 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1y8l1in/ntta_keeps_taking_40_out_of_my_account_when_it/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "NTTA在不需要时为何不断从我的账户中扣除40美元？",
-          "context": "你是否想知道为何NTTA不停地从你的账户中提取40美元？剧透：这并不总是合乎逻辑。",
-          "takeaways": [
-            "当你的余额降到10美元或以下时，才应该补充资金。",
-            "你可以在NTTA网站上调整补充金额。",
-            "如果收费过高，考虑避免使用收费道路。"
-          ],
-          "trendLabel": "29 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y8ir0s",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "coral",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL the corner of the JCPenney at Pheasant Lane Mall in New Hampshire was cut off and re-bricked because it crossed into Massachusetts. As a result, the mall's stores do not have to charge Massachusetts sales tax.",
-      "context": "In a tax showdown, a JCPenney in New Hampshire gets a corner makeover to dodge Massachusetts sales tax—mall politics at its finest.",
-      "takeaways": [
-        "The mall's layout cleverly avoids Massachusetts sales tax.",
-        "Local lore about tax battles adds to the mall's charm.",
-        "Increased foot traffic likely benefits the mall's businesses."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "1.9K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1y8ir0s/til_the_corner_of_the_jcpenney_at_pheasant_lane/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "TIL新罕布什尔州Pheasant Lane Mall的JCPenney角落被切除并重砖，因为它跨越了马萨诸塞州。",
-          "context": "在一场税收对峙中，新罕布什尔州的JCPenney为了避开马萨诸塞州的销售税进行了角落改造——购物中心政治的最佳体现。",
-          "takeaways": [
-            "购物中心的布局巧妙地避免了马萨诸塞州的销售税。",
-            "关于税收斗争的地方传说增添了购物中心的魅力。",
-            "增加的客流量可能使购物中心的商家受益。"
-          ],
-          "trendLabel": "1.9K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1y8jpre",
+      "id": "reddit-1yacpmg",
       "lane": [
         "for-you",
         "everyone",
@@ -398,12 +54,12 @@
       "cardType": "community-insight",
       "theme": "violet",
       "eyebrow": "r/AskReddit",
-      "headline": "Gamers who aren’t playing GTA6 or the OOT remake, what are you playing instead?",
-      "context": "While some await the next big release, others find themselves lost in their Steam libraries and modded adventures.",
+      "headline": "What does a mid-life crisis in women look like? What have you personally seen or experienced?",
+      "context": "As women hit 40, mid-life crises can manifest in unexpected hobbies, pets, and lifestyle changes, often leaving everyone guessing.",
       "takeaways": [
-        "Many gamers are experiencing analysis paralysis while browsing their game libraries.",
-        "Baldur's Gate 3 is a popular choice, especially with mods.",
-        "Classic MMORPGs like WoW and RuneScape remain beloved alternatives."
+        "Adopting pets and changing cars are popular mid-life crisis choices.",
+        "Embracing new interests like native plants or spirituality can signal a shift in life priorities.",
+        "Physical changes like weightlifting and wardrobe updates also feature prominently."
       ],
       "topics": [
         "askreddit"
@@ -411,42 +67,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "1.1K upvotes",
+      "trendLabel": "1.8K upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1y8jpre/gamers_who_arent_playing_gta6_or_the_oot_remake/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yacpmg/what_does_a_midlife_crisis_in_women_look_like/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "不玩GTA6或OOT重制版的玩家，你们在玩什么？",
-          "context": "当一些人期待下一个大作时，其他人却在Steam库和改版冒险中迷失了自己。",
+          "headline": "女性的中年危机是什么样的？你亲自见过或经历过什么？",
+          "context": "当女性步入40岁，中年危机可能以意想不到的爱好、宠物和生活方式变化表现出来，常常让人感到困惑。",
           "takeaways": [
-            "许多玩家在浏览游戏库时感到选择困难。",
-            "《博德之门3》尤其受欢迎，特别是与各种mod一起。",
-            "经典的MMORPG如《魔兽世界》和《RuneScape》依然是受欢迎的替代选择。"
+            "收养宠物和换车是中年危机的热门选择。",
+            "对本土植物或灵性的新兴趣可以标志着生活重心的转变。",
+            "像举重和更新衣橱这样的身体变化也非常突出。"
           ],
-          "trendLabel": "1.1K 赞"
+          "trendLabel": "1.8K 赞"
         }
       }
     },
     {
-      "id": "reddit-1y8hfis",
+      "id": "reddit-1yar8p7",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "coral",
+      "theme": "lime",
       "eyebrow": "r/LifeProTips",
-      "headline": "LPT Allowing yourself a little indiscipline will make being disciplined more palatable.",
-      "context": "Sometimes a slice of pizza is the secret ingredient to sticking with your healthy meal plan—who knew discipline could have a cheat day?",
+      "headline": "LPT: Set up a Legacy Contact on your phone now, or your family may never get your photos and files if you die",
+      "context": "Think your family can access your digital treasures after you're gone? Think again—set up a legacy contact now, unless you want your secrets buried with you.",
       "takeaways": [
-        "An all-or-nothing approach often leads to quitting; moderation is key.",
-        "Consistency in treating yourself makes discipline feel more rewarding.",
-        "Plan regular indulgences to keep your goals enjoyable."
+        "Some prefer their digital secrets to remain hidden from family.",
+        "A humorous suggestion: have a friend destroy your devices if you pass away.",
+        "Memes might be the only digital inheritance worth sharing."
       ],
       "topics": [
         "lifeprotips"
@@ -454,23 +110,410 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "109 upvotes",
+      "trendLabel": "898 upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1y8hfis/lpt_allowing_yourself_a_little_indiscipline_will/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1yar8p7/lpt_set_up_a_legacy_contact_on_your_phone_now_or/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "LPT：偶尔放纵自己会让自律变得更加愉快。",
-          "context": "有时候，一片披萨是坚持健康饮食计划的秘诀——谁知道自律也可以有放纵的一天？",
+          "headline": "生活小窍门：现在就设置手机的遗产联系人，否则去世后家人可能无法获取你的照片和文件",
+          "context": "认为家人可以在你去世后访问你的数字宝藏？想错了——现在就设置遗产联系人，除非你想让秘密随你埋葬。",
           "takeaways": [
-            "全有或全无的方式常常导致放弃；适度是关键。",
-            "定期放纵自己会让自律感觉更有回报。",
-            "计划定期的放纵使目标变得更有趣。"
+            "有人更愿意让他们的数字秘密对家人保密。",
+            "一个幽默的建议：让朋友在你去世后销毁你的设备。",
+            "表情包可能是唯一值得分享的数字遗产。"
           ],
-          "trendLabel": "109 赞"
+          "trendLabel": "898 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ya3ssc",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "coral",
+      "eyebrow": "r/Dallas",
+      "headline": "Arlington 12/1/26",
+      "context": "In a world of data centers, some are still hoping for accountability and a brighter future amidst economic woes.",
+      "takeaways": [
+        "Data centers seem to be the only solution on the table.",
+        "There are calls for accountability regarding current events.",
+        "Concerns about economic and geopolitical issues remain prevalent."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "886 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1ya3ssc/arlington_12126/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "阿灵顿 12/1/26",
+          "context": "在数据中心的世界里，有人仍然希望在经济困境中实现问责和更光明的未来。",
+          "takeaways": [
+            "数据中心似乎是唯一的解决方案。",
+            "人们呼吁对当前事件进行问责。",
+            "对经济和地缘政治问题的担忧仍然普遍。"
+          ],
+          "trendLabel": "886 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yaki1q",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL that humans have harvested living sea sponges for thousands of years for bathing and cleaning because of their softness",
+      "context": "Humans have been using sea sponges for cleanliness since ancient times, but turns out, they're not the only 'sponges' we use.",
+      "takeaways": [
+        "Natural sponges can survive being turned into a slurry and still reassemble.",
+        "The 'natural sponges' sold in stores are actually a type of okra.",
+        "Loofahs, often mistaken for sponges, are vegetables."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "6.7K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yaki1q/til_that_humans_have_harvested_living_sea_sponges/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今日我学到: 人类数千年来一直收获活海绵用于洗浴和清洁，因为它们的柔软性",
+          "context": "人类自古以来就一直使用海绵来保持清洁，但实际上，我们使用的并不止这些“海绵”。",
+          "takeaways": [
+            "天然海绵可以在被制成浆液后存活并重新组合。",
+            "商店里出售的“天然海绵”实际上是一种秋葵。",
+            "丝瓜常被误认为是海绵，实际上它是蔬菜。"
+          ],
+          "trendLabel": "6.7K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yam204",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "lime",
+      "eyebrow": "r/AskReddit",
+      "headline": "What's a 10/10 life experience you must have at least once in your life?",
+      "context": "Ever wondered what experiences might just make life feel like a 10/10? Here are some gems from fellow Redditors.",
+      "takeaways": [
+        "Experience the night sky free from light pollution for a mesmerizing view.",
+        "Engage in a conversation that flows effortlessly until sunrise.",
+        "Feel the bliss of a perfect afternoon nap in the sun."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1K upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yam204/whats_a_1010_life_experience_you_must_have_at/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "你人生中必须至少体验一次的10分生活经历是什么？",
+          "context": "有没有想过哪些经历能让生活感觉像10分？这里是一些来自Reddit用户的珍贵分享。",
+          "takeaways": [
+            "在没有光污染的夜空下体验迷人的景色。",
+            "参与一场轻松愉快直到日出的谈话。",
+            "感受在阳光下完美午睡的幸福。"
+          ],
+          "trendLabel": "1K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yac2af",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ink",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: Before buying a couch for an apartment, measure its \"diagonal depth\" and your tightest doorway, not just the room. That number decides if it fits through.",
+      "context": "Measuring a couch's diagonal depth may save you from an awkward hallway standoff with your new sofa.",
+      "takeaways": [
+        "Check if the couch legs are removable for easier transport.",
+        "Couches may have different dimensions when moving in versus out.",
+        "Delivery techniques can be surprisingly impressive."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "832 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yac2af/lpt_before_buying_a_couch_for_an_apartment/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "生活小贴士：在购买沙发之前，测量其“对角深度”及最窄的门口。",
+          "context": "测量沙发的对角深度可以帮助你避免与新沙发在走廊的尴尬对峙。",
+          "takeaways": [
+            "检查沙发的腿是否可拆卸，以便更容易运输。",
+            "沙发进出时可能有不同的尺寸。",
+            "送货技巧令人印象深刻。"
+          ],
+          "trendLabel": "832 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yais0a",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "gold",
+      "eyebrow": "r/Dallas",
+      "headline": "Mavericks poised to build arena in downtown Dallas in $3.2B deal",
+      "context": "The Mavericks have pulled a plot twist, opting for a downtown arena instead of the originally planned Valley View site.",
+      "takeaways": [
+        "The Mavs' decision benefits both the team and city officials.",
+        "Staying downtown is a popular choice among fans.",
+        "Dallas appears to have negotiated a better deal than San Antonio."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "576 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1yais0a/mavericks_poised_to_build_arena_in_downtown/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "小牛队准备在达拉斯市中心以32亿美元的交易建造新竞技场",
+          "context": "小牛队选择在市中心建造竞技场，显然是一个出乎意料的转变。",
+          "takeaways": [
+            "小牛队的决定对球队和市政官员都有好处。",
+            "留在市中心受到球迷欢迎。",
+            "达拉斯似乎谈判得比圣安东尼奥更好。"
+          ],
+          "trendLabel": "576 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yamvun",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "lime",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL that the five foundations receiving Warren Buffett's charitable donations had received Berkshire Hathaway shares worth about $60 billion by June 2025, more than his entire net worth when he began his giving plan in 2006.",
+      "context": "Warren Buffett's charitable donations have surpassed his entire net worth from 2006, raising questions about the nature of philanthropy and wealth.",
+      "takeaways": [
+        "Buffett's generosity is impressive, yet some question the impact of his donations.",
+        "Connections to his children raise eyebrows about the foundations he supports.",
+        "Some believe he would have made a better president than many in office."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "3.7K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yamvun/til_that_the_five_foundations_receiving_warren/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "TIL沃伦·巴菲特的慈善捐赠到2025年已达到约600亿美元，超过他2006年开始捐赠计划时的全部净资产。",
+          "context": "沃伦·巴菲特的慈善捐赠超过了他2006年的全部净资产，引发了对慈善与财富本质的思考。",
+          "takeaways": [
+            "巴菲特的慷慨令人印象深刻，但有人质疑他捐赠的影响。",
+            "与他孩子的关系引发了人们对他支持的基金会的关注。",
+            "有人认为他会比许多在任总统更合适。"
+          ],
+          "trendLabel": "3.7K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yaouid",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ocean",
+      "eyebrow": "r/AskReddit",
+      "headline": "What is something that isn’t in the Bible, but people think is?",
+      "context": "Ever wondered what popular beliefs about the Bible are actually just folklore? You might be surprised at what people think is scripture.",
+      "takeaways": [
+        "The concept of hell as we know it today isn't in the Bible.",
+        "Lilith is only mentioned ambiguously and not as Adam's first wife.",
+        "Mary Magdalene is often wrongly labeled a prostitute."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "481 upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yaouid/what_is_something_that_isnt_in_the_bible_but/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "有什么东西不在圣经中，但人们却认为它在？",
+          "context": "你有没有想过，关于圣经的流行观念其实只是民间传说？你可能会惊讶于人们认为哪些是经文。",
+          "takeaways": [
+            "我们今天所知的地狱概念并不在圣经中。",
+            "莉莉丝只被模糊提及，并不是亚当的第一个妻子。",
+            "玛丽·玛达琳常常被错误地称为妓女。"
+          ],
+          "trendLabel": "481 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yacq1j",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "violet",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: Learning a new skill? Just do the thing. Do it over and over. You're overly cautious thinking you're going to mess it up and then you're going to screw it up anyway.",
+      "context": "If fear of messing up holds you back, just remember: even dull knives can lead to sharp skills with a bit of practice.",
+      "takeaways": [
+        "Practice makes perfect, but start with affordable materials to avoid costly mistakes.",
+        "Don't let the pursuit of perfection prevent you from making progress.",
+        "Learning hard skills gets easier the more you do it."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "494 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yacq1j/lpt_learning_a_new_skill_just_do_the_thing_do_it/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "LPT：学习新技能？就去做吧。",
+          "context": "如果担心出错让你止步，请记住：即使是钝刀也能通过练习磨出锋利的技能。",
+          "takeaways": [
+            "实践出真知，但从经济实惠的材料开始，以避免昂贵的错误。",
+            "不要让追求完美阻碍你的进步。",
+            "学习困难技能越多，变得越容易。"
+          ],
+          "trendLabel": "494 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yapzel",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL that the first practical hydrogen bomb (Castle Bravo) detonated with twice the expected explosive power, but not due to the reason they thought, causing far more destruction than expected. They thought that a reaction with Lithium-7 made extra fuel, but modern sims show that was wrong",
+      "context": "The Castle Bravo test taught us that sometimes, even nuclear science can miscalculate its own explosive potential—by a lot.",
+      "takeaways": [
+        "The exact cause of the explosion's excessive power remains uncertain due to deficiencies in earlier calculations.",
+        "Castle Bravo's impact reached beyond science, inspiring iconic cultural references like Godzilla.",
+        "The tragic fate of the Lucky Dragon fishing boat highlights the human cost of nuclear testing."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "2.1K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yapzel/til_that_the_first_practical_hydrogen_bomb_castle/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天我了解到，第一个实用的氢弹（城堡Bravo）引爆的威力是预期的两倍，但并不是由于他们认为的原因，造成了远超预期的破坏。",
+          "context": "城堡Bravo测试告诉我们，有时即使是核科学也可能大错特错，尤其是关于爆炸潜力的计算。",
+          "takeaways": [
+            "爆炸威力过大的确切原因仍然不确定，早期计算存在缺陷。",
+            "城堡Bravo的影响超越了科学，激发了像哥斯拉这样的文化象征。",
+            "幸运龙渔船的悲惨命运突显了核试验对人类的代价。"
+          ],
+          "trendLabel": "2.1K 赞"
         }
       }
     }
