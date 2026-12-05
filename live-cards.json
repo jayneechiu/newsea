@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-04T08:18:31+00:00",
+  "updatedAt": "2026-12-05T21:18:12+00:00",
   "cards": [
     {
-      "id": "reddit-1yccgxy",
+      "id": "reddit-1ydkp18",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "coral",
+      "theme": "lime",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL that in 2011, a man named Lee Beaumont became sick of the amount of spam calls he had been receiving. In response, he set up a premium rate line, meaning that he would receive 7p whenever anyone called, and began using this number as his main contact info. Calls halved afterward.",
-      "context": "In 2011, Lee Beaumont fought spam calls with a premium rate line, earning 7p per call while reducing his unsolicited phone interruptions.",
+      "headline": "TIL that the United States Postal Service has been shipping live, newly hatched chickens through the mail since 1918, a service it continues to provide more than a century later.",
+      "context": "Who knew the USPS was not just for letters, but also for live poultry? Chickens, ducks, and even bees can hitch a ride!",
       "takeaways": [
-        "Halving spam calls is an achievement, but what would it take to eliminate them completely?",
-        "Setting up a premium rate line is a potential solution to scam calls.",
-        "Scammers can be particularly insensitive, even impersonating medical professionals during vulnerable times."
+        "USPS ships not just chicks but also ducks, geese, and even emus.",
+        "Cargo pilots follow strict protocols when transporting live chicks.",
+        "Live bees are shipped in special enclosures, adding to postal adventures."
       ],
       "topics": [
         "todayilearned"
@@ -24,28 +24,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "13.4K upvotes",
+      "trendLabel": "5.3K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yccgxy/til_that_in_2011_a_man_named_lee_beaumont_became/"
+          "url": "https://reddit.com/r/todayilearned/comments/1ydkp18/til_that_the_united_states_postal_service_has/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我学到了：2011年，李·博蒙特因不断接到垃圾电话而烦恼，便设置了一个收费热线。",
-          "context": "2011年，李·博蒙特通过设置一个收费热线来抵抗垃圾电话，每接到一个电话就能赚7便士，同时减少了骚扰电话的数量。",
+          "headline": "美国邮政局自1918年以来一直通过邮件运输新孵化的小鸡，这项服务至今仍在继续。",
+          "context": "谁知道美国邮政局不仅仅是寄信件，还有活禽？小鸡、鸭子，甚至蜜蜂都能搭便车！",
           "takeaways": [
-            "减少一半的垃圾电话算是成就，但要完全消除它们需要什么？",
-            "设置收费热线可能是应对诈骗电话的解决方案。",
-            "诈骗者在脆弱时刻也能表现得非常无情，甚至假冒医疗专业人士。"
+            "美国邮政局不仅运输小鸡，还运输鸭子、鹅甚至鸸鹋。",
+            "货运飞行员在运输活小鸡时遵循严格的程序。",
+            "活蜜蜂以特殊的封闭容器运输，增添了邮政冒险的趣味。"
           ],
-          "trendLabel": "13.4K 赞"
+          "trendLabel": "5.3K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yc9gvy",
+      "id": "reddit-1ydfs2f",
       "lane": [
         "for-you",
         "everyone",
@@ -54,12 +54,12 @@
       "cardType": "community-insight",
       "theme": "violet",
       "eyebrow": "r/AskReddit",
-      "headline": "What is the biggest hygiene mistake that many people make?",
-      "context": "From belly button cheese to forgotten water bottles, hygiene mistakes can be more common than you think. Time for a refresher course!",
+      "headline": "What is the most horrifying line ever dropped in all of fiction?",
+      "context": "Dive into the darkest corners of literature with the most chilling lines that haunt readers long after the final page.",
       "takeaways": [
-        "Oral health neglect in youth can lead to long-term issues.",
-        "Don't forget to clean the back of your ears regularly.",
-        "Belly buttons need attention too; they can harbor surprising surprises."
+        "War is portrayed as a greater horror than hell itself.",
+        "Some villains reveal their plans only after they've already succeeded.",
+        "The future is bleak, shaped by our own misdeeds."
       ],
       "topics": [
         "askreddit"
@@ -67,42 +67,85 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "1.2K upvotes",
+      "trendLabel": "1.8K upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yc9gvy/what_is_the_biggest_hygiene_mistake_that_many/"
+          "url": "https://reddit.com/r/AskReddit/comments/1ydfs2f/what_is_the_most_horrifying_line_ever_dropped_in/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "人们常犯的最大卫生错误是什么？",
-          "context": "从肚脐奶酪到被遗忘的水瓶，卫生错误可能比你想象的更普遍。是时候进行一次复习了！",
+          "headline": "所有小说中最可怕的台词是什么？",
+          "context": "深入文学的黑暗角落，探索那些在读者心中长久萦绕的最令人毛骨悚然的句子。",
           "takeaways": [
-            "年轻时忽视口腔健康可能导致长期问题。",
-            "别忘了定期清洁耳后。",
-            "肚脐也需要关注，它们可能藏着惊人的东西。"
+            "战争被描绘成比地狱更可怕的事情。",
+            "一些反派只在成功后才揭示他们的计划。",
+            "未来是阴暗的，由我们的罪行塑造。"
           ],
-          "trendLabel": "1.2K 赞"
+          "trendLabel": "1.8K 赞"
         }
       }
     },
     {
-      "id": "reddit-1ycd7fm",
+      "id": "reddit-1ydn3zg",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: Put your socks on (and take them off) standing up.",
+      "context": "If putting on socks can help you balance, imagine what else you could be doing in the name of agility.",
+      "takeaways": [
+        "Practicing balance daily can improve agility and safety as we age.",
+        "Using your body fully helps maintain strength and flexibility.",
+        "Simple activities like balancing on one leg can engage lesser-used muscles."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1.3K upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1ydn3zg/lpt_put_your_socks_on_and_take_them_off_standing/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "生活小技巧：站着穿（脱）袜子。",
+          "context": "如果穿袜子能帮助你保持平衡，想想还有什么其他事情可以为灵活性服务。",
+          "takeaways": [
+            "每天练习平衡可以提高我们随着年龄增长的灵活性和安全性。",
+            "充分使用身体有助于维持力量和灵活性。",
+            "像单腿平衡这样的简单活动可以锻炼较少使用的肌肉。"
+          ],
+          "trendLabel": "1.3K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ydiwl0",
       "lane": [
         "for-you",
         "everyone",
         "dallas"
       ],
       "cardType": "local-trend",
-      "theme": "ink",
+      "theme": "gold",
       "eyebrow": "r/Dallas",
-      "headline": "This fog is crazy! I work across the street from Reunion Tower, it’s behind this building somewhere.",
-      "context": "When the fog rolls in thick enough to obscure a landmark, driving can become an adventure, albeit a risky one.",
+      "headline": "Still have one more Monarch caterpillar for the season (over 500 released this year)",
+      "context": "As the butterfly migration deadline approaches, one caterpillar is still hoping for a warm send-off, proving that timing is everything in nature.",
       "takeaways": [
-        "The fog can be so thick that visibility is severely reduced.",
-        "Driving with hazard lights on in the left lane is a dangerous move.",
-        "Local areas are also experiencing similar fog conditions."
+        "Late-season caterpillars can still thrive if the weather cooperates.",
+        "Caring for pollinators is crucial as their populations decline.",
+        "Butterfly raising could be an engaging hobby for those with ADHD."
       ],
       "topics": [
         "dallas"
@@ -110,42 +153,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "304 upvotes",
+      "trendLabel": "126 upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1ycd7fm/this_fog_is_crazy_i_work_across_the_street_from/"
+          "url": "https://reddit.com/r/Dallas/comments/1ydiwl0/still_have_one_more_monarch_caterpillar_for_the/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "这雾太疯狂了！我在重聚塔对面的街上工作，它在这栋建筑后面某处。",
-          "context": "当浓雾笼罩时，地标都被遮住了，开车可能变成一场冒险，尽管风险不小。",
+          "headline": "这个季节还有一只君主蝴蝶幼虫（今年已经释放超过500只）",
+          "context": "随着蝴蝶迁徙的截止日期临近，一只幼虫仍希望获得温暖的送别，证明时机在自然界中的重要性。",
           "takeaways": [
-            "雾可以浓到严重影响能见度。",
-            "在左侧车道开启危险灯行驶是危险的举动。",
-            "当地地区也经历了类似的雾霭天气。"
+            "如果天气配合，晚季幼虫仍然可以茁壮成长。",
+            "关心授粉者至关重要，因为它们的数量正在下降。",
+            "养蝴蝶可能是一个适合多动症患者的有趣爱好。"
           ],
-          "trendLabel": "304 赞"
+          "trendLabel": "126 赞"
         }
       }
     },
     {
-      "id": "reddit-1yc30ye",
+      "id": "reddit-1ydofrw",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "violet",
+      "theme": "ocean",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL of Operation Cowboy, in which U.S. and surrendered German forces fought together in the waning days of WWII to save more than 1,200 horses, including 375 Lipizzaners whose bloodlines stretched back four centuries.",
-      "context": "In a bizarre twist of fate, U.S. and German soldiers teamed up to rescue horses at the end of WWII—yes, it really happened.",
+      "headline": "TIL that in 1947 Winston Churchill wrote an unpublished short story, in which his father, who died in 1895, appears as a ghost. After Churchill recounts two world wars and the loss of India, his father asks why he never went into politics to stop such catastrophes.",
+      "context": "In a ghostly chat with his father, Churchill reflects on wars and missed political opportunities, proving even leaders have family issues.",
       "takeaways": [
-        "Only two known instances of American and Wehrmacht collaboration against the Waffen-SS occurred during the war's final days.",
-        "The end of WWII saw some unusual alliances, including a focus on preserving horse breeds.",
-        "The scene in 'Patton' with the Lipizzaner reflects this unique historical moment."
+        "War leaders often grapple with the consequences of their decisions.",
+        "Churchill's relationship with his father reveals personal insights into his worldview.",
+        "Debates about Churchill often attract both genuine critiques and bots."
       ],
       "topics": [
         "todayilearned"
@@ -153,155 +196,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "13.1K upvotes",
+      "trendLabel": "4K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yc30ye/til_of_operation_cowboy_in_which_us_and/"
+          "url": "https://reddit.com/r/todayilearned/comments/1ydofrw/til_that_in_1947_winston_churchill_wrote_an/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "我知道了：美国和投降的德国部队在二战末期联合行动，拯救了超过1200匹马，包含375匹四百年血统的利比扎马。",
-          "context": "在二战结束时，美国士兵和德国士兵联手拯救马匹，这个荒谬的历史时刻确实发生过。",
+          "headline": "我知道，在1947年温斯顿·丘吉尔写过一篇未发表的短篇小说，其中他的父亲作为幽灵出现。",
+          "context": "丘吉尔在与父亲的幽灵对话中，反思战争与错失的政治机会，证明即使领导人也有家庭问题。",
           "takeaways": [
-            "在战争的最后几天，美国和德军合作对抗武装党卫军的实例仅有两个。",
-            "二战结束时，一些不寻常的联盟出现，包括对马种保护的关注。",
-            "电影《巴顿》中与利比扎马有关的场景反映了这一独特的历史时刻。"
+            "战争领导者常常思考自己决策的后果。",
+            "丘吉尔与父亲的关系揭示了他世界观的个人见解。",
+            "关于丘吉尔的辩论常吸引真诚的批评和机器人评论。"
           ],
-          "trendLabel": "13.1K 赞"
+          "trendLabel": "4K 赞"
         }
       }
     },
     {
-      "id": "reddit-1ycd5ky",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "violet",
-      "eyebrow": "r/AskReddit",
-      "headline": "Millennials, what's something you used to hide from your parents that you now openly tell them? What do you think?",
-      "context": "Millennials reveal shocking secrets from their youth that they now share with their parents, including surprising culinary preferences and gardening escapades.",
-      "takeaways": [
-        "Many millennials hid their true habits, like smoking pot, from their parents.",
-        "Some parents remain blissfully unaware of their children's past mischief.",
-        "Food preferences can lead to unexpected revelations in family conversations."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "476 upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ycd5ky/millennials_whats_something_you_used_to_hide_from/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "千禧一代，你曾经对父母隐瞒的事情，现在可以公开告诉他们的是什么？你怎么看？",
-          "context": "千禧一代揭示了他们年轻时隐藏的惊人秘密，现在与父母分享，包括令人惊讶的饮食偏好和园艺冒险。",
-          "takeaways": [
-            "许多千禧一代曾对父母隐瞒吸食大麻的习惯。",
-            "一些父母仍然对孩子的过去恶作剧一无所知。",
-            "饮食偏好的不同可能导致家庭对话中的意外揭示。"
-          ],
-          "trendLabel": "476 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ycgq16",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "violet",
-      "eyebrow": "r/Dallas",
-      "headline": "Foggy Big D  🍆",
-      "context": "A foggy day in Big D has Redditors channeling their inner Blade Runner and Silent Hill fans, and appreciating the beauty of the scene.",
-      "takeaways": [
-        "Redditors are captivated by the atmospheric beauty of the fog.",
-        "The scene evokes nostalgic feelings reminiscent of iconic films."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "114 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1ycgq16/foggy_big_d/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "迷雾中的大迪",
-          "context": "大迪的雾霭天让Reddit用户们勾起了他们内心的《银翼杀手》和《寂静岭》，同时也欣赏着这一场景的美丽。",
-          "takeaways": [
-            "Reddit用户们被雾中的氛围美所吸引。",
-            "这一场景唤起了人们对经典电影的怀旧情感。"
-          ],
-          "trendLabel": "114 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yc3d1k",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ink",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL that NFL teams are required to provide the visiting team with three dozen sliced oranges during halftime.",
-      "context": "NFL teams must offer visiting teams three dozen sliced oranges at halftime, proving that hydration and vitamin C are key to sporting fairness.",
-      "takeaways": [
-        "Childhood sports memories often involve sharing fruit with teammates.",
-        "Players need proper snacks to avoid scurvy, even in the NFL.",
-        "Less than one orange per player seems a bit stingy."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "11.4K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yc3d1k/til_that_nfl_teams_are_required_to_provide_the/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "我了解到NFL球队在中场休息时必须为客队提供三打切好的橙子。",
-          "context": "NFL球队必须在中场休息时为客队提供三打切好的橙子，证明了水分和维生素C对体育公平的重要性。",
-          "takeaways": [
-            "童年运动记忆常常涉及与队友分享水果。",
-            "球员需要适当的零食以避免坏血病，即使在NFL。",
-            "每位球员不到一个橙子似乎有点小气。"
-          ],
-          "trendLabel": "11.4K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ycdche",
+      "id": "reddit-1ydpooh",
       "lane": [
         "for-you",
         "everyone",
@@ -310,12 +226,12 @@
       "cardType": "community-insight",
       "theme": "gold",
       "eyebrow": "r/AskReddit",
-      "headline": "if you could know the truth about one event in human history, what would you choose?",
-      "context": "Imagine uncovering the truth behind humanity's mysteries, from lost treasures to ancient signals from the cosmos. What would you choose to know?",
+      "headline": "The USA has just executed Nadal Hassan by firing squad for the 2009 Fort Hood, TX shooting. How do you feel about that?",
+      "context": "After nearly two decades, Nadal Hassan's execution sparks mixed feelings about justice and the death penalty in America.",
       "takeaways": [
-        "The Wow! signal remains an unsolved mystery from space.",
-        "Many are curious about the true nature of historical events like the Bronze Age Collapse.",
-        "Exploring ancient sites like Gobekli Tepe could reveal insights into early human societies."
+        "Many oppose the death penalty but feel this case is an exception.",
+        "There is a belief that nothing of value was lost.",
+        "The execution was seen as delayed but ultimately straightforward."
       ],
       "topics": [
         "askreddit"
@@ -323,42 +239,84 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "465 upvotes",
+      "trendLabel": "615 upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ycdche/if_you_could_know_the_truth_about_one_event_in/"
+          "url": "https://reddit.com/r/AskReddit/comments/1ydpooh/the_usa_has_just_executed_nadal_hassan_by_firing/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "如果你能知道人类历史上一个事件的真相，你会选择哪个？",
-          "context": "想象一下揭开人类神秘面纱的真相，从失落的财富到来自宇宙的古老信号。你会选择知道什么？",
+          "headline": "美国刚刚以枪决方式执行纳达尔·哈桑，因其在2009年德克萨斯州福特胡德的枪击事件。",
+          "context": "经过近二十年，纳达尔·哈桑的执行引发了对美国司法和死刑的不同看法。",
           "takeaways": [
-            "Wow! 信号仍然是来自太空的未解之谜。",
-            "许多人对历史事件的真实本质充满好奇，例如青铜时代的崩溃。",
-            "探索古代遗址如Göbekli Tepe可能揭示早期人类社会的见解。"
+            "许多人反对死刑，但觉得这个案件是个例外。",
+            "有人认为没有失去任何有价值的东西。",
+            "执行被认为是延迟但最终简单明了。"
           ],
-          "trendLabel": "465 赞"
+          "trendLabel": "615 赞"
         }
       }
     },
     {
-      "id": "reddit-1ycgol3",
+      "id": "reddit-1yd5jsb",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ink",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: tweak your HVAC settings to “circulate” rather an “auto”",
+      "context": "Switching your HVAC settings to 'circulate' might just save you from the space heater's warm embrace.",
+      "takeaways": [
+        "Check your dampers to optimize airflow in colder rooms.",
+        "Some thermostats have a circulate feature that can help balance temperatures.",
+        "Running the fan continuously may not be ideal in all climates."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1.2K upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yd5jsb/lpt_tweak_your_hvac_settings_to_circulate_rather/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "LPT：将 HVAC 设置调整为“循环”而不是“自动”",
+          "context": "将 HVAC 设置切换到“循环”可能会让你摆脱空间加热器的温暖依赖。",
+          "takeaways": [
+            "检查风口的阻尼器，以优化寒冷房间的气流。",
+            "一些恒温器具有循环功能，可以帮助平衡温度。",
+            "在某些气候下持续运行风扇可能并不理想。"
+          ],
+          "trendLabel": "1.2K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yd2lms",
       "lane": [
         "for-you",
         "everyone",
         "dallas"
       ],
       "cardType": "local-trend",
-      "theme": "ocean",
+      "theme": "lime",
       "eyebrow": "r/Dallas",
-      "headline": "Freedom Friday Post",
-      "context": "It's Freedom Friday in r/Dallas, where off-topic discussions are not just allowed but encouraged—what could possibly go wrong?",
+      "headline": "DFW Events - 12/4/2026 to 12/6/2026",
+      "context": "DFW events are here, but can the Water Lantern Festival really light up your weekend or just dim your excitement?",
       "takeaways": [
-        "Users are eager to share their opinions on various news events.",
-        "Some are promoting local businesses and events for the weekend.",
-        "Casual conversations about daily life are also happening."
+        "The Water Lantern Festival is a popular event, but opinions vary on its worthiness.",
+        "Many are curious if the drive from Dallas to the festival is justified."
       ],
       "topics": [
         "dallas"
@@ -366,28 +324,156 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "3 upvotes",
+      "trendLabel": "27 upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1ycgol3/freedom_friday_post/"
+          "url": "https://reddit.com/r/Dallas/comments/1yd2lms/dfw_events_1242026_to_1262026/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "自由星期五帖子",
-          "context": "在r/Dallas的自由星期五，离题讨论不仅被允许，还受到鼓励——这可能会有什么问题呢？",
+          "headline": "达拉斯-沃斯堡活动 - 2026年12月4日至12月6日",
+          "context": "达拉斯-沃斯堡的活动来了，但水灯节真的能让你的周末亮起来吗？",
           "takeaways": [
-            "用户热衷于分享对各种新闻事件的看法。",
-            "一些人在为周末的本地商业和活动做宣传。",
-            "关于日常生活的轻松对话也在进行。"
+            "水灯节是一个受欢迎的活动，但人们对其价值看法不一。",
+            "许多人想知道从达拉斯到节日的车程是否值得。"
           ],
-          "trendLabel": "3 赞"
+          "trendLabel": "27 赞"
         }
       }
     },
     {
-      "id": "reddit-1yc9ih3",
+      "id": "reddit-1ydo9b0",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL Pol Pot, leader of Cambodia's Khmer Rouge regime that killed 1.5 to 2 million people (nearly a quarter of the population) from 1975 to 1979, spent his thirties as a soft-spoken French literature teacher whose students adored him and who recited Verlaine poems in class.",
+      "context": "Imagine your literature teacher becoming a dictator; Pol Pot's journey from beloved educator to Khmer Rouge leader is a chilling twist of fate.",
+      "takeaways": [
+        "Pol Pot once built roads in Zagreb after WWII.",
+        "The transformation from teacher to dictator raises unsettling questions about history.",
+        "Many dictators believed they were special exceptions in history."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "3.1K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1ydo9b0/til_pol_pot_leader_of_cambodias_khmer_rouge/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天我学到了：波尔布特，柬埔寨红色高棉政权领导人，曾是一名受学生喜爱的法语文学老师",
+          "context": "想象一下，你的文学老师成为了独裁者；波尔布特从受人喜爱的教育者到红色高棉领导者的转变令人不寒而栗。",
+          "takeaways": [
+            "波尔布特在二战后曾在萨格勒布修建道路。",
+            "从老师到独裁者的转变引发了对历史的不安思考。",
+            "许多独裁者相信自己是历史中的特殊例外。"
+          ],
+          "trendLabel": "3.1K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ydol8y",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "lime",
+      "eyebrow": "r/AskReddit",
+      "headline": "What’s the biggest financial trap facing young Americans?",
+      "context": "Young Americans face financial traps that range from online gambling to a mountain of debt—who knew adulthood came with a hidden price tag?",
+      "takeaways": [
+        "Online gambling is increasingly accessible and targets the most vulnerable youth.",
+        "The government’s role in online gambling addiction could have devastating family impacts.",
+        "Many feel disillusioned, thinking there's no point in trying despite systemic flaws."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "498 upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1ydol8y/whats_the_biggest_financial_trap_facing_young/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "年轻美国人面临的最大金融陷阱是什么？",
+          "context": "年轻美国人面临的金融陷阱从在线赌博到巨额债务应有尽有——谁知道成年生活会有这么高的隐性代价？",
+          "takeaways": [
+            "在线赌博愈加普及，且主要针对最脆弱的年轻人。",
+            "政府在在线赌博成瘾中的角色可能对家庭造成毁灭性影响。",
+            "许多人感到失望，认为尽管制度存在缺陷，也没有尝试的意义。"
+          ],
+          "trendLabel": "498 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ydrzhb",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT. Changing your alarm ringtone to something soft like strings is a game changer. If you can bypass that \"heart-attack\" feeling by hearing beautiful, pleasant music, the alarm becomes much less of a rude awakening",
+      "context": "Trading the jarring beeps for soothing strings might just save your morning sanity, but beware the risk of musical burnout.",
+      "takeaways": [
+        "Using a personal favorite as an alarm can ruin your enjoyment of that song.",
+        "Soft sounds can make waking up a gentler experience.",
+        "Waking up to vibrations can be an effective alternative."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "94 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1ydrzhb/lpt_changing_your_alarm_ringtone_to_something/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "LPT：将闹钟铃声改为柔和的音乐会改变游戏规则。",
+          "context": "用柔和的音乐替代刺耳的铃声，可能会拯救你的早晨，但也要小心音乐疲劳的风险。",
+          "takeaways": [
+            "将自己喜欢的音乐设为闹钟可能会破坏对这首歌的喜爱。",
+            "柔和的声音可以让醒来的体验更加温和。",
+            "用震动唤醒也是一种有效的替代方法。"
+          ],
+          "trendLabel": "94 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ydpofd",
       "lane": [
         "for-you",
         "everyone",
@@ -396,12 +482,12 @@
       "cardType": "community-insight",
       "theme": "ink",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL the fish parasite henneguya zschokkei is an extremely unique amongst multicellular animals because it doesn't breathe oxygen. It therefore has no mitochondria at all because it does not need them",
-      "context": "Meet Henneguya zschokkei, the fish parasite that skipped the mitochondria and decided breathing was overrated.",
+      "headline": "TIL the “Vulcan Death Grip” is fictional even within the Star Trek universe. Spock “uses” it as part of a ruse to convince others he’s killed Kirk in the episode “The Enterprise Incident.”",
+      "context": "Turns out the infamous 'Vulcan Death Grip' is just a clever ruse, even in the world of Star Trek.",
       "takeaways": [
-        "Henneguya zschokkei has no mitochondria because it doesn't need oxygen.",
-        "Some spores can be mistaken for human sperm in stool samples.",
-        "Mitochondria once lived as independent bacteria before becoming part of our cells."
+        "The Vulcan nerve pinch is real, unlike the death grip.",
+        "Some people might confuse Spock's moves in the series.",
+        "Mr. Meldrom's grip had its own reputation among students."
       ],
       "topics": [
         "todayilearned"
@@ -409,23 +495,23 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "2.2K upvotes",
+      "trendLabel": "741 upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yc9ih3/til_the_fish_parasite_henneguya_zschokkei_is_an/"
+          "url": "https://reddit.com/r/todayilearned/comments/1ydpofd/til_the_vulcan_death_grip_is_fictional_even/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我学到，鱼类寄生虫Henneguya zschokkei在多细胞动物中极为独特，因为它不需要呼吸氧气。",
-          "context": "认识一下Henneguya zschokkei，这种鱼类寄生虫跳过了线粒体，决定不呼吸是更好的选择。",
+          "headline": "今日我学到：'瓦肯死亡握'在《星际迷航》宇宙中是虚构的。",
+          "context": "事实证明，臭名昭著的'瓦肯死亡握'在《星际迷航》的世界中也是巧妙的诡计。",
           "takeaways": [
-            "Henneguya zschokkei没有线粒体，因为它不需要氧气。",
-            "一些孢子可以在粪便样本中被误认为是人类精子。",
-            "线粒体曾是独立的细菌，后来成为我们细胞的一部分。"
+            "瓦肯神经钳是真的，而死亡握是虚构的。",
+            "一些人可能会混淆斯波克在剧中的动作。",
+            "梅尔德罗姆老师的握力在学生中有其声誉。"
           ],
-          "trendLabel": "2.2K 赞"
+          "trendLabel": "741 赞"
         }
       }
     }
