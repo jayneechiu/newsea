@@ -1,51 +1,8 @@
 {
-  "updatedAt": "2026-12-05T21:18:12+00:00",
+  "updatedAt": "2026-12-08T02:59:22+00:00",
   "cards": [
     {
-      "id": "reddit-1ydkp18",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "lime",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL that the United States Postal Service has been shipping live, newly hatched chickens through the mail since 1918, a service it continues to provide more than a century later.",
-      "context": "Who knew the USPS was not just for letters, but also for live poultry? Chickens, ducks, and even bees can hitch a ride!",
-      "takeaways": [
-        "USPS ships not just chicks but also ducks, geese, and even emus.",
-        "Cargo pilots follow strict protocols when transporting live chicks.",
-        "Live bees are shipped in special enclosures, adding to postal adventures."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "5.3K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ydkp18/til_that_the_united_states_postal_service_has/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "美国邮政局自1918年以来一直通过邮件运输新孵化的小鸡，这项服务至今仍在继续。",
-          "context": "谁知道美国邮政局不仅仅是寄信件，还有活禽？小鸡、鸭子，甚至蜜蜂都能搭便车！",
-          "takeaways": [
-            "美国邮政局不仅运输小鸡，还运输鸭子、鹅甚至鸸鹋。",
-            "货运飞行员在运输活小鸡时遵循严格的程序。",
-            "活蜜蜂以特殊的封闭容器运输，增添了邮政冒险的趣味。"
-          ],
-          "trendLabel": "5.3K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ydfs2f",
+      "id": "reddit-1yfcxue",
       "lane": [
         "for-you",
         "everyone",
@@ -53,128 +10,42 @@
       ],
       "cardType": "community-insight",
       "theme": "violet",
-      "eyebrow": "r/AskReddit",
-      "headline": "What is the most horrifying line ever dropped in all of fiction?",
-      "context": "Dive into the darkest corners of literature with the most chilling lines that haunt readers long after the final page.",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL that in 1990, a Missouri hate group set up a phone line mimicking Mr. Rogers, with messages targeting African-American children and claims that AIDS was “divine retribution.” Fred Rogers found out and sued the organization, resulting in the phone line’s closure and the destruction of the tapes.",
+      "context": "In a bizarre turn of events, a hate group tried to hijack Mr. Rogers’ charm to spread their venom in 1990.",
       "takeaways": [
-        "War is portrayed as a greater horror than hell itself.",
-        "Some villains reveal their plans only after they've already succeeded.",
-        "The future is bleak, shaped by our own misdeeds."
+        "Even Mr. Rogers had his limits; he took legal action against hate.",
+        "Some people really need to rethink their priorities and creativity.",
+        "Awareness of such extreme actions is crucial to prevent their recurrence."
       ],
       "topics": [
-        "askreddit"
+        "todayilearned"
       ],
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "1.8K upvotes",
+      "trendLabel": "9.5K upvotes",
       "sources": [
         {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ydfs2f/what_is_the_most_horrifying_line_ever_dropped_in/"
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yfcxue/til_that_in_1990_a_missouri_hate_group_set_up_a/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "所有小说中最可怕的台词是什么？",
-          "context": "深入文学的黑暗角落，探索那些在读者心中长久萦绕的最令人毛骨悚然的句子。",
+          "headline": "今天了解到1990年密苏里州一个仇恨组织模仿罗杰斯先生设立电话线，向非裔美国儿童传播信息并声称艾滋病是‘神的惩罚’。",
+          "context": "在1990年，一场奇怪的事件中，一个仇恨组织试图利用罗杰斯先生的魅力来传播他们的毒素。",
           "takeaways": [
-            "战争被描绘成比地狱更可怕的事情。",
-            "一些反派只在成功后才揭示他们的计划。",
-            "未来是阴暗的，由我们的罪行塑造。"
+            "即使是罗杰斯先生也有底线，他对仇恨采取了法律行动。",
+            "有些人真需要重新考虑他们的优先事项和创造力。",
+            "意识到这种极端行为对于防止其再次发生至关重要。"
           ],
-          "trendLabel": "1.8K 赞"
+          "trendLabel": "9.5K 赞"
         }
       }
     },
     {
-      "id": "reddit-1ydn3zg",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "gold",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Put your socks on (and take them off) standing up.",
-      "context": "If putting on socks can help you balance, imagine what else you could be doing in the name of agility.",
-      "takeaways": [
-        "Practicing balance daily can improve agility and safety as we age.",
-        "Using your body fully helps maintain strength and flexibility.",
-        "Simple activities like balancing on one leg can engage lesser-used muscles."
-      ],
-      "topics": [
-        "lifeprotips"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "1.3K upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1ydn3zg/lpt_put_your_socks_on_and_take_them_off_standing/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "生活小技巧：站着穿（脱）袜子。",
-          "context": "如果穿袜子能帮助你保持平衡，想想还有什么其他事情可以为灵活性服务。",
-          "takeaways": [
-            "每天练习平衡可以提高我们随着年龄增长的灵活性和安全性。",
-            "充分使用身体有助于维持力量和灵活性。",
-            "像单腿平衡这样的简单活动可以锻炼较少使用的肌肉。"
-          ],
-          "trendLabel": "1.3K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ydiwl0",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "gold",
-      "eyebrow": "r/Dallas",
-      "headline": "Still have one more Monarch caterpillar for the season (over 500 released this year)",
-      "context": "As the butterfly migration deadline approaches, one caterpillar is still hoping for a warm send-off, proving that timing is everything in nature.",
-      "takeaways": [
-        "Late-season caterpillars can still thrive if the weather cooperates.",
-        "Caring for pollinators is crucial as their populations decline.",
-        "Butterfly raising could be an engaging hobby for those with ADHD."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "126 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1ydiwl0/still_have_one_more_monarch_caterpillar_for_the/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "这个季节还有一只君主蝴蝶幼虫（今年已经释放超过500只）",
-          "context": "随着蝴蝶迁徙的截止日期临近，一只幼虫仍希望获得温暖的送别，证明时机在自然界中的重要性。",
-          "takeaways": [
-            "如果天气配合，晚季幼虫仍然可以茁壮成长。",
-            "关心授粉者至关重要，因为它们的数量正在下降。",
-            "养蝴蝶可能是一个适合多动症患者的有趣爱好。"
-          ],
-          "trendLabel": "126 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ydofrw",
+      "id": "reddit-1yf4907",
       "lane": [
         "for-you",
         "everyone",
@@ -182,56 +53,13 @@
       ],
       "cardType": "community-insight",
       "theme": "ocean",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL that in 1947 Winston Churchill wrote an unpublished short story, in which his father, who died in 1895, appears as a ghost. After Churchill recounts two world wars and the loss of India, his father asks why he never went into politics to stop such catastrophes.",
-      "context": "In a ghostly chat with his father, Churchill reflects on wars and missed political opportunities, proving even leaders have family issues.",
-      "takeaways": [
-        "War leaders often grapple with the consequences of their decisions.",
-        "Churchill's relationship with his father reveals personal insights into his worldview.",
-        "Debates about Churchill often attract both genuine critiques and bots."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "4K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ydofrw/til_that_in_1947_winston_churchill_wrote_an/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "我知道，在1947年温斯顿·丘吉尔写过一篇未发表的短篇小说，其中他的父亲作为幽灵出现。",
-          "context": "丘吉尔在与父亲的幽灵对话中，反思战争与错失的政治机会，证明即使领导人也有家庭问题。",
-          "takeaways": [
-            "战争领导者常常思考自己决策的后果。",
-            "丘吉尔与父亲的关系揭示了他世界观的个人见解。",
-            "关于丘吉尔的辩论常吸引真诚的批评和机器人评论。"
-          ],
-          "trendLabel": "4K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ydpooh",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "gold",
       "eyebrow": "r/AskReddit",
-      "headline": "The USA has just executed Nadal Hassan by firing squad for the 2009 Fort Hood, TX shooting. How do you feel about that?",
-      "context": "After nearly two decades, Nadal Hassan's execution sparks mixed feelings about justice and the death penalty in America.",
+      "headline": "Buffet workers of Reddit, what is the biggest display of gluttony you have ever witnessed?",
+      "context": "Ever witnessed someone turn a buffet into their personal all-you-can-eat challenge? These Reddit workers share their most unforgettable moments.",
       "takeaways": [
-        "Many oppose the death penalty but feel this case is an exception.",
-        "There is a belief that nothing of value was lost.",
-        "The execution was seen as delayed but ultimately straightforward."
+        "Gym-goers can be surprisingly specific with their buffet orders.",
+        "Some diners take 'all you can eat' as a personal mission.",
+        "A buffet can turn into a marathon for the truly dedicated."
       ],
       "topics": [
         "askreddit"
@@ -239,42 +67,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "615 upvotes",
+      "trendLabel": "3.8K upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ydpooh/the_usa_has_just_executed_nadal_hassan_by_firing/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yf4907/buffet_workers_of_reddit_what_is_the_biggest/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "美国刚刚以枪决方式执行纳达尔·哈桑，因其在2009年德克萨斯州福特胡德的枪击事件。",
-          "context": "经过近二十年，纳达尔·哈桑的执行引发了对美国司法和死刑的不同看法。",
+          "headline": "自助餐工作人员：你见过的最大食量展示是什么？",
+          "context": "你有没有见过有人将自助餐变成个人无限畅吃挑战？这些Reddit工作人员分享了他们最难忘的时刻。",
           "takeaways": [
-            "许多人反对死刑，但觉得这个案件是个例外。",
-            "有人认为没有失去任何有价值的东西。",
-            "执行被认为是延迟但最终简单明了。"
+            "健身者在自助餐点餐时可以非常具体。",
+            "一些食客将'随便吃'视为个人使命。",
+            "自助餐对真正投入的人来说可以变成马拉松。"
           ],
-          "trendLabel": "615 赞"
+          "trendLabel": "3.8K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yd5jsb",
+      "id": "reddit-1yf7hpb",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "ink",
+      "theme": "ocean",
       "eyebrow": "r/LifeProTips",
-      "headline": "LPT: tweak your HVAC settings to “circulate” rather an “auto”",
-      "context": "Switching your HVAC settings to 'circulate' might just save you from the space heater's warm embrace.",
+      "headline": "LPT: Check your dishwasher drain pump",
+      "context": "If your dishwasher starts behaving like a diva, it might just need a little cleaning love—specifically from its drain pump.",
       "takeaways": [
-        "Check your dampers to optimize airflow in colder rooms.",
-        "Some thermostats have a circulate feature that can help balance temperatures.",
-        "Running the fan continuously may not be ideal in all climates."
+        "Regular maintenance can prevent common dishwasher issues.",
+        "Accessing the drain pump is often easier than expected.",
+        "Using enzymatic cleaners can help tackle stubborn build-up."
       ],
       "topics": [
         "lifeprotips"
@@ -282,41 +110,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "1.2K upvotes",
+      "trendLabel": "624 upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yd5jsb/lpt_tweak_your_hvac_settings_to_circulate_rather/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1yf7hpb/lpt_check_your_dishwasher_drain_pump/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "LPT：将 HVAC 设置调整为“循环”而不是“自动”",
-          "context": "将 HVAC 设置切换到“循环”可能会让你摆脱空间加热器的温暖依赖。",
+          "headline": "LPT：检查你的洗碗机排水泵",
+          "context": "如果你的洗碗机开始表现得像个公主，它可能只是需要一点清洁爱，特别是来自它的排水泵。",
           "takeaways": [
-            "检查风口的阻尼器，以优化寒冷房间的气流。",
-            "一些恒温器具有循环功能，可以帮助平衡温度。",
-            "在某些气候下持续运行风扇可能并不理想。"
+            "定期维护可以防止常见的洗碗机问题。",
+            "接触排水泵通常比预期的要简单。",
+            "使用酶清洁剂可以帮助处理顽固的污垢。"
           ],
-          "trendLabel": "1.2K 赞"
+          "trendLabel": "624 赞"
         }
       }
     },
     {
-      "id": "reddit-1yd2lms",
+      "id": "reddit-1yfhvo8",
       "lane": [
         "for-you",
         "everyone",
         "dallas"
       ],
       "cardType": "local-trend",
-      "theme": "lime",
+      "theme": "gold",
       "eyebrow": "r/Dallas",
-      "headline": "DFW Events - 12/4/2026 to 12/6/2026",
-      "context": "DFW events are here, but can the Water Lantern Festival really light up your weekend or just dim your excitement?",
+      "headline": "Sandwich spot recommendations",
+      "context": "Looking for a Club sandwich? Turns out, dining poolside might just enhance the flavor experience.",
       "takeaways": [
-        "The Water Lantern Festival is a popular event, but opinions vary on its worthiness.",
-        "Many are curious if the drive from Dallas to the festival is justified."
+        "Weinbergers in Grapevine is a solid choice.",
+        "Cheba Hut is also recommended.",
+        "Dino's in Arlington gets double shout-outs."
       ],
       "topics": [
         "dallas"
@@ -324,41 +153,41 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "27 upvotes",
+      "trendLabel": "111 upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yd2lms/dfw_events_1242026_to_1262026/"
+          "url": "https://reddit.com/r/Dallas/comments/1yfhvo8/sandwich_spot_recommendations/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "达拉斯-沃斯堡活动 - 2026年12月4日至12月6日",
-          "context": "达拉斯-沃斯堡的活动来了，但水灯节真的能让你的周末亮起来吗？",
+          "headline": "三明治推荐",
+          "context": "想要吃俱乐部三明治？原来在泳池边用餐可能会提升味道体验。",
           "takeaways": [
-            "水灯节是一个受欢迎的活动，但人们对其价值看法不一。",
-            "许多人想知道从达拉斯到节日的车程是否值得。"
+            "Grapevine的Weinbergers是个不错的选择。",
+            "Cheba Hut也被推荐。",
+            "Arlington的Dino's获得双重推荐。"
           ],
-          "trendLabel": "27 赞"
+          "trendLabel": "111 赞"
         }
       }
     },
     {
-      "id": "reddit-1ydo9b0",
+      "id": "reddit-1yfhuvs",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "gold",
+      "theme": "violet",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL Pol Pot, leader of Cambodia's Khmer Rouge regime that killed 1.5 to 2 million people (nearly a quarter of the population) from 1975 to 1979, spent his thirties as a soft-spoken French literature teacher whose students adored him and who recited Verlaine poems in class.",
-      "context": "Imagine your literature teacher becoming a dictator; Pol Pot's journey from beloved educator to Khmer Rouge leader is a chilling twist of fate.",
+      "headline": "TIL Jamaica is considered the world's lowest population cultural superpower",
+      "context": "Jamaica, small in size, looms large in cultural impact—thanks in part to reggae and cricket legends.",
       "takeaways": [
-        "Pol Pot once built roads in Zagreb after WWII.",
-        "The transformation from teacher to dictator raises unsettling questions about history.",
-        "Many dictators believed they were special exceptions in history."
+        "Jamaica's cultural influence is significant compared to its size.",
+        "The country's sports achievements surpass those of much larger nations."
       ],
       "topics": [
         "todayilearned"
@@ -366,42 +195,41 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "3.1K upvotes",
+      "trendLabel": "7.3K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ydo9b0/til_pol_pot_leader_of_cambodias_khmer_rouge/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yfhuvs/til_jamaica_is_considered_the_worlds_lowest/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我学到了：波尔布特，柬埔寨红色高棉政权领导人，曾是一名受学生喜爱的法语文学老师",
-          "context": "想象一下，你的文学老师成为了独裁者；波尔布特从受人喜爱的教育者到红色高棉领导者的转变令人不寒而栗。",
+          "headline": "今天我了解到牙买加被认为是世界上人口最少的文化超级大国",
+          "context": "牙买加虽小，却在文化影响力上大放异彩，部分得益于雷鬼和板球传奇。",
           "takeaways": [
-            "波尔布特在二战后曾在萨格勒布修建道路。",
-            "从老师到独裁者的转变引发了对历史的不安思考。",
-            "许多独裁者相信自己是历史中的特殊例外。"
+            "与其规模相比，牙买加的文化影响力相当显著。",
+            "该国的体育成就超过许多更大国家。"
           ],
-          "trendLabel": "3.1K 赞"
+          "trendLabel": "7.3K 赞"
         }
       }
     },
     {
-      "id": "reddit-1ydol8y",
+      "id": "reddit-1yfamfo",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "lime",
+      "theme": "coral",
       "eyebrow": "r/AskReddit",
-      "headline": "What’s the biggest financial trap facing young Americans?",
-      "context": "Young Americans face financial traps that range from online gambling to a mountain of debt—who knew adulthood came with a hidden price tag?",
+      "headline": "What industries are nearing their end and will likely be gone or near gone in the next 5-10 years?",
+      "context": "As technology evolves, some industries might just be one algorithm away from extinction—who knew that department stores and travel agencies would be on the chopping block?",
       "takeaways": [
-        "Online gambling is increasingly accessible and targets the most vulnerable youth.",
-        "The government’s role in online gambling addiction could have devastating family impacts.",
-        "Many feel disillusioned, thinking there's no point in trying despite systemic flaws."
+        "Traditional journalism faces decline as digital alternatives rise.",
+        "Graphic design roles may diminish rapidly due to automation.",
+        "Cable TV's relevance is waning as streaming options expand."
       ],
       "topics": [
         "askreddit"
@@ -409,42 +237,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "498 upvotes",
+      "trendLabel": "799 upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ydol8y/whats_the_biggest_financial_trap_facing_young/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yfamfo/what_industries_are_nearing_their_end_and_will/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "年轻美国人面临的最大金融陷阱是什么？",
-          "context": "年轻美国人面临的金融陷阱从在线赌博到巨额债务应有尽有——谁知道成年生活会有这么高的隐性代价？",
+          "headline": "哪些行业在未来5-10年内即将消亡或几近消亡？",
+          "context": "随着技术的进步，有些行业可能在一夜之间消失——谁能想到百货商店和旅行社会面临这样的命运？",
           "takeaways": [
-            "在线赌博愈加普及，且主要针对最脆弱的年轻人。",
-            "政府在在线赌博成瘾中的角色可能对家庭造成毁灭性影响。",
-            "许多人感到失望，认为尽管制度存在缺陷，也没有尝试的意义。"
+            "传统新闻业因数字替代品而面临衰退。",
+            "图形设计岗位可能因自动化迅速减少。",
+            "随着流媒体选项的扩展，有线电视的相关性正在减弱。"
           ],
-          "trendLabel": "498 赞"
+          "trendLabel": "799 赞"
         }
       }
     },
     {
-      "id": "reddit-1ydrzhb",
+      "id": "reddit-1yf3y61",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "gold",
+      "theme": "violet",
       "eyebrow": "r/LifeProTips",
-      "headline": "LPT. Changing your alarm ringtone to something soft like strings is a game changer. If you can bypass that \"heart-attack\" feeling by hearing beautiful, pleasant music, the alarm becomes much less of a rude awakening",
-      "context": "Trading the jarring beeps for soothing strings might just save your morning sanity, but beware the risk of musical burnout.",
+      "headline": "LPT : You have to try many different things in life to discover what works because every attempt not only brings you closer to success, but also increases your chances of getting lucky",
+      "context": "Finding your path in life is like dating—sometimes you just need to keep asking until something clicks.",
       "takeaways": [
-        "Using a personal favorite as an alarm can ruin your enjoyment of that song.",
-        "Soft sounds can make waking up a gentler experience.",
-        "Waking up to vibrations can be an effective alternative."
+        "Trying things multiple times helps clarify your preferences.",
+        "Exploring new activities can prevent identity crises and lead to unexpected interests.",
+        "Persistence can increase your chances of stumbling upon success."
       ],
       "topics": [
         "lifeprotips"
@@ -452,42 +280,85 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "94 upvotes",
+      "trendLabel": "249 upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1ydrzhb/lpt_changing_your_alarm_ringtone_to_something/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1yf3y61/lpt_you_have_to_try_many_different_things_in_life/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "LPT：将闹钟铃声改为柔和的音乐会改变游戏规则。",
-          "context": "用柔和的音乐替代刺耳的铃声，可能会拯救你的早晨，但也要小心音乐疲劳的风险。",
+          "headline": "LPT：你必须尝试生活中的许多不同事物来发现什么有效，因为每次尝试不仅让你更接近成功，还增加了运气的机会",
+          "context": "找到人生道路就像约会，有时你需要不断尝试，直到找到合适的人选。",
           "takeaways": [
-            "将自己喜欢的音乐设为闹钟可能会破坏对这首歌的喜爱。",
-            "柔和的声音可以让醒来的体验更加温和。",
-            "用震动唤醒也是一种有效的替代方法。"
+            "多次尝试有助于澄清你的偏好。",
+            "探索新活动可以防止身份危机，带来意想不到的兴趣。",
+            "坚持不懈可以增加偶然成功的机会。"
           ],
-          "trendLabel": "94 赞"
+          "trendLabel": "249 赞"
         }
       }
     },
     {
-      "id": "reddit-1ydpofd",
+      "id": "reddit-1yfhlz8",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "violet",
+      "eyebrow": "r/Dallas",
+      "headline": "Guy stole my bike tire . Anyone recognize him?",
+      "context": "A bike tire thief caught on video raises the question: what drives someone to steal just a tire?",
+      "takeaways": [
+        "A user spotted a similar bike wheel near Cedars station.",
+        "The thief is known locally as Tire McGee.",
+        "Bike thieves often target removable parts, not just tires."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "55 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1yfhlz8/guy_stole_my_bike_tire_anyone_recognize_him/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "有人偷了我的自行车轮胎。有人认出他吗？",
+          "context": "一个偷自行车轮胎的小偷被视频拍下，这不禁让人思考：是什么驱使他只偷一个轮胎？",
+          "takeaways": [
+            "有用户在Cedars车站附近见到一个类似的自行车轮子。",
+            "这个小偷在当地被称为轮胎麦基。",
+            "自行车小偷通常只针对可拆卸的部件，而不仅仅是轮胎。"
+          ],
+          "trendLabel": "55 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yfld32",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "ink",
+      "theme": "lime",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL the “Vulcan Death Grip” is fictional even within the Star Trek universe. Spock “uses” it as part of a ruse to convince others he’s killed Kirk in the episode “The Enterprise Incident.”",
-      "context": "Turns out the infamous 'Vulcan Death Grip' is just a clever ruse, even in the world of Star Trek.",
+      "headline": "TIL Mel Gibson expressed interest in portraying Oscar Schindler, but Spielberg turned him down to cast relatively unknown actor.",
+      "context": "Imagine if Mel Gibson had played Schindler; thankfully, Spielberg preferred a lesser-known actor with a knack for lists.",
       "takeaways": [
-        "The Vulcan nerve pinch is real, unlike the death grip.",
-        "Some people might confuse Spock's moves in the series.",
-        "Mr. Meldrom's grip had its own reputation among students."
+        "Liam Neeson was relatively unknown, but had prior acting experience in Krull.",
+        "Casting Gibson as Schindler would have been a major misstep.",
+        "Neeson's list-making skills humorously influenced Spielberg's casting choice."
       ],
       "topics": [
         "todayilearned"
@@ -495,23 +366,152 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "741 upvotes",
+      "trendLabel": "1.9K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ydpofd/til_the_vulcan_death_grip_is_fictional_even/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yfld32/til_mel_gibson_expressed_interest_in_portraying/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今日我学到：'瓦肯死亡握'在《星际迷航》宇宙中是虚构的。",
-          "context": "事实证明，臭名昭著的'瓦肯死亡握'在《星际迷航》的世界中也是巧妙的诡计。",
+          "headline": "我知道梅尔·吉布森曾有意扮演奥斯卡·辛德勒，但斯皮尔伯格拒绝了他，选择了一位相对不知名的演员。",
+          "context": "想象一下，如果梅尔·吉布森饰演辛德勒，那可真是大错特错，斯皮尔伯格更喜欢一位相对不知名且擅长列清单的演员。",
           "takeaways": [
-            "瓦肯神经钳是真的，而死亡握是虚构的。",
-            "一些人可能会混淆斯波克在剧中的动作。",
-            "梅尔德罗姆老师的握力在学生中有其声誉。"
+            "连利亚姆·尼森都算是相对不知名，但他在《克劳》中有过演出经验。",
+            "让吉布森扮演辛德勒将是一个重大失误。",
+            "尼森的列清单能力幽默地影响了斯皮尔伯格的选角。"
           ],
-          "trendLabel": "741 赞"
+          "trendLabel": "1.9K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yfgrxp",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ocean",
+      "eyebrow": "r/AskReddit",
+      "headline": "What was your cheat code to losing weight?",
+      "context": "Discover the unconventional cheat codes to weight loss shared by Redditors, from carrying apples to becoming a biking, job-juggling phenom.",
+      "takeaways": [
+        "Carry a snack you dislike to curb cravings.",
+        "Avoid unhealthy foods by shopping smart.",
+        "Sometimes, moving more is the simplest solution."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "663 upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yfgrxp/what_was_your_cheat_code_to_losing_weight/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "你减肥的秘籍是什么？",
+          "context": "探索Reddit用户分享的非常规减肥秘籍，从随身携带不喜欢的苹果到骑车工作两份工作的奇妙生活方式。",
+          "takeaways": [
+            "携带不喜欢的零食来抑制食欲。",
+            "通过聪明购物避免不健康食物。",
+            "有时，更多的运动是最简单的解决方案。"
+          ],
+          "trendLabel": "663 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yfatmc",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "coral",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: get a headlamp for house projects and maintenance",
+      "context": "Why struggle with a flashlight when a $15 headlamp can make home projects so much easier and hands-free?",
+      "takeaways": [
+        "Red light options help preserve night vision for stargazing.",
+        "Harbor Freight offers affordable headlamps; buy extras for different locations.",
+        "Wide LED bands are easier on the eyes while working."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "223 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yfatmc/lpt_get_a_headlamp_for_house_projects_and/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "LPT：为家庭项目和维护工作准备一个头灯",
+          "context": "为什么还要用手电筒，花15美元买个头灯让家庭项目轻松又解放双手？",
+          "takeaways": [
+            "红光选项有助于保护夜视，适合观星。",
+            "Harbor Freight提供实惠的头灯；可以在不同地方多买几个。",
+            "宽LED带在工作时更护眼。"
+          ],
+          "trendLabel": "223 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yfi5kp",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "violet",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL Brazil's \"Snake Island\" is said to have one deadly viper per square metre, but when scientists actually counted, they found about 2,000–4,000, and the species is now critically endangered",
+      "context": "Forget the one viper per square meter claim; it’s more like a snake party with 2,000-4,000 of them per square meter!",
+      "takeaways": [
+        "The actual snake count on Snake Island is far higher than previously thought.",
+        "Many Brazilian islands are known for their snake populations.",
+        "Despite the name, Snake Island is actually a peninsula."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1.7K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yfi5kp/til_brazils_snake_island_is_said_to_have_one/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天我了解到巴西的“蛇岛”据说每平方米有一条致命的毒蛇，但科学家们实际统计发现有大约2000到4000条，而且这种物种现在濒临灭绝",
+          "context": "忘了每平方米一条毒蛇的说法吧；实际上这里类似于一场蛇的聚会，每平方米有2000到4000条！",
+          "takeaways": [
+            "蛇岛上的蛇的实际数量远高于之前的说法。",
+            "许多巴西岛屿以其丰富的蛇群而闻名。",
+            "尽管名字如此，蛇岛实际上是一个半岛。"
+          ],
+          "trendLabel": "1.7K 赞"
         }
       }
     }
