@@ -1,8 +1,180 @@
 {
-  "updatedAt": "2026-12-08T02:59:22+00:00",
+  "updatedAt": "2026-12-10T04:09:47+00:00",
   "cards": [
     {
-      "id": "reddit-1yfcxue",
+      "id": "reddit-1yh2xcy",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ocean",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL a deep-sea octopus guarded her eggs for 53 months, about 4.5 years, the longest brooding period known for any animal. There is no evidence that she ate during that time.",
+      "context": "A deep-sea octopus dedicated 53 months to guarding her eggs, proving that some parental sacrifices really take the cake—without any snacks.",
+      "takeaways": [
+        "The octopus's story is detailed in a RadioLab episode titled 'Octomom.'",
+        "The cold water likely kept the eggs undeveloped for such an extended period.",
+        "Some commenters humorously compared their own long periods of waiting to the octopus's brooding."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "14.7K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yh2xcy/til_a_deepsea_octopus_guarded_her_eggs_for_53/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天我了解到，一只深海章鱼守护她的卵长达53个月，这是已知任何动物中最长的孵化期。没有证据表明她在此期间吃过东西。",
+          "context": "一只深海章鱼花费53个月守护她的卵，证明某些父母的牺牲真的让人瞠目结舌——甚至没有零食。",
+          "takeaways": [
+            "这只章鱼的故事在RadioLab的《Octomom》一集中有详细介绍。",
+            "寒冷的水温可能让卵在如此长的时间内保持未发育状态。",
+            "一些评论者幽默地将自己的长时间等待与章鱼的孵化期进行比较。"
+          ],
+          "trendLabel": "14.7K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yh05rk",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/AskReddit",
+      "headline": "What’s a celebrity secret you know is 100% true but has never been made public?",
+      "context": "From secret session singers to unexpected celebrity connections, Reddit spills the beans on Hollywood's hidden truths.",
+      "takeaways": [
+        "Many pop stars rely on uncredited session singers for their hit songs.",
+        "Danny DeVito lives up to his nice guy reputation in real life.",
+        "Vera Wang's ties to controversial figures may be more than just rumors."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "3.2K upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yh05rk/whats_a_celebrity_secret_you_know_is_100_true_but/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "你知道的100%真实但从未公开的名人秘密是什么？",
+          "context": "从秘密的录音歌手到意想不到的名人关系，Reddit揭示了好莱坞的隐秘真相。",
+          "takeaways": [
+            "许多流行歌星依赖未署名的录音歌手来制作热门歌曲。",
+            "丹尼·德维托在现实生活中确实符合他的好人形象。",
+            "王薇薇与争议人物的联系可能不止于传闻。"
+          ],
+          "trendLabel": "3.2K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yh0bgn",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "coral",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: Take a walking tour video around your house to save for future years",
+      "context": "Capture your home’s charm on video; one day, it might just be a nostalgic time capsule of your childhood.",
+      "takeaways": [
+        "Videos can preserve memories of loved ones and special moments.",
+        "Documenting your surroundings can provide a sense of nostalgia in the future.",
+        "Some use videos for practical reasons, like insurance documentation."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "2K upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yh0bgn/lpt_take_a_walking_tour_video_around_your_house/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "生活小技巧：拍摄一次家庭步行游视频以备未来参考",
+          "context": "记录您家中的魅力视频；有一天，它可能成为您童年的怀旧时光胶囊。",
+          "takeaways": [
+            "视频可以保存亲人和特殊时刻的回忆。",
+            "记录您的环境可以在未来带来怀旧感。",
+            "有些人出于实用原因拍摄视频，例如保险文件。"
+          ],
+          "trendLabel": "2K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ygzz5y",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "violet",
+      "eyebrow": "r/Dallas",
+      "headline": "I definitely contributed to this. My apologies 😞",
+      "context": "Dallas may have earned its reputation as one of the horniest cities, but the locals have their own humorous takes on the situation.",
+      "takeaways": [
+        "Banning porn seems to have unintended consequences.",
+        "Local activities appear limited to eating, shopping, and... other pursuits.",
+        "A surprising number of contributions come from specific demographics."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "272 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1ygzz5y/i_definitely_contributed_to_this_my_apologies/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "我确实对此有所贡献。对不起😞",
+          "context": "达拉斯可能因其“好色”声誉而闻名，但当地人对此有自己的幽默看法。",
+          "takeaways": [
+            "禁止色情内容似乎带来了意想不到的后果。",
+            "当地的活动似乎仅限于吃、购物和……其他追求。",
+            "来自特定人群的贡献数量令人惊讶。"
+          ],
+          "trendLabel": "272 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yh00ub",
       "lane": [
         "for-you",
         "everyone",
@@ -11,12 +183,12 @@
       "cardType": "community-insight",
       "theme": "violet",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL that in 1990, a Missouri hate group set up a phone line mimicking Mr. Rogers, with messages targeting African-American children and claims that AIDS was “divine retribution.” Fred Rogers found out and sued the organization, resulting in the phone line’s closure and the destruction of the tapes.",
-      "context": "In a bizarre turn of events, a hate group tried to hijack Mr. Rogers’ charm to spread their venom in 1990.",
+      "headline": "TIL that in 1997, someone placed a pumpkin atop Cornell University’s 173-foot clock tower. It remained there for 157 days, attracted national media attention, and was eventually studied by scientists to confirm it was actually a pumpkin.",
+      "context": "In 1997, a pumpkin sat atop Cornell's clock tower for 157 days, becoming an unexpected celebrity in the process.",
       "takeaways": [
-        "Even Mr. Rogers had his limits; he took legal action against hate.",
-        "Some people really need to rethink their priorities and creativity.",
-        "Awareness of such extreme actions is crucial to prevent their recurrence."
+        "The cold winter helped preserve the pumpkin remarkably well.",
+        "This pumpkin was scientifically confirmed to be an actual pumpkin.",
+        "The tradition of placing pumpkins on high places started at the University of Montana."
       ],
       "topics": [
         "todayilearned"
@@ -24,28 +196,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "9.5K upvotes",
+      "trendLabel": "6.1K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yfcxue/til_that_in_1990_a_missouri_hate_group_set_up_a/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yh00ub/til_that_in_1997_someone_placed_a_pumpkin_atop/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天了解到1990年密苏里州一个仇恨组织模仿罗杰斯先生设立电话线，向非裔美国儿童传播信息并声称艾滋病是‘神的惩罚’。",
-          "context": "在1990年，一场奇怪的事件中，一个仇恨组织试图利用罗杰斯先生的魅力来传播他们的毒素。",
+          "headline": "今天我了解到，1997年有人在康奈尔大学的173英尺钟楼上放了一个南瓜，它在那里待了157天。",
+          "context": "1997年，一个南瓜在康奈尔大学的钟楼上坐了157天，成为了意想不到的明星。",
           "takeaways": [
-            "即使是罗杰斯先生也有底线，他对仇恨采取了法律行动。",
-            "有些人真需要重新考虑他们的优先事项和创造力。",
-            "意识到这种极端行为对于防止其再次发生至关重要。"
+            "寒冷的冬季帮助南瓜保持了相当好的状态。",
+            "这颗南瓜被科学确认确实是一个南瓜。",
+            "在蒙大拿大学开始的在高处放南瓜的传统。"
           ],
-          "trendLabel": "9.5K 赞"
+          "trendLabel": "6.1K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yf4907",
+      "id": "reddit-1yh6f0m",
       "lane": [
         "for-you",
         "everyone",
@@ -54,12 +226,12 @@
       "cardType": "community-insight",
       "theme": "ocean",
       "eyebrow": "r/AskReddit",
-      "headline": "Buffet workers of Reddit, what is the biggest display of gluttony you have ever witnessed?",
-      "context": "Ever witnessed someone turn a buffet into their personal all-you-can-eat challenge? These Reddit workers share their most unforgettable moments.",
+      "headline": "What’s a bad career to enter right now?",
+      "context": "Wondering which careers to avoid? The answers might just make you rethink your life choices—unless you’re into social work, then good luck.",
       "takeaways": [
-        "Gym-goers can be surprisingly specific with their buffet orders.",
-        "Some diners take 'all you can eat' as a personal mission.",
-        "A buffet can turn into a marathon for the truly dedicated."
+        "Graphic design and many entry-level white collar jobs are seen as risky right now.",
+        "Social work is particularly challenging due to the current state of society.",
+        "The variety of responses highlights widespread uncertainty in career choices."
       ],
       "topics": [
         "askreddit"
@@ -67,42 +239,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "3.8K upvotes",
+      "trendLabel": "424 upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yf4907/buffet_workers_of_reddit_what_is_the_biggest/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yh6f0m/whats_a_bad_career_to_enter_right_now/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "自助餐工作人员：你见过的最大食量展示是什么？",
-          "context": "你有没有见过有人将自助餐变成个人无限畅吃挑战？这些Reddit工作人员分享了他们最难忘的时刻。",
+          "headline": "现在进入哪个职业不太好？",
+          "context": "想知道哪些职业应该避免吗？答案可能会让你重新考虑人生选择——除非你想做社会工作，那就祝你好运。",
           "takeaways": [
-            "健身者在自助餐点餐时可以非常具体。",
-            "一些食客将'随便吃'视为个人使命。",
-            "自助餐对真正投入的人来说可以变成马拉松。"
+            "平面设计和许多入门级白领工作在目前被认为风险较高。",
+            "社会工作因社会现状而特别具有挑战性。",
+            "多样的回应突显了职业选择中的普遍不确定性。"
           ],
-          "trendLabel": "3.8K 赞"
+          "trendLabel": "424 赞"
         }
       }
     },
     {
-      "id": "reddit-1yf7hpb",
+      "id": "reddit-1ygrisx",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "ocean",
+      "theme": "coral",
       "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Check your dishwasher drain pump",
-      "context": "If your dishwasher starts behaving like a diva, it might just need a little cleaning love—specifically from its drain pump.",
+      "headline": "LPT: Attach a dog tag to your keys",
+      "context": "Never lose your keys again—just attach a dog tag with a contact number. It's a small, clever way to avoid a big headache.",
       "takeaways": [
-        "Regular maintenance can prevent common dishwasher issues.",
-        "Accessing the drain pump is often easier than expected.",
-        "Using enzymatic cleaners can help tackle stubborn build-up."
+        "Don't include your address on the tag.",
+        "In Canada, War Amps offers a key tag service that helps return lost keys.",
+        "Using a pet's tag can keep fond memories alive while ensuring your keys are traceable."
       ],
       "topics": [
         "lifeprotips"
@@ -110,28 +282,198 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "624 upvotes",
+      "trendLabel": "591 upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yf7hpb/lpt_check_your_dishwasher_drain_pump/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1ygrisx/lpt_attach_a_dog_tag_to_your_keys/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "LPT：检查你的洗碗机排水泵",
-          "context": "如果你的洗碗机开始表现得像个公主，它可能只是需要一点清洁爱，特别是来自它的排水泵。",
+          "headline": "建议：给你的钥匙挂上狗牌",
+          "context": "再也不必担心丢失钥匙——只需附上一个带联系方式的狗牌。这是避免大麻烦的小聪明。",
           "takeaways": [
-            "定期维护可以防止常见的洗碗机问题。",
-            "接触排水泵通常比预期的要简单。",
-            "使用酶清洁剂可以帮助处理顽固的污垢。"
+            "狗牌上不要包含地址。",
+            "在加拿大，War Amps提供钥匙标签服务，帮助找回丢失的钥匙。",
+            "使用宠物的标签可以在确保钥匙可追溯的同时，保留美好的回忆。"
           ],
-          "trendLabel": "624 赞"
+          "trendLabel": "591 赞"
         }
       }
     },
     {
-      "id": "reddit-1yfhvo8",
+      "id": "reddit-1ygydzy",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "coral",
+      "eyebrow": "r/Dallas",
+      "headline": "Deep Ellum could get its own police division under new DPD proposal",
+      "context": "Deep Ellum might soon have its own police division—because nothing says 'fun night out' like a dedicated security force.",
+      "takeaways": [
+        "Many feel a dedicated police presence is necessary for safety in Deep Ellum.",
+        "Some believe there's a more cost-effective approach than creating a separate police division.",
+        "Public sentiment is mixed, with concerns about safety affecting the area's reputation."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "117 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1ygydzy/deep_ellum_could_get_its_own_police_division/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "迪普艾伦可能在新的德克萨斯州警察局提案下获得自己的警察分局",
+          "context": "迪普艾伦可能很快会有自己的警察分局——因为没有什么比专门的安保力量更能体现“快乐夜晚”的意义了。",
+          "takeaways": [
+            "许多人认为，迪普艾伦需要专门的警察存在以确保安全。",
+            "一些人认为，创建独立警察分局的成本效益不高。",
+            "公众情绪复杂，安全问题影响着该地区的声誉。"
+          ],
+          "trendLabel": "117 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yh5rro",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL about Ruby McCollum, a wealthy woman who shot a doctor in Live Oak, FL in 1952. Ruby reported that she was repeatedly assaulted by the doctor and forced to bear his children. She was committed to a mental hospital until 1974.",
+      "context": "Ruby McCollum's dramatic story raises questions about consent, mental health, and the complexities of legacy in 1950s America.",
+      "takeaways": [
+        "Attorney Frank Cannon helped Ruby secure her release from a mental hospital under the Baker Act.",
+        "Discussion centers on whether Ruby's children were fathered by the doctor amid abuse claims.",
+        "DNA testing could potentially clarify the children's paternity, but exhumation is complicated."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "2.6K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yh5rro/til_about_ruby_mccollum_a_wealthy_woman_who_shot/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天我了解到关于Ruby McCollum的故事，她在1952年在佛罗里达州Live Oak枪杀了一名医生。",
+          "context": "Ruby McCollum的戏剧性故事引发了关于同意、心理健康和1950年代美国遗产复杂性的讨论。",
+          "takeaways": [
+            "律师Frank Cannon帮助Ruby根据贝克法案获得了从精神病院的释放。",
+            "关于Ruby的孩子是否是医生所生，讨论围绕着虐待指控展开。",
+            "DNA检测可能澄清孩子的亲 paternity，但尸体挖掘过程复杂。"
+          ],
+          "trendLabel": "2.6K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yh4ayx",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ocean",
+      "eyebrow": "r/AskReddit",
+      "headline": "What athlete has the best story to becoming pro?",
+      "context": "From Zamboni drivers to overlooked high school stars, the path to pro sports is anything but predictable.",
+      "takeaways": [
+        "Dohnte Myers went from zero-star recruit to NFL player after college struggles.",
+        "Muggsy Bogues defied height limits to thrive in the NBA.",
+        "Jeremy Lin was overlooked despite leading a major upset in high school basketball."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "390 upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yh4ayx/what_athlete_has_the_best_story_to_becoming_pro/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "哪位运动员的职业生涯故事最感人？",
+          "context": "从清洁车司机到被忽视的高中明星，通往职业体育的道路绝对不可预测。",
+          "takeaways": [
+            "多恩特·迈尔斯从零星级招募到大学挣扎后成为NFL球员。",
+            "穆格斯·博格斯打破身高限制，在NBA中茁壮成长。",
+            "林书豪尽管在高中篮球中领导重大逆袭，但被忽视。"
+          ],
+          "trendLabel": "390 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yh2zpn",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "lime",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT When sending unwrapped gifts from ecommerce sites and you don’t want them opened right away, add “from xyz” or “open 12/25” to the first name field in shipping address.",
+      "context": "Want to keep your surprise gifts a secret? Consider a clever shipping trick that might just save the day.",
+      "takeaways": [
+        "Using 'from xyz' in the shipping address helps identify the sender.",
+        "Some families adopt similar strategies for clarity on gifts."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "66 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yh2zpn/lpt_when_sending_unwrapped_gifts_from_ecommerce/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "建议：在电商网站发送未包装礼物时，添加“来自xyz”或“12/25开启”到收件人名字字段。",
+          "context": "想要保持惊喜礼物的秘密吗？考虑一个巧妙的发货技巧，可能会拯救这个局面。",
+          "takeaways": [
+            "在收件地址中使用'来自xyz'可帮助识别发件人。",
+            "一些家庭采用类似策略以清晰识别礼物。"
+          ],
+          "trendLabel": "66 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ygi2ch",
       "lane": [
         "for-you",
         "everyone",
@@ -140,12 +482,11 @@
       "cardType": "local-trend",
       "theme": "gold",
       "eyebrow": "r/Dallas",
-      "headline": "Sandwich spot recommendations",
-      "context": "Looking for a Club sandwich? Turns out, dining poolside might just enhance the flavor experience.",
+      "headline": "DFW Events - 12/9/2026 to 12/13/2026",
+      "context": "If you're in DFW this week, a mix of holiday cheer and heavy metal awaits—just watch out for the Christmas carolers.",
       "takeaways": [
-        "Weinbergers in Grapevine is a solid choice.",
-        "Cheba Hut is also recommended.",
-        "Dino's in Arlington gets double shout-outs."
+        "Thanks for compiling this week's events.",
+        "There are more concerts lined up after the 13th."
       ],
       "topics": [
         "dallas"
@@ -153,365 +494,22 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "111 upvotes",
+      "trendLabel": "31 upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yfhvo8/sandwich_spot_recommendations/"
+          "url": "https://reddit.com/r/Dallas/comments/1ygi2ch/dfw_events_1292026_to_12132026/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "三明治推荐",
-          "context": "想要吃俱乐部三明治？原来在泳池边用餐可能会提升味道体验。",
+          "headline": "达拉斯-沃斯堡地区活动 - 2026年12月9日至12月13日",
+          "context": "如果你在达拉斯-沃斯堡地区，这周有节日的欢愉和重金属音乐，别忘了提防圣诞颂歌的演唱者。",
           "takeaways": [
-            "Grapevine的Weinbergers是个不错的选择。",
-            "Cheba Hut也被推荐。",
-            "Arlington的Dino's获得双重推荐。"
+            "感谢你整理了本周的活动。",
+            "13号之后还有更多音乐会安排。"
           ],
-          "trendLabel": "111 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yfhuvs",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "violet",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL Jamaica is considered the world's lowest population cultural superpower",
-      "context": "Jamaica, small in size, looms large in cultural impact—thanks in part to reggae and cricket legends.",
-      "takeaways": [
-        "Jamaica's cultural influence is significant compared to its size.",
-        "The country's sports achievements surpass those of much larger nations."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "7.3K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yfhuvs/til_jamaica_is_considered_the_worlds_lowest/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "今天我了解到牙买加被认为是世界上人口最少的文化超级大国",
-          "context": "牙买加虽小，却在文化影响力上大放异彩，部分得益于雷鬼和板球传奇。",
-          "takeaways": [
-            "与其规模相比，牙买加的文化影响力相当显著。",
-            "该国的体育成就超过许多更大国家。"
-          ],
-          "trendLabel": "7.3K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yfamfo",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "coral",
-      "eyebrow": "r/AskReddit",
-      "headline": "What industries are nearing their end and will likely be gone or near gone in the next 5-10 years?",
-      "context": "As technology evolves, some industries might just be one algorithm away from extinction—who knew that department stores and travel agencies would be on the chopping block?",
-      "takeaways": [
-        "Traditional journalism faces decline as digital alternatives rise.",
-        "Graphic design roles may diminish rapidly due to automation.",
-        "Cable TV's relevance is waning as streaming options expand."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "799 upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yfamfo/what_industries_are_nearing_their_end_and_will/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "哪些行业在未来5-10年内即将消亡或几近消亡？",
-          "context": "随着技术的进步，有些行业可能在一夜之间消失——谁能想到百货商店和旅行社会面临这样的命运？",
-          "takeaways": [
-            "传统新闻业因数字替代品而面临衰退。",
-            "图形设计岗位可能因自动化迅速减少。",
-            "随着流媒体选项的扩展，有线电视的相关性正在减弱。"
-          ],
-          "trendLabel": "799 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yf3y61",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "violet",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT : You have to try many different things in life to discover what works because every attempt not only brings you closer to success, but also increases your chances of getting lucky",
-      "context": "Finding your path in life is like dating—sometimes you just need to keep asking until something clicks.",
-      "takeaways": [
-        "Trying things multiple times helps clarify your preferences.",
-        "Exploring new activities can prevent identity crises and lead to unexpected interests.",
-        "Persistence can increase your chances of stumbling upon success."
-      ],
-      "topics": [
-        "lifeprotips"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "249 upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yf3y61/lpt_you_have_to_try_many_different_things_in_life/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "LPT：你必须尝试生活中的许多不同事物来发现什么有效，因为每次尝试不仅让你更接近成功，还增加了运气的机会",
-          "context": "找到人生道路就像约会，有时你需要不断尝试，直到找到合适的人选。",
-          "takeaways": [
-            "多次尝试有助于澄清你的偏好。",
-            "探索新活动可以防止身份危机，带来意想不到的兴趣。",
-            "坚持不懈可以增加偶然成功的机会。"
-          ],
-          "trendLabel": "249 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yfhlz8",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "violet",
-      "eyebrow": "r/Dallas",
-      "headline": "Guy stole my bike tire . Anyone recognize him?",
-      "context": "A bike tire thief caught on video raises the question: what drives someone to steal just a tire?",
-      "takeaways": [
-        "A user spotted a similar bike wheel near Cedars station.",
-        "The thief is known locally as Tire McGee.",
-        "Bike thieves often target removable parts, not just tires."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "55 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yfhlz8/guy_stole_my_bike_tire_anyone_recognize_him/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "有人偷了我的自行车轮胎。有人认出他吗？",
-          "context": "一个偷自行车轮胎的小偷被视频拍下，这不禁让人思考：是什么驱使他只偷一个轮胎？",
-          "takeaways": [
-            "有用户在Cedars车站附近见到一个类似的自行车轮子。",
-            "这个小偷在当地被称为轮胎麦基。",
-            "自行车小偷通常只针对可拆卸的部件，而不仅仅是轮胎。"
-          ],
-          "trendLabel": "55 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yfld32",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "lime",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL Mel Gibson expressed interest in portraying Oscar Schindler, but Spielberg turned him down to cast relatively unknown actor.",
-      "context": "Imagine if Mel Gibson had played Schindler; thankfully, Spielberg preferred a lesser-known actor with a knack for lists.",
-      "takeaways": [
-        "Liam Neeson was relatively unknown, but had prior acting experience in Krull.",
-        "Casting Gibson as Schindler would have been a major misstep.",
-        "Neeson's list-making skills humorously influenced Spielberg's casting choice."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "1.9K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yfld32/til_mel_gibson_expressed_interest_in_portraying/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "我知道梅尔·吉布森曾有意扮演奥斯卡·辛德勒，但斯皮尔伯格拒绝了他，选择了一位相对不知名的演员。",
-          "context": "想象一下，如果梅尔·吉布森饰演辛德勒，那可真是大错特错，斯皮尔伯格更喜欢一位相对不知名且擅长列清单的演员。",
-          "takeaways": [
-            "连利亚姆·尼森都算是相对不知名，但他在《克劳》中有过演出经验。",
-            "让吉布森扮演辛德勒将是一个重大失误。",
-            "尼森的列清单能力幽默地影响了斯皮尔伯格的选角。"
-          ],
-          "trendLabel": "1.9K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yfgrxp",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ocean",
-      "eyebrow": "r/AskReddit",
-      "headline": "What was your cheat code to losing weight?",
-      "context": "Discover the unconventional cheat codes to weight loss shared by Redditors, from carrying apples to becoming a biking, job-juggling phenom.",
-      "takeaways": [
-        "Carry a snack you dislike to curb cravings.",
-        "Avoid unhealthy foods by shopping smart.",
-        "Sometimes, moving more is the simplest solution."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "663 upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yfgrxp/what_was_your_cheat_code_to_losing_weight/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "你减肥的秘籍是什么？",
-          "context": "探索Reddit用户分享的非常规减肥秘籍，从随身携带不喜欢的苹果到骑车工作两份工作的奇妙生活方式。",
-          "takeaways": [
-            "携带不喜欢的零食来抑制食欲。",
-            "通过聪明购物避免不健康食物。",
-            "有时，更多的运动是最简单的解决方案。"
-          ],
-          "trendLabel": "663 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yfatmc",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "coral",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT: get a headlamp for house projects and maintenance",
-      "context": "Why struggle with a flashlight when a $15 headlamp can make home projects so much easier and hands-free?",
-      "takeaways": [
-        "Red light options help preserve night vision for stargazing.",
-        "Harbor Freight offers affordable headlamps; buy extras for different locations.",
-        "Wide LED bands are easier on the eyes while working."
-      ],
-      "topics": [
-        "lifeprotips"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "223 upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yfatmc/lpt_get_a_headlamp_for_house_projects_and/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "LPT：为家庭项目和维护工作准备一个头灯",
-          "context": "为什么还要用手电筒，花15美元买个头灯让家庭项目轻松又解放双手？",
-          "takeaways": [
-            "红光选项有助于保护夜视，适合观星。",
-            "Harbor Freight提供实惠的头灯；可以在不同地方多买几个。",
-            "宽LED带在工作时更护眼。"
-          ],
-          "trendLabel": "223 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yfi5kp",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "violet",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL Brazil's \"Snake Island\" is said to have one deadly viper per square metre, but when scientists actually counted, they found about 2,000–4,000, and the species is now critically endangered",
-      "context": "Forget the one viper per square meter claim; it’s more like a snake party with 2,000-4,000 of them per square meter!",
-      "takeaways": [
-        "The actual snake count on Snake Island is far higher than previously thought.",
-        "Many Brazilian islands are known for their snake populations.",
-        "Despite the name, Snake Island is actually a peninsula."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "1.7K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yfi5kp/til_brazils_snake_island_is_said_to_have_one/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "今天我了解到巴西的“蛇岛”据说每平方米有一条致命的毒蛇，但科学家们实际统计发现有大约2000到4000条，而且这种物种现在濒临灭绝",
-          "context": "忘了每平方米一条毒蛇的说法吧；实际上这里类似于一场蛇的聚会，每平方米有2000到4000条！",
-          "takeaways": [
-            "蛇岛上的蛇的实际数量远高于之前的说法。",
-            "许多巴西岛屿以其丰富的蛇群而闻名。",
-            "尽管名字如此，蛇岛实际上是一个半岛。"
-          ],
-          "trendLabel": "1.7K 赞"
+          "trendLabel": "31 赞"
         }
       }
     }
