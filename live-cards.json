@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T04:09:47+00:00",
+  "updatedAt": "2026-12-12T06:33:49+00:00",
   "cards": [
     {
-      "id": "reddit-1yh2xcy",
+      "id": "reddit-1yihdl3",
       "lane": [
         "for-you",
         "everyone",
@@ -11,12 +11,12 @@
       "cardType": "community-insight",
       "theme": "ocean",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL a deep-sea octopus guarded her eggs for 53 months, about 4.5 years, the longest brooding period known for any animal. There is no evidence that she ate during that time.",
-      "context": "A deep-sea octopus dedicated 53 months to guarding her eggs, proving that some parental sacrifices really take the cake—without any snacks.",
+      "headline": "TIL modern anesthesia started by accident in 1844 when a dentist saw a man on laughing gas smash his shin and feel nothing. The next day, he had his own wisdom tooth pulled on it.",
+      "context": "Modern anesthesia owes its existence to a dentist's accidental discovery while enjoying laughing gas—proving that sometimes, pain relief is just a party away.",
       "takeaways": [
-        "The octopus's story is detailed in a RadioLab episode titled 'Octomom.'",
-        "The cold water likely kept the eggs undeveloped for such an extended period.",
-        "Some commenters humorously compared their own long periods of waiting to the octopus's brooding."
+        "Modern anesthesia revolutionized surgery, making it tolerable for patients.",
+        "Horace Wells believed in free access to pain relief, forgoing a patent.",
+        "Ether became a significant player in anesthesia just after laughing gas."
       ],
       "topics": [
         "todayilearned"
@@ -24,28 +24,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "14.7K upvotes",
+      "trendLabel": "21.5K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yh2xcy/til_a_deepsea_octopus_guarded_her_eggs_for_53/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yihdl3/til_modern_anesthesia_started_by_accident_in_1844/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我了解到，一只深海章鱼守护她的卵长达53个月，这是已知任何动物中最长的孵化期。没有证据表明她在此期间吃过东西。",
-          "context": "一只深海章鱼花费53个月守护她的卵，证明某些父母的牺牲真的让人瞠目结舌——甚至没有零食。",
+          "headline": "今天学到: 现代麻醉始于1844年的一次意外，当时一位牙医看到一个人在笑气下摔伤而没有感觉。",
+          "context": "现代麻醉的存在归功于一位牙医的意外发现，他在享受笑气时发现了这个痛苦的解决方案。",
           "takeaways": [
-            "这只章鱼的故事在RadioLab的《Octomom》一集中有详细介绍。",
-            "寒冷的水温可能让卵在如此长的时间内保持未发育状态。",
-            "一些评论者幽默地将自己的长时间等待与章鱼的孵化期进行比较。"
+            "现代麻醉彻底改变了手术，使患者能够忍受。",
+            "霍勒斯·威尔斯相信痛苦缓解应免费提供，因此放弃了专利。",
+            "醚在笑气之后不久成为麻醉的重要角色。"
           ],
-          "trendLabel": "14.7K 赞"
+          "trendLabel": "21.5K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yh05rk",
+      "id": "reddit-1yicymq",
       "lane": [
         "for-you",
         "everyone",
@@ -54,12 +54,12 @@
       "cardType": "community-insight",
       "theme": "gold",
       "eyebrow": "r/AskReddit",
-      "headline": "What’s a celebrity secret you know is 100% true but has never been made public?",
-      "context": "From secret session singers to unexpected celebrity connections, Reddit spills the beans on Hollywood's hidden truths.",
+      "headline": "What's a subtle sign that someone is genuinely dangerous?",
+      "context": "Sometimes the most charming people have a dark side that only reveals itself when things don’t go their way.",
       "takeaways": [
-        "Many pop stars rely on uncredited session singers for their hit songs.",
-        "Danny DeVito lives up to his nice guy reputation in real life.",
-        "Vera Wang's ties to controversial figures may be more than just rumors."
+        "Watch how someone reacts to rejection; it can reveal their true nature.",
+        "Those who see themselves as victims in every conflict may be hiding something.",
+        "Desperation can lead to dangerous behavior; be cautious of those who feel cornered."
       ],
       "topics": [
         "askreddit"
@@ -67,28 +67,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "3.2K upvotes",
+      "trendLabel": "4.3K upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yh05rk/whats_a_celebrity_secret_you_know_is_100_true_but/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yicymq/whats_a_subtle_sign_that_someone_is_genuinely/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "你知道的100%真实但从未公开的名人秘密是什么？",
-          "context": "从秘密的录音歌手到意想不到的名人关系，Reddit揭示了好莱坞的隐秘真相。",
+          "headline": "有什么微妙的迹象表明某人真的很危险？",
+          "context": "有时候，最有魅力的人在事情不如意时才会显露出他们黑暗的一面。",
           "takeaways": [
-            "许多流行歌星依赖未署名的录音歌手来制作热门歌曲。",
-            "丹尼·德维托在现实生活中确实符合他的好人形象。",
-            "王薇薇与争议人物的联系可能不止于传闻。"
+            "注意一个人对拒绝的反应，这可以揭示他们的真实本性。",
+            "在每个冲突中将自己视为受害者的人可能在隐藏某些东西。",
+            "绝望可能导致危险行为；要小心那些感到被逼入绝境的人。"
           ],
-          "trendLabel": "3.2K 赞"
+          "trendLabel": "4.3K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yh0bgn",
+      "id": "reddit-1yi56w5",
       "lane": [
         "for-you",
         "everyone",
@@ -97,12 +97,12 @@
       "cardType": "community-insight",
       "theme": "coral",
       "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Take a walking tour video around your house to save for future years",
-      "context": "Capture your home’s charm on video; one day, it might just be a nostalgic time capsule of your childhood.",
+      "headline": "LPT-If you’re buying a gift for someone with a specific hobby, make sure they tell you an item they want or get a gift card",
+      "context": "Buying a gift for a hobbyist? You might want to skip the guesswork and just ask—or better yet, get a gift card.",
       "takeaways": [
-        "Videos can preserve memories of loved ones and special moments.",
-        "Documenting your surroundings can provide a sense of nostalgia in the future.",
-        "Some use videos for practical reasons, like insurance documentation."
+        "Gifts related to hobbies can often miss the mark; ask for specific items instead.",
+        "Consumables related to hobbies can be safer gifts than guessing on gear.",
+        "Consider gifts unrelated to hobbies; people have interests beyond their pastime."
       ],
       "topics": [
         "lifeprotips"
@@ -110,28 +110,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "2K upvotes",
+      "trendLabel": "1K upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yh0bgn/lpt_take_a_walking_tour_video_around_your_house/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1yi56w5/lptif_youre_buying_a_gift_for_someone_with_a/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "生活小技巧：拍摄一次家庭步行游视频以备未来参考",
-          "context": "记录您家中的魅力视频；有一天，它可能成为您童年的怀旧时光胶囊。",
+          "headline": "生活小贴士：如果你要给某个特定爱好的人买礼物，确保他们告诉你他们想要的物品或买一张礼品卡",
+          "context": "给爱好者买礼物？你可能想跳过猜测，直接问他们—或者更好，买张礼品卡。",
           "takeaways": [
-            "视频可以保存亲人和特殊时刻的回忆。",
-            "记录您的环境可以在未来带来怀旧感。",
-            "有些人出于实用原因拍摄视频，例如保险文件。"
+            "与爱好相关的礼物往往不合适，最好询问具体物品。",
+            "与爱好相关的消耗品比猜测装备更安全。",
+            "考虑赠送与爱好无关的礼物；人们的兴趣不止于此。"
           ],
-          "trendLabel": "2K 赞"
+          "trendLabel": "1K 赞"
         }
       }
     },
     {
-      "id": "reddit-1ygzz5y",
+      "id": "reddit-1yiomxl",
       "lane": [
         "for-you",
         "everyone",
@@ -140,12 +140,12 @@
       "cardType": "local-trend",
       "theme": "violet",
       "eyebrow": "r/Dallas",
-      "headline": "I definitely contributed to this. My apologies 😞",
-      "context": "Dallas may have earned its reputation as one of the horniest cities, but the locals have their own humorous takes on the situation.",
+      "headline": "Found Dog near Highland Park area",
+      "context": "A small, abandoned dog is seeking a home in Highland Park, but the shelter's response was a little less than welcoming.",
       "takeaways": [
-        "Banning porn seems to have unintended consequences.",
-        "Local activities appear limited to eating, shopping, and... other pursuits.",
-        "A surprising number of contributions come from specific demographics."
+        "Fostering options are available as shelters can be risky for abandoned pets.",
+        "One commenter believes the found dog looks strikingly similar to their own.",
+        "Small dogs are often adopted more quickly than larger breeds."
       ],
       "topics": [
         "dallas"
@@ -153,200 +153,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "272 upvotes",
+      "trendLabel": "194 upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1ygzz5y/i_definitely_contributed_to_this_my_apologies/"
+          "url": "https://reddit.com/r/Dallas/comments/1yiomxl/found_dog_near_highland_park_area/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "我确实对此有所贡献。对不起😞",
-          "context": "达拉斯可能因其“好色”声誉而闻名，但当地人对此有自己的幽默看法。",
+          "headline": "在高地公园附近发现的狗",
+          "context": "一只被遗弃的小狗在高地公园寻求新家，但收容所的回应却不那么热情。",
           "takeaways": [
-            "禁止色情内容似乎带来了意想不到的后果。",
-            "当地的活动似乎仅限于吃、购物和……其他追求。",
-            "来自特定人群的贡献数量令人惊讶。"
+            "由于收容所对被遗弃的宠物风险较大，提供寄养选择。",
+            "有评论者认为这只被发现的狗与他们的狗惊人相似。",
+            "小狗通常比大狗更快被领养。"
           ],
-          "trendLabel": "272 赞"
+          "trendLabel": "194 赞"
         }
       }
     },
     {
-      "id": "reddit-1yh00ub",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "violet",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL that in 1997, someone placed a pumpkin atop Cornell University’s 173-foot clock tower. It remained there for 157 days, attracted national media attention, and was eventually studied by scientists to confirm it was actually a pumpkin.",
-      "context": "In 1997, a pumpkin sat atop Cornell's clock tower for 157 days, becoming an unexpected celebrity in the process.",
-      "takeaways": [
-        "The cold winter helped preserve the pumpkin remarkably well.",
-        "This pumpkin was scientifically confirmed to be an actual pumpkin.",
-        "The tradition of placing pumpkins on high places started at the University of Montana."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "6.1K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yh00ub/til_that_in_1997_someone_placed_a_pumpkin_atop/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "今天我了解到，1997年有人在康奈尔大学的173英尺钟楼上放了一个南瓜，它在那里待了157天。",
-          "context": "1997年，一个南瓜在康奈尔大学的钟楼上坐了157天，成为了意想不到的明星。",
-          "takeaways": [
-            "寒冷的冬季帮助南瓜保持了相当好的状态。",
-            "这颗南瓜被科学确认确实是一个南瓜。",
-            "在蒙大拿大学开始的在高处放南瓜的传统。"
-          ],
-          "trendLabel": "6.1K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yh6f0m",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ocean",
-      "eyebrow": "r/AskReddit",
-      "headline": "What’s a bad career to enter right now?",
-      "context": "Wondering which careers to avoid? The answers might just make you rethink your life choices—unless you’re into social work, then good luck.",
-      "takeaways": [
-        "Graphic design and many entry-level white collar jobs are seen as risky right now.",
-        "Social work is particularly challenging due to the current state of society.",
-        "The variety of responses highlights widespread uncertainty in career choices."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "424 upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yh6f0m/whats_a_bad_career_to_enter_right_now/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "现在进入哪个职业不太好？",
-          "context": "想知道哪些职业应该避免吗？答案可能会让你重新考虑人生选择——除非你想做社会工作，那就祝你好运。",
-          "takeaways": [
-            "平面设计和许多入门级白领工作在目前被认为风险较高。",
-            "社会工作因社会现状而特别具有挑战性。",
-            "多样的回应突显了职业选择中的普遍不确定性。"
-          ],
-          "trendLabel": "424 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ygrisx",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "coral",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Attach a dog tag to your keys",
-      "context": "Never lose your keys again—just attach a dog tag with a contact number. It's a small, clever way to avoid a big headache.",
-      "takeaways": [
-        "Don't include your address on the tag.",
-        "In Canada, War Amps offers a key tag service that helps return lost keys.",
-        "Using a pet's tag can keep fond memories alive while ensuring your keys are traceable."
-      ],
-      "topics": [
-        "lifeprotips"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "591 upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1ygrisx/lpt_attach_a_dog_tag_to_your_keys/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "建议：给你的钥匙挂上狗牌",
-          "context": "再也不必担心丢失钥匙——只需附上一个带联系方式的狗牌。这是避免大麻烦的小聪明。",
-          "takeaways": [
-            "狗牌上不要包含地址。",
-            "在加拿大，War Amps提供钥匙标签服务，帮助找回丢失的钥匙。",
-            "使用宠物的标签可以在确保钥匙可追溯的同时，保留美好的回忆。"
-          ],
-          "trendLabel": "591 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ygydzy",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "coral",
-      "eyebrow": "r/Dallas",
-      "headline": "Deep Ellum could get its own police division under new DPD proposal",
-      "context": "Deep Ellum might soon have its own police division—because nothing says 'fun night out' like a dedicated security force.",
-      "takeaways": [
-        "Many feel a dedicated police presence is necessary for safety in Deep Ellum.",
-        "Some believe there's a more cost-effective approach than creating a separate police division.",
-        "Public sentiment is mixed, with concerns about safety affecting the area's reputation."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "117 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1ygydzy/deep_ellum_could_get_its_own_police_division/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "迪普艾伦可能在新的德克萨斯州警察局提案下获得自己的警察分局",
-          "context": "迪普艾伦可能很快会有自己的警察分局——因为没有什么比专门的安保力量更能体现“快乐夜晚”的意义了。",
-          "takeaways": [
-            "许多人认为，迪普艾伦需要专门的警察存在以确保安全。",
-            "一些人认为，创建独立警察分局的成本效益不高。",
-            "公众情绪复杂，安全问题影响着该地区的声誉。"
-          ],
-          "trendLabel": "117 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yh5rro",
+      "id": "reddit-1yimlf5",
       "lane": [
         "for-you",
         "everyone",
@@ -355,12 +183,12 @@
       "cardType": "community-insight",
       "theme": "gold",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL about Ruby McCollum, a wealthy woman who shot a doctor in Live Oak, FL in 1952. Ruby reported that she was repeatedly assaulted by the doctor and forced to bear his children. She was committed to a mental hospital until 1974.",
-      "context": "Ruby McCollum's dramatic story raises questions about consent, mental health, and the complexities of legacy in 1950s America.",
+      "headline": "TIL in 1991, a man secretly lived above the ceiling of Maine’s state library, stealing pudding cups from employees. After being discovered when his foot broke through a ceiling tile, he was sentenced to 25 hours of tutoring elementary school children in reading.",
+      "context": "A man lived undetected in a library ceiling, stealing pudding cups—until his foot crashed through a tile, leading to an unusual punishment.",
       "takeaways": [
-        "Attorney Frank Cannon helped Ruby secure her release from a mental hospital under the Baker Act.",
-        "Discussion centers on whether Ruby's children were fathered by the doctor amid abuse claims.",
-        "DNA testing could potentially clarify the children's paternity, but exhumation is complicated."
+        "Some people have lived secretly in unexpected places, like the Houston VA hospital.",
+        "Employees might hesitate to report strange occurrences, fearing disbelief themselves.",
+        "The missing pudding cups likely sparked amusing drama among the staff."
       ],
       "topics": [
         "todayilearned"
@@ -368,42 +196,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "2.6K upvotes",
+      "trendLabel": "16.4K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yh5rro/til_about_ruby_mccollum_a_wealthy_woman_who_shot/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yimlf5/til_in_1991_a_man_secretly_lived_above_the/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我了解到关于Ruby McCollum的故事，她在1952年在佛罗里达州Live Oak枪杀了一名医生。",
-          "context": "Ruby McCollum的戏剧性故事引发了关于同意、心理健康和1950年代美国遗产复杂性的讨论。",
+          "headline": "今天我知道：1991年，一名男子秘密居住在缅因州图书馆天花板上，偷窃员工的布丁杯。因脚踩破天花板被发现，最终被判25小时辅导小学生阅读。",
+          "context": "一名男子在图书馆天花板上隐秘生活，偷窃布丁杯，直到他的脚破坏了天花板，导致了不寻常的惩罚。",
           "takeaways": [
-            "律师Frank Cannon帮助Ruby根据贝克法案获得了从精神病院的释放。",
-            "关于Ruby的孩子是否是医生所生，讨论围绕着虐待指控展开。",
-            "DNA检测可能澄清孩子的亲 paternity，但尸体挖掘过程复杂。"
+            "一些人在意想不到的地方秘密生活，比如休斯顿退伍军人医院。",
+            "员工可能会犹豫是否报告奇怪的事情，担心自己会被怀疑。",
+            "失踪的布丁杯可能在员工之间引发了有趣的戏剧。"
           ],
-          "trendLabel": "2.6K 赞"
+          "trendLabel": "16.4K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yh4ayx",
+      "id": "reddit-1yile9h",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "ocean",
+      "theme": "gold",
       "eyebrow": "r/AskReddit",
-      "headline": "What athlete has the best story to becoming pro?",
-      "context": "From Zamboni drivers to overlooked high school stars, the path to pro sports is anything but predictable.",
+      "headline": "Service industry workers of Reddit, what is your personal proof that we are in a recession?",
+      "context": "Service industry workers share their firsthand experiences of a recession, proving that sometimes, prices really do tell the most compelling story.",
       "takeaways": [
-        "Dohnte Myers went from zero-star recruit to NFL player after college struggles.",
-        "Muggsy Bogues defied height limits to thrive in the NBA.",
-        "Jeremy Lin was overlooked despite leading a major upset in high school basketball."
+        "School meal accounts are increasingly negative, indicating families are struggling financially.",
+        "Restaurants are seeing more expensive orders, reflecting consumers' changing spending habits.",
+        "Healthcare visits are down as high deductibles deter patients from seeking care."
       ],
       "topics": [
         "askreddit"
@@ -411,28 +239,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "390 upvotes",
+      "trendLabel": "1.8K upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yh4ayx/what_athlete_has_the_best_story_to_becoming_pro/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yile9h/service_industry_workers_of_reddit_what_is_your/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "哪位运动员的职业生涯故事最感人？",
-          "context": "从清洁车司机到被忽视的高中明星，通往职业体育的道路绝对不可预测。",
+          "headline": "Reddit服务行业工作者，你有什么个人证据证明我们正处于经济衰退？",
+          "context": "服务行业工作者分享他们对经济衰退的第一手经历，价格的变化有时会讲述最引人入胜的故事。",
           "takeaways": [
-            "多恩特·迈尔斯从零星级招募到大学挣扎后成为NFL球员。",
-            "穆格斯·博格斯打破身高限制，在NBA中茁壮成长。",
-            "林书豪尽管在高中篮球中领导重大逆袭，但被忽视。"
+            "学校餐饮账户越来越多处于负数，表明家庭经济压力加大。",
+            "餐厅的高价订单逐渐增多，反映消费者的消费习惯变化。",
+            "由于高额的自付额，医疗就诊人数减少。"
           ],
-          "trendLabel": "390 赞"
+          "trendLabel": "1.8K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yh2zpn",
+      "id": "reddit-1yitqr8",
       "lane": [
         "for-you",
         "everyone",
@@ -441,11 +269,12 @@
       "cardType": "community-insight",
       "theme": "lime",
       "eyebrow": "r/LifeProTips",
-      "headline": "LPT When sending unwrapped gifts from ecommerce sites and you don’t want them opened right away, add “from xyz” or “open 12/25” to the first name field in shipping address.",
-      "context": "Want to keep your surprise gifts a secret? Consider a clever shipping trick that might just save the day.",
+      "headline": "LPT: Use anti slip shower spray instead of mats/stickers",
+      "context": "Think bathmats are the only solution for slippery tubs? Think again—anti-slip spray might just be your new best friend.",
       "takeaways": [
-        "Using 'from xyz' in the shipping address helps identify the sender.",
-        "Some families adopt similar strategies for clarity on gifts."
+        "Anti-slip spray lasts 6-12 months and can enhance safety in the tub.",
+        "Some users experienced accidents due to slippery surfaces, highlighting the importance of this solution.",
+        "Concerns about the spray's impact on plumbing were raised."
       ],
       "topics": [
         "lifeprotips"
@@ -453,40 +282,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "66 upvotes",
+      "trendLabel": "537 upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yh2zpn/lpt_when_sending_unwrapped_gifts_from_ecommerce/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1yitqr8/lpt_use_anti_slip_shower_spray_instead_of/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "建议：在电商网站发送未包装礼物时，添加“来自xyz”或“12/25开启”到收件人名字字段。",
-          "context": "想要保持惊喜礼物的秘密吗？考虑一个巧妙的发货技巧，可能会拯救这个局面。",
+          "headline": "生活小窍门：使用防滑淋浴喷雾代替垫子/贴纸",
+          "context": "认为浴垫是防滑浴缸的唯一解决方案？再想想——防滑喷雾可能是你新的最佳选择。",
           "takeaways": [
-            "在收件地址中使用'来自xyz'可帮助识别发件人。",
-            "一些家庭采用类似策略以清晰识别礼物。"
+            "防滑喷雾持续6-12个月，可以提高浴缸的安全性。",
+            "一些用户因光滑表面发生意外，强调了这一解决方案的重要性。",
+            "有人提出了喷雾对管道影响的担忧。"
           ],
-          "trendLabel": "66 赞"
+          "trendLabel": "537 赞"
         }
       }
     },
     {
-      "id": "reddit-1ygi2ch",
+      "id": "reddit-1yisb7s",
       "lane": [
         "for-you",
         "everyone",
         "dallas"
       ],
       "cardType": "local-trend",
-      "theme": "gold",
+      "theme": "lime",
       "eyebrow": "r/Dallas",
-      "headline": "DFW Events - 12/9/2026 to 12/13/2026",
-      "context": "If you're in DFW this week, a mix of holiday cheer and heavy metal awaits—just watch out for the Christmas carolers.",
+      "headline": "Slot machines at bars. How?",
+      "context": "Wondering how slot machines are popping up in Texas bars? Turns out, they're just really creative skill games.",
       "takeaways": [
-        "Thanks for compiling this week's events.",
-        "There are more concerts lined up after the 13th."
+        "Slot machines are often classified as skill games to bypass gambling laws.",
+        "Players might pay inflated prices for drinks to 'enter' the sweepstakes and use the machines.",
+        "Controversial eight liners may face legal scrutiny in the upcoming Texas legislative session."
       ],
       "topics": [
         "dallas"
@@ -494,22 +325,193 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "31 upvotes",
+      "trendLabel": "103 upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1ygi2ch/dfw_events_1292026_to_12132026/"
+          "url": "https://reddit.com/r/Dallas/comments/1yisb7s/slot_machines_at_bars_how/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "达拉斯-沃斯堡地区活动 - 2026年12月9日至12月13日",
-          "context": "如果你在达拉斯-沃斯堡地区，这周有节日的欢愉和重金属音乐，别忘了提防圣诞颂歌的演唱者。",
+          "headline": "酒吧里的老虎机，怎么回事？",
+          "context": "想知道为什么德克萨斯州的酒吧里出现老虎机吗？原来，它们只是非常有创意的技巧游戏。",
           "takeaways": [
-            "感谢你整理了本周的活动。",
-            "13号之后还有更多音乐会安排。"
+            "老虎机通常被归类为技巧游戏，以绕过赌博法律。",
+            "玩家可能需要以高价购买饮料来“参加”抽奖并使用这些机器。",
+            "有争议的八线游戏可能会在即将召开的德克萨斯立法会议上面临法律审查。"
           ],
-          "trendLabel": "31 赞"
+          "trendLabel": "103 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yigkwa",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ink",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL: Judy Guinness, a member of the Guinness brewing family, was awarded the Gold Medal in Fencing in the 1932 LA Olympics. However she notified the judges that they had wrongly decided twice in her favour and was subsequently awarded the silver medal instead.",
+      "context": "Judy Guinness traded a gold medal for integrity, proving that honesty can be the best award in sportsmanship.",
+      "takeaways": [
+        "True sportsmanship is worth more than a gold medal.",
+        "Integrity can overshadow accolades in the eyes of history."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "13.9K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yigkwa/til_judy_guinness_a_member_of_the_guinness/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天学到：吉尼斯酿酒家族成员朱迪·吉尼斯在1932年洛杉矶奥运会上获得击剑金牌，但她通知裁判错误判罚，最终获得银牌。",
+          "context": "朱迪·吉尼斯用诚信换来了金牌，证明了在体育精神中，诚实可能是最好的奖赏。",
+          "takeaways": [
+            "真正的体育精神比金牌更有价值。",
+            "在历史的眼中，诚信可以超越荣誉。"
+          ],
+          "trendLabel": "13.9K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yiptcp",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ocean",
+      "eyebrow": "r/AskReddit",
+      "headline": "What's a fictional death that genuinely upset you?",
+      "context": "Fictional deaths have a way of hitting harder than real life—especially when it involves beloved characters and a dramatic twist.",
+      "takeaways": [
+        "Old Dan and Little Ann's death in Where the Red Fern Grows leaves readers shattered.",
+        "Charlotte's poignant farewell in Charlotte's Web reminds us of the beauty of friendship.",
+        "Mufasa's tragic death in The Lion King showcases the impact of betrayal."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "738 upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yiptcp/whats_a_fictional_death_that_genuinely_upset_you/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "让你真正感到难过的虚构角色之死是什么？",
+          "context": "虚构角色的死亡常常比现实更让人心痛，尤其是当它涉及到心爱的人物和戏剧性的反转时。",
+          "takeaways": [
+            "《红溪树下》中老丹和小安的死亡让读者感到心碎。",
+            "《夏洛的网》中夏洛的动人告别提醒我们友谊的美好。",
+            "《狮子王》中穆法萨的悲惨死亡展示了背叛的影响。"
+          ],
+          "trendLabel": "738 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yijqtr",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT - When the holidays are over, store your decorative gel window clings inside a plastic page protector cut open on the side and bottom.",
+      "context": "Who knew storing holiday window clings could be this easy? Turns out, a plastic page protector is the unsung hero of decoration storage.",
+      "takeaways": [
+        "Many found this tip surprisingly useful.",
+        "Not everyone has decorative gel window clings.",
+        "Cleaning window clings can be done with sex toy cleaner."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "70 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yijqtr/lpt_when_the_holidays_are_over_store_your/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "生活小窍门 - 节假日结束后，将装饰性凝胶窗贴储存在从侧面和底部切开的塑料文件保护袋中。",
+          "context": "谁知道储存节日窗贴可以这么简单？原来，塑料文件保护袋是装饰存储的无名英雄。",
+          "takeaways": [
+            "许多人发现这个技巧出乎意料地有用。",
+            "并不是每个人都有装饰性凝胶窗贴。",
+            "清洁窗贴可以使用性玩具清洁剂。"
+          ],
+          "trendLabel": "70 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yis62c",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "violet",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL West Highland White Terriers (Westies) were deliberately bred to have a white coat so as to not be mistaken for foxes during hunts. Colonel Edward Malcolm, a Scottish dog breeder, accidentally shot one of his dogs after mistaking it for a fox, and then decided to breed only white terriers.",
+      "context": "A tragic hunting mishap led to the creation of the West Highland White Terrier, proving that dog breeds can have unusual origins.",
+      "takeaways": [
+        "Westies were bred to hunt foxes but were primarily ground dogs for hunting underground.",
+        "Their thick tails were designed for easy retrieval from holes.",
+        "Some commenters question the practicality of Westies keeping up with foxes."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "2.7K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yis62c/til_west_highland_white_terriers_westies_were/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天我了解到西高地白梗（Westies）是为了在狩猎时避免误认狐狸而特意培育的。",
+          "context": "一次悲剧性的狩猎失误导致西高地白梗的诞生，证明了犬种的起源可以非常不同寻常。",
+          "takeaways": [
+            "西高地白梗被培育用于猎狐，但主要作为地下猎狗使用。",
+            "它们的粗壮尾巴是为了便于从洞中拉出。",
+            "一些评论者质疑西高地白梗是否能跟上狐狸的速度。"
+          ],
+          "trendLabel": "2.7K 赞"
         }
       }
     }
