@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-12T06:33:49+00:00",
+  "updatedAt": "2026-12-14T04:24:19+00:00",
   "cards": [
     {
-      "id": "reddit-1yihdl3",
+      "id": "reddit-1yk4wll",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "ocean",
+      "theme": "lime",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL modern anesthesia started by accident in 1844 when a dentist saw a man on laughing gas smash his shin and feel nothing. The next day, he had his own wisdom tooth pulled on it.",
-      "context": "Modern anesthesia owes its existence to a dentist's accidental discovery while enjoying laughing gas—proving that sometimes, pain relief is just a party away.",
+      "headline": "TIL Ancient Roman’s loved their pets as much as we do - “I am in tears, while carrying you to your last resting place, as much as I rejoiced when bringing you home with my own hands 15 years ago.”",
+      "context": "Turns out, ancient Romans had a soft spot for pets, feeling grief and joy much like we do today.",
       "takeaways": [
-        "Modern anesthesia revolutionized surgery, making it tolerable for patients.",
-        "Horace Wells believed in free access to pain relief, forgoing a patent.",
-        "Ether became a significant player in anesthesia just after laughing gas."
+        "Romans were relatable, sharing the same love for pets as we do.",
+        "Pet owners across history can connect with deep feelings of loss and joy.",
+        "Ancient evidence shows humans cared for sick pets, just like now."
       ],
       "topics": [
         "todayilearned"
@@ -24,42 +24,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "21.5K upvotes",
+      "trendLabel": "22.9K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yihdl3/til_modern_anesthesia_started_by_accident_in_1844/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yk4wll/til_ancient_romans_loved_their_pets_as_much_as_we/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天学到: 现代麻醉始于1844年的一次意外，当时一位牙医看到一个人在笑气下摔伤而没有感觉。",
-          "context": "现代麻醉的存在归功于一位牙医的意外发现，他在享受笑气时发现了这个痛苦的解决方案。",
+          "headline": "今天我学到了：古罗马人和我们一样爱他们的宠物",
+          "context": "事实证明，古罗马人对宠物有着柔软的心，感受着与我们今天相似的悲伤和快乐。",
           "takeaways": [
-            "现代麻醉彻底改变了手术，使患者能够忍受。",
-            "霍勒斯·威尔斯相信痛苦缓解应免费提供，因此放弃了专利。",
-            "醚在笑气之后不久成为麻醉的重要角色。"
+            "古罗马人与我们一样，对宠物的爱可见一斑。",
+            "历史上的宠物主人都能感同身受失去和快乐的深切情感。",
+            "古代证据显示人类像现在一样关心生病的宠物。"
           ],
-          "trendLabel": "21.5K 赞"
+          "trendLabel": "22.9K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yicymq",
+      "id": "reddit-1yjux4u",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "gold",
+      "theme": "violet",
       "eyebrow": "r/AskReddit",
-      "headline": "What's a subtle sign that someone is genuinely dangerous?",
-      "context": "Sometimes the most charming people have a dark side that only reveals itself when things don’t go their way.",
+      "headline": "Has anyone ever walked out after a person of authority said “If you don’t like it the door is right there” what happened to that person after?",
+      "context": "When authority figures toss out ultimatums, some employees choose the exit sign over compliance—what happens next is often the real story.",
       "takeaways": [
-        "Watch how someone reacts to rejection; it can reveal their true nature.",
-        "Those who see themselves as victims in every conflict may be hiding something.",
-        "Desperation can lead to dangerous behavior; be cautious of those who feel cornered."
+        "Standing up for safety can lead to leaving a toxic work environment.",
+        "Refusing unreasonable demands often leads to finding better job opportunities.",
+        "Walking out can be a powerful statement against poor management practices."
       ],
       "topics": [
         "askreddit"
@@ -67,28 +67,200 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "4.3K upvotes",
+      "trendLabel": "5K upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yicymq/whats_a_subtle_sign_that_someone_is_genuinely/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yjux4u/has_anyone_ever_walked_out_after_a_person_of/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "有什么微妙的迹象表明某人真的很危险？",
-          "context": "有时候，最有魅力的人在事情不如意时才会显露出他们黑暗的一面。",
+          "headline": "有没有人曾经在权威人士说“如果你不喜欢，门就在那”的时候走出去？那个人之后发生了什么？",
+          "context": "当权威人物抛出最后通牒时，一些员工选择了出口标志而不是顺从——接下来发生的事情往往才是重点。",
           "takeaways": [
-            "注意一个人对拒绝的反应，这可以揭示他们的真实本性。",
-            "在每个冲突中将自己视为受害者的人可能在隐藏某些东西。",
-            "绝望可能导致危险行为；要小心那些感到被逼入绝境的人。"
+            "坚守安全原则可能导致离开有毒的工作环境。",
+            "拒绝不合理的要求往往会找到更好的工作机会。",
+            "走出去可以成为对糟糕管理实践的有力声明。"
           ],
-          "trendLabel": "4.3K 赞"
+          "trendLabel": "5K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yi56w5",
+      "id": "reddit-1yjr6na",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "lime",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: If you can't stop binge-watching, stop in the middle of an episode, not at the end",
+      "context": "Struggling to stop binge-watching? Try pausing in the middle of episodes instead of at cliffhangers for a better chance to walk away.",
+      "takeaways": [
+        "Stopping mid-episode helps avoid cliffhangers that keep you watching.",
+        "This strategy might lead to abandoning shows if they drag on too long.",
+        "It's a tactic effective for movies and books too."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1.7K upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yjr6na/lpt_if_you_cant_stop_bingewatching_stop_in_the/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "生活小技巧：如果你无法停止追剧，不妨在一集的中间停止，而不是在结尾",
+          "context": "难以停止追剧？试着在集的中间暂停，而不是在悬念片段处，这样更容易离开。",
+          "takeaways": [
+            "在剧集的中间停止，有助于避免让你继续观看的悬念。",
+            "如果剧集拖得太长，这个策略可能导致放弃观看。",
+            "这招对电影和书籍也有效。"
+          ],
+          "trendLabel": "1.7K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yk4cjj",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "coral",
+      "eyebrow": "r/Dallas",
+      "headline": "Dear Porch Pirates:",
+      "context": "A parent turns the tables on porch pirates by preparing a unique surprise package for them after Christmas gifts were stolen.",
+      "takeaways": [
+        "Creative revenge can involve unconventional items like cat poop.",
+        "Many sympathize with the loss of Christmas gifts, encouraging updates on the situation.",
+        "Some suggest extreme measures for porch piracy retaliation."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "374 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1yk4cjj/dear_porch_pirates/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "亲爱的盗包者：",
+          "context": "一位家长在圣诞礼物被盗后，准备了一个独特的惊喜包裹来回击盗包者。",
+          "takeaways": [
+            "创造性的报复可以涉及不寻常的物品，比如猫粪。",
+            "许多人对失去圣诞礼物表示同情，并鼓励更新情况。",
+            "一些人建议采取极端措施来报复盗包行为。"
+          ],
+          "trendLabel": "374 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yk3c9z",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "violet",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL Imam Yahya, who ruled Yemen for 30 years until 1948, kept the country so isolated that he refused to be photographed, never left the Yemeni highlands, and never even saw his own country's coastline.",
+      "context": "Imam Yahya ruled Yemen for 30 years, but his isolationist tendencies were so extreme that he never even glimpsed the sea.",
+      "takeaways": [
+        "The title suggests national isolation, but it primarily highlights the ruler's personal seclusion.",
+        "Historical rulers often skipped the Hajj pilgrimage, which raises questions about their devotion.",
+        "Reddit may not be the best source for accurate historical insights."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "6.5K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yk3c9z/til_imam_yahya_who_ruled_yemen_for_30_years_until/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今日学到：亚哈雅伊玛目统治也门30年，保持国家如此孤立，以至于拒绝拍照，未曾离开也门高地，甚至未见国 coastline。",
+          "context": "亚哈雅伊玛目统治了也门30年，但他的孤立倾向如此极端，以至于他从未看到海洋。",
+          "takeaways": [
+            "标题暗示国家孤立，但主要强调的是统治者的个人隐居。",
+            "历史上的统治者常常跳过朝觐，这引发了对他们信仰的质疑。",
+            "Reddit可能不是获取准确历史见解的最佳来源。"
+          ],
+          "trendLabel": "6.5K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yk1fjx",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ink",
+      "eyebrow": "r/AskReddit",
+      "headline": "What’s the “smart kid” from your high school up to now?",
+      "context": "What paths have the genius kids from high school taken? Turns out, brilliance can lead to unexpected life choices.",
+      "takeaways": [
+        "Pursuing happiness can lead to surprising career shifts, like lumberjacking or managing a restaurant.",
+        "Not all smart kids follow traditional paths; some find fulfillment in unexpected roles.",
+        "Life's unpredictability sometimes leads to tragic outcomes, even for the brightest among us."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "3.4K upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yk1fjx/whats_the_smart_kid_from_your_high_school_up_to/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "你们高中里的“聪明孩子”现在怎么样了？",
+          "context": "高中时的天才们选择了怎样的发展道路？显然，聪明才智可能会引领他们走向意想不到的选择。",
+          "takeaways": [
+            "追求幸福可能导致意想不到的职业转变，比如做木匠或经营餐厅。",
+            "并非所有聪明的孩子都走传统路线；有些人在意想不到的角色中找到满足感。",
+            "生活的不可预测性有时会导致悲剧，甚至对最聪明的人也是如此。"
+          ],
+          "trendLabel": "3.4K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yjosio",
       "lane": [
         "for-you",
         "everyone",
@@ -97,12 +269,12 @@
       "cardType": "community-insight",
       "theme": "coral",
       "eyebrow": "r/LifeProTips",
-      "headline": "LPT-If you’re buying a gift for someone with a specific hobby, make sure they tell you an item they want or get a gift card",
-      "context": "Buying a gift for a hobbyist? You might want to skip the guesswork and just ask—or better yet, get a gift card.",
+      "headline": "LPT: Buy your avocados green, then stick them in the fridge as soon as they start getting even the tiniest bit soft.",
+      "context": "Are you tired of battling your avocados' ripeness? Discover the fridge trick that keeps them fresh and ready for your toast.",
       "takeaways": [
-        "Gifts related to hobbies can often miss the mark; ask for specific items instead.",
-        "Consumables related to hobbies can be safer gifts than guessing on gear.",
-        "Consider gifts unrelated to hobbies; people have interests beyond their pastime."
+        "Storing ripe avocados in the fridge can extend their freshness for a week or two.",
+        "Ripening avocados next to bananas can speed up the process.",
+        "Avoiding overripe avocados is possible with proper storage techniques."
       ],
       "topics": [
         "lifeprotips"
@@ -110,200 +282,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "1K upvotes",
+      "trendLabel": "791 upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yi56w5/lptif_youre_buying_a_gift_for_someone_with_a/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1yjosio/lpt_buy_your_avocados_green_then_stick_them_in/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "生活小贴士：如果你要给某个特定爱好的人买礼物，确保他们告诉你他们想要的物品或买一张礼品卡",
-          "context": "给爱好者买礼物？你可能想跳过猜测，直接问他们—或者更好，买张礼品卡。",
+          "headline": "小贴士：买绿色鳄梨，稍微变软后立即放入冰箱。",
+          "context": "厌倦了与鳄梨的成熟度作斗争？发现这个冰箱技巧，让它们保持新鲜，随时可以享用。",
           "takeaways": [
-            "与爱好相关的礼物往往不合适，最好询问具体物品。",
-            "与爱好相关的消耗品比猜测装备更安全。",
-            "考虑赠送与爱好无关的礼物；人们的兴趣不止于此。"
+            "将成熟的鳄梨放入冰箱可以延长一到两周的新鲜度。",
+            "将鳄梨放在香蕉旁边可以加速成熟过程。",
+            "通过正确的存储技巧可以避免过熟的鳄梨。"
           ],
-          "trendLabel": "1K 赞"
+          "trendLabel": "791 赞"
         }
       }
     },
     {
-      "id": "reddit-1yiomxl",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "violet",
-      "eyebrow": "r/Dallas",
-      "headline": "Found Dog near Highland Park area",
-      "context": "A small, abandoned dog is seeking a home in Highland Park, but the shelter's response was a little less than welcoming.",
-      "takeaways": [
-        "Fostering options are available as shelters can be risky for abandoned pets.",
-        "One commenter believes the found dog looks strikingly similar to their own.",
-        "Small dogs are often adopted more quickly than larger breeds."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "194 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yiomxl/found_dog_near_highland_park_area/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "在高地公园附近发现的狗",
-          "context": "一只被遗弃的小狗在高地公园寻求新家，但收容所的回应却不那么热情。",
-          "takeaways": [
-            "由于收容所对被遗弃的宠物风险较大，提供寄养选择。",
-            "有评论者认为这只被发现的狗与他们的狗惊人相似。",
-            "小狗通常比大狗更快被领养。"
-          ],
-          "trendLabel": "194 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yimlf5",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "gold",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL in 1991, a man secretly lived above the ceiling of Maine’s state library, stealing pudding cups from employees. After being discovered when his foot broke through a ceiling tile, he was sentenced to 25 hours of tutoring elementary school children in reading.",
-      "context": "A man lived undetected in a library ceiling, stealing pudding cups—until his foot crashed through a tile, leading to an unusual punishment.",
-      "takeaways": [
-        "Some people have lived secretly in unexpected places, like the Houston VA hospital.",
-        "Employees might hesitate to report strange occurrences, fearing disbelief themselves.",
-        "The missing pudding cups likely sparked amusing drama among the staff."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "16.4K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yimlf5/til_in_1991_a_man_secretly_lived_above_the/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "今天我知道：1991年，一名男子秘密居住在缅因州图书馆天花板上，偷窃员工的布丁杯。因脚踩破天花板被发现，最终被判25小时辅导小学生阅读。",
-          "context": "一名男子在图书馆天花板上隐秘生活，偷窃布丁杯，直到他的脚破坏了天花板，导致了不寻常的惩罚。",
-          "takeaways": [
-            "一些人在意想不到的地方秘密生活，比如休斯顿退伍军人医院。",
-            "员工可能会犹豫是否报告奇怪的事情，担心自己会被怀疑。",
-            "失踪的布丁杯可能在员工之间引发了有趣的戏剧。"
-          ],
-          "trendLabel": "16.4K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yile9h",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "gold",
-      "eyebrow": "r/AskReddit",
-      "headline": "Service industry workers of Reddit, what is your personal proof that we are in a recession?",
-      "context": "Service industry workers share their firsthand experiences of a recession, proving that sometimes, prices really do tell the most compelling story.",
-      "takeaways": [
-        "School meal accounts are increasingly negative, indicating families are struggling financially.",
-        "Restaurants are seeing more expensive orders, reflecting consumers' changing spending habits.",
-        "Healthcare visits are down as high deductibles deter patients from seeking care."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "1.8K upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yile9h/service_industry_workers_of_reddit_what_is_your/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "Reddit服务行业工作者，你有什么个人证据证明我们正处于经济衰退？",
-          "context": "服务行业工作者分享他们对经济衰退的第一手经历，价格的变化有时会讲述最引人入胜的故事。",
-          "takeaways": [
-            "学校餐饮账户越来越多处于负数，表明家庭经济压力加大。",
-            "餐厅的高价订单逐渐增多，反映消费者的消费习惯变化。",
-            "由于高额的自付额，医疗就诊人数减少。"
-          ],
-          "trendLabel": "1.8K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yitqr8",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "lime",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Use anti slip shower spray instead of mats/stickers",
-      "context": "Think bathmats are the only solution for slippery tubs? Think again—anti-slip spray might just be your new best friend.",
-      "takeaways": [
-        "Anti-slip spray lasts 6-12 months and can enhance safety in the tub.",
-        "Some users experienced accidents due to slippery surfaces, highlighting the importance of this solution.",
-        "Concerns about the spray's impact on plumbing were raised."
-      ],
-      "topics": [
-        "lifeprotips"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "537 upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yitqr8/lpt_use_anti_slip_shower_spray_instead_of/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "生活小窍门：使用防滑淋浴喷雾代替垫子/贴纸",
-          "context": "认为浴垫是防滑浴缸的唯一解决方案？再想想——防滑喷雾可能是你新的最佳选择。",
-          "takeaways": [
-            "防滑喷雾持续6-12个月，可以提高浴缸的安全性。",
-            "一些用户因光滑表面发生意外，强调了这一解决方案的重要性。",
-            "有人提出了喷雾对管道影响的担忧。"
-          ],
-          "trendLabel": "537 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yisb7s",
+      "id": "reddit-1yk5uoe",
       "lane": [
         "for-you",
         "everyone",
@@ -312,12 +312,12 @@
       "cardType": "local-trend",
       "theme": "lime",
       "eyebrow": "r/Dallas",
-      "headline": "Slot machines at bars. How?",
-      "context": "Wondering how slot machines are popping up in Texas bars? Turns out, they're just really creative skill games.",
+      "headline": "Thank you marathon runners! White Rock Lake isn’t the same without the gel packets. Anyone else notice the trail of litter?",
+      "context": "Marathon runners leave their mark, but it's not just on the scoreboard—it's also on the trail with a trail of gel packets.",
       "takeaways": [
-        "Slot machines are often classified as skill games to bypass gambling laws.",
-        "Players might pay inflated prices for drinks to 'enter' the sweepstakes and use the machines.",
-        "Controversial eight liners may face legal scrutiny in the upcoming Texas legislative session."
+        "Runners can easily find trash cans at aid stations to dispose of their litter.",
+        "Some individuals are actively cleaning up litter to help preserve natural spaces.",
+        "Many runners express frustration over the lack of responsibility regarding littering."
       ],
       "topics": [
         "dallas"
@@ -325,41 +325,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "103 upvotes",
+      "trendLabel": "206 upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yisb7s/slot_machines_at_bars_how/"
+          "url": "https://reddit.com/r/Dallas/comments/1yk5uoe/thank_you_marathon_runners_white_rock_lake_isnt/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "酒吧里的老虎机，怎么回事？",
-          "context": "想知道为什么德克萨斯州的酒吧里出现老虎机吗？原来，它们只是非常有创意的技巧游戏。",
+          "headline": "感谢马拉松跑者！白岩湖没有了能量胶包装，步道也变了样。有人注意到垃圾的踪迹吗？",
+          "context": "马拉松跑者留下他们的印记，但不仅仅是在成绩榜上——也在步道上留下了能量胶包装的痕迹。",
           "takeaways": [
-            "老虎机通常被归类为技巧游戏，以绕过赌博法律。",
-            "玩家可能需要以高价购买饮料来“参加”抽奖并使用这些机器。",
-            "有争议的八线游戏可能会在即将召开的德克萨斯立法会议上面临法律审查。"
+            "跑者在补给站可以轻松找到垃圾桶来处理垃圾。",
+            "一些人积极清理垃圾，以帮助保护自然环境。",
+            "许多跑者对乱扔垃圾的行为表示失望。"
           ],
-          "trendLabel": "103 赞"
+          "trendLabel": "206 赞"
         }
       }
     },
     {
-      "id": "reddit-1yigkwa",
+      "id": "reddit-1ykblx9",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "ink",
+      "theme": "coral",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL: Judy Guinness, a member of the Guinness brewing family, was awarded the Gold Medal in Fencing in the 1932 LA Olympics. However she notified the judges that they had wrongly decided twice in her favour and was subsequently awarded the silver medal instead.",
-      "context": "Judy Guinness traded a gold medal for integrity, proving that honesty can be the best award in sportsmanship.",
+      "headline": "TIL Author C.S. Lewis nominated his friend J.R.R. Tolkien for the Nobel Prize in Literature, but the committee rejected Tolkien, with one member stating that his prose “has not in any way measured up to storytelling of the highest quality.”",
+      "context": "C.S. Lewis's support for Tolkien highlights the irony of literary recognition, especially in a world that often overlooks genre fiction.",
       "takeaways": [
-        "True sportsmanship is worth more than a gold medal.",
-        "Integrity can overshadow accolades in the eyes of history."
+        "Tolkien faced mockery from colleagues despite his literary genius.",
+        "The Nobel Prize often reflects geographical biases in literature.",
+        "Genre fiction still struggles for respect compared to literary fiction."
       ],
       "topics": [
         "todayilearned"
@@ -367,27 +368,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "13.9K upvotes",
+      "trendLabel": "4.2K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yigkwa/til_judy_guinness_a_member_of_the_guinness/"
+          "url": "https://reddit.com/r/todayilearned/comments/1ykblx9/til_author_cs_lewis_nominated_his_friend_jrr/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天学到：吉尼斯酿酒家族成员朱迪·吉尼斯在1932年洛杉矶奥运会上获得击剑金牌，但她通知裁判错误判罚，最终获得银牌。",
-          "context": "朱迪·吉尼斯用诚信换来了金牌，证明了在体育精神中，诚实可能是最好的奖赏。",
+          "headline": "今天我学到：C.S.刘易斯提名他的朋友J.R.R.托尔金获得诺贝尔文学奖，但委员会拒绝了托尔金的提名。",
+          "context": "C.S.刘易斯对托尔金的支持凸显了文学认可的讽刺，尤其是在一个常常忽视类型小说的世界里。",
           "takeaways": [
-            "真正的体育精神比金牌更有价值。",
-            "在历史的眼中，诚信可以超越荣誉。"
+            "尽管才华横溢，托尔金却遭同事嘲笑。",
+            "诺贝尔奖常反映文学的地域偏见。",
+            "类型小说相比文学小说仍然难以获得尊重。"
           ],
-          "trendLabel": "13.9K 赞"
+          "trendLabel": "4.2K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yiptcp",
+      "id": "reddit-1yk2ju5",
       "lane": [
         "for-you",
         "everyone",
@@ -396,12 +398,12 @@
       "cardType": "community-insight",
       "theme": "ocean",
       "eyebrow": "r/AskReddit",
-      "headline": "What's a fictional death that genuinely upset you?",
-      "context": "Fictional deaths have a way of hitting harder than real life—especially when it involves beloved characters and a dramatic twist.",
+      "headline": "What's a city that's soft that people think is rough/dangerous?",
+      "context": "Cities often labeled as dangerous might just surprise you with their softer sides and misunderstood reputations.",
       "takeaways": [
-        "Old Dan and Little Ann's death in Where the Red Fern Grows leaves readers shattered.",
-        "Charlotte's poignant farewell in Charlotte's Web reminds us of the beauty of friendship.",
-        "Mufasa's tragic death in The Lion King showcases the impact of betrayal."
+        "Portland and many tourist areas in major cities are often seen as rough but are actually quite safe.",
+        "Tukwila, once called the 'Most Dangerous City in America,' is a bustling retail hub.",
+        "NYC has rough spots, but locals often see it as more nuanced than outsiders perceive."
       ],
       "topics": [
         "askreddit"
@@ -409,85 +411,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "738 upvotes",
+      "trendLabel": "996 upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yiptcp/whats_a_fictional_death_that_genuinely_upset_you/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yk2ju5/whats_a_city_thats_soft_that_people_think_is/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "让你真正感到难过的虚构角色之死是什么？",
-          "context": "虚构角色的死亡常常比现实更让人心痛，尤其是当它涉及到心爱的人物和戏剧性的反转时。",
+          "headline": "人们认为粗犷危险的城市有哪些其实很温柔？",
+          "context": "那些常被贴上危险标签的城市，可能会让你对它们的温柔面貌感到惊讶。",
           "takeaways": [
-            "《红溪树下》中老丹和小安的死亡让读者感到心碎。",
-            "《夏洛的网》中夏洛的动人告别提醒我们友谊的美好。",
-            "《狮子王》中穆法萨的悲惨死亡展示了背叛的影响。"
+            "波特兰和许多主要城市的旅游区常被视为粗犷，实际上相当安全。",
+            "图克威拉曾被称为“美国最危险城市”，但如今是一个繁忙的零售中心。",
+            "纽约有粗糙的地方，但当地人通常认为它比外界的看法更复杂。"
           ],
-          "trendLabel": "738 赞"
+          "trendLabel": "996 赞"
         }
       }
     },
     {
-      "id": "reddit-1yijqtr",
+      "id": "reddit-1yk5yzp",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "gold",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT - When the holidays are over, store your decorative gel window clings inside a plastic page protector cut open on the side and bottom.",
-      "context": "Who knew storing holiday window clings could be this easy? Turns out, a plastic page protector is the unsung hero of decoration storage.",
-      "takeaways": [
-        "Many found this tip surprisingly useful.",
-        "Not everyone has decorative gel window clings.",
-        "Cleaning window clings can be done with sex toy cleaner."
-      ],
-      "topics": [
-        "lifeprotips"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "70 upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yijqtr/lpt_when_the_holidays_are_over_store_your/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "生活小窍门 - 节假日结束后，将装饰性凝胶窗贴储存在从侧面和底部切开的塑料文件保护袋中。",
-          "context": "谁知道储存节日窗贴可以这么简单？原来，塑料文件保护袋是装饰存储的无名英雄。",
-          "takeaways": [
-            "许多人发现这个技巧出乎意料地有用。",
-            "并不是每个人都有装饰性凝胶窗贴。",
-            "清洁窗贴可以使用性玩具清洁剂。"
-          ],
-          "trendLabel": "70 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yis62c",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "violet",
+      "theme": "ocean",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL West Highland White Terriers (Westies) were deliberately bred to have a white coat so as to not be mistaken for foxes during hunts. Colonel Edward Malcolm, a Scottish dog breeder, accidentally shot one of his dogs after mistaking it for a fox, and then decided to breed only white terriers.",
-      "context": "A tragic hunting mishap led to the creation of the West Highland White Terrier, proving that dog breeds can have unusual origins.",
+      "headline": "TIL that future medieval Norwegian king Harald Hardrada fought all across the  Mediterranean in service to Byzantium and was called \"The Thunderbolt of the North\". His death in battle against the last Anglo Saxon king of England Ended the Viking age.",
+      "context": "Meet Harald Hardrada, a king whose life reads like an epic saga of battles and ambitions, ending the Viking age in a dramatic fashion.",
       "takeaways": [
-        "Westies were bred to hunt foxes but were primarily ground dogs for hunting underground.",
-        "Their thick tails were designed for easy retrieval from holes.",
-        "Some commenters question the practicality of Westies keeping up with foxes."
+        "The end of the Viking Age is debatable; raids continued long after 1066.",
+        "Hardrada's life was filled with legendary adventures from the Varangian Guard to his attempt at the English throne.",
+        "His story inspired a recent Age of Empires 2 campaign, showcasing his fascinating life."
       ],
       "topics": [
         "todayilearned"
@@ -495,23 +454,66 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "2.7K upvotes",
+      "trendLabel": "3.3K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yis62c/til_west_highland_white_terriers_westies_were/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yk5yzp/til_that_future_medieval_norwegian_king_harald/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我了解到西高地白梗（Westies）是为了在狩猎时避免误认狐狸而特意培育的。",
-          "context": "一次悲剧性的狩猎失误导致西高地白梗的诞生，证明了犬种的起源可以非常不同寻常。",
+          "headline": "今天我学到：未来的挪威国王哈拉尔德·哈德拉达曾在地中海各地作战，服务于拜占庭，被称为“北方的雷霆”。他在与英格兰最后一位盎格鲁-撒克逊国王的战斗中阵亡，结束了维京时代。",
+          "context": "了解哈拉尔德·哈德拉达，这位国王的生活如史诗般波澜壮阔，戏剧性地结束了维京时代。",
           "takeaways": [
-            "西高地白梗被培育用于猎狐，但主要作为地下猎狗使用。",
-            "它们的粗壮尾巴是为了便于从洞中拉出。",
-            "一些评论者质疑西高地白梗是否能跟上狐狸的速度。"
+            "维京时代的结束是有争议的；在1066年后，掠夺活动仍在继续。",
+            "哈德拉达的生活充满传说冒险，从瓦兰吉卫队到他试图争夺英王宝座。",
+            "他的故事激发了最近发布的《帝国时代2》战役，展示了他迷人的生活。"
           ],
-          "trendLabel": "2.7K 赞"
+          "trendLabel": "3.3K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ykbkyp",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ocean",
+      "eyebrow": "r/AskReddit",
+      "headline": "[Serious] HAM radio operators, what’s the creepiest thing you’ve experienced on the airwaves?",
+      "context": "Ever tuned into something so strange on the airwaves that it made you question reality? HAM operators share their creepiest experiences.",
+      "takeaways": [
+        "Some operators encountered unexplainable digital signals during their early days.",
+        "The Duga Radar, known as 'the woodpecker,' is a creepily intriguing radio phenomenon.",
+        "Not all stories are strictly HAM related, but they sure are fascinating."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "440 upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1ykbkyp/serious_ham_radio_operators_whats_the_creepiest/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "【严肃】HAM无线电操作员，您在波段上经历过的最诡异的事情是什么？",
+          "context": "有没有调频到某个奇怪的波段，让你怀疑现实？HAM操作员们分享他们最诡异的经历。",
+          "takeaways": [
+            "一些操作员在早期时遇到了无法解释的数字信号。",
+            "杜加雷达，被称为“啄木鸟”，是一个令人毛骨悚然的无线电现象。",
+            "并非所有故事都与HAM直接相关，但确实很迷人。"
+          ],
+          "trendLabel": "440 赞"
         }
       }
     }
