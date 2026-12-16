@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-14T04:24:19+00:00",
+  "updatedAt": "2026-12-16T06:34:16+00:00",
   "cards": [
     {
-      "id": "reddit-1yk4wll",
+      "id": "reddit-1ylo71e",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "lime",
+      "theme": "gold",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL Ancient Roman’s loved their pets as much as we do - “I am in tears, while carrying you to your last resting place, as much as I rejoiced when bringing you home with my own hands 15 years ago.”",
-      "context": "Turns out, ancient Romans had a soft spot for pets, feeling grief and joy much like we do today.",
+      "headline": "TIL that in the 1970s, two patients contracted fatal Creutzfeldt-Jakob disease from contaminated brain electrodes. Despite further sterilization attempts and two years in storage, the same electrodes subsequently transmitted the disease to a chimpanzee.",
+      "context": "In the 1970s, contaminated brain electrodes not only caused fatal prion disease in patients but also had a second chance with a chimpanzee. Spoiler: it didn't end well.",
       "takeaways": [
-        "Romans were relatable, sharing the same love for pets as we do.",
-        "Pet owners across history can connect with deep feelings of loss and joy.",
-        "Ancient evidence shows humans cared for sick pets, just like now."
+        "Prion diseases are notoriously hard to eliminate, making them particularly frightening.",
+        "In cases of suspected prion disease, diagnostic testing is often skipped to avoid contamination.",
+        "Prions can cause multiple types of diseases across various species, highlighting their complexity."
       ],
       "topics": [
         "todayilearned"
@@ -24,42 +24,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "22.9K upvotes",
+      "trendLabel": "19.7K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yk4wll/til_ancient_romans_loved_their_pets_as_much_as_we/"
+          "url": "https://reddit.com/r/todayilearned/comments/1ylo71e/til_that_in_the_1970s_two_patients_contracted/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我学到了：古罗马人和我们一样爱他们的宠物",
-          "context": "事实证明，古罗马人对宠物有着柔软的心，感受着与我们今天相似的悲伤和快乐。",
+          "headline": "今天我学到：在1970年代，两名患者因受污染的脑电极感染致命的克雅氏病。",
+          "context": "在1970年代，受污染的脑电极不仅导致患者死亡，还在与一只黑猩猩的二次接触中重演了悲剧。",
           "takeaways": [
-            "古罗马人与我们一样，对宠物的爱可见一斑。",
-            "历史上的宠物主人都能感同身受失去和快乐的深切情感。",
-            "古代证据显示人类像现在一样关心生病的宠物。"
+            "朊病毒病因难以消灭而令人恐惧。",
+            "在疑似朊病毒病的情况下，通常会跳过诊断测试以避免污染。",
+            "朊病毒可以引起多种物种的多种疾病，凸显其复杂性。"
           ],
-          "trendLabel": "22.9K 赞"
+          "trendLabel": "19.7K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yjux4u",
+      "id": "reddit-1yluuk9",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "violet",
+      "theme": "ocean",
       "eyebrow": "r/AskReddit",
-      "headline": "Has anyone ever walked out after a person of authority said “If you don’t like it the door is right there” what happened to that person after?",
-      "context": "When authority figures toss out ultimatums, some employees choose the exit sign over compliance—what happens next is often the real story.",
+      "headline": "Men whose divorces really did come out of nowhere, what's your story?",
+      "context": "Divorces can hit like a surprise party you never wanted—some men share their bewildering stories of sudden marital breakdowns.",
       "takeaways": [
-        "Standing up for safety can lead to leaving a toxic work environment.",
-        "Refusing unreasonable demands often leads to finding better job opportunities.",
-        "Walking out can be a powerful statement against poor management practices."
+        "Many divorces can occur without warning, leaving partners shocked and confused.",
+        "Life changes, like discovering family secrets, can dramatically alter relationships.",
+        "Sometimes, what seems fine on the surface hides deeper issues."
       ],
       "topics": [
         "askreddit"
@@ -67,42 +67,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "5K upvotes",
+      "trendLabel": "1.6K upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yjux4u/has_anyone_ever_walked_out_after_a_person_of/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yluuk9/men_whose_divorces_really_did_come_out_of_nowhere/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "有没有人曾经在权威人士说“如果你不喜欢，门就在那”的时候走出去？那个人之后发生了什么？",
-          "context": "当权威人物抛出最后通牒时，一些员工选择了出口标志而不是顺从——接下来发生的事情往往才是重点。",
+          "headline": "经历突如其来的离婚的男性，讲述他们的故事",
+          "context": "离婚就像你不想要的惊喜派对，有些男性分享了他们婚姻破裂的困惑故事。",
           "takeaways": [
-            "坚守安全原则可能导致离开有毒的工作环境。",
-            "拒绝不合理的要求往往会找到更好的工作机会。",
-            "走出去可以成为对糟糕管理实践的有力声明。"
+            "许多离婚在没有预警的情况下发生，让伴侣感到震惊和困惑。",
+            "生活变化，比如发现家庭秘密，可以极大地改变关系。",
+            "有时，看似正常的表象下隐藏着更深层次的问题。"
           ],
-          "trendLabel": "5K 赞"
+          "trendLabel": "1.6K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yjr6na",
+      "id": "reddit-1yluku1",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "lime",
+      "theme": "gold",
       "eyebrow": "r/LifeProTips",
-      "headline": "LPT: If you can't stop binge-watching, stop in the middle of an episode, not at the end",
-      "context": "Struggling to stop binge-watching? Try pausing in the middle of episodes instead of at cliffhangers for a better chance to walk away.",
+      "headline": "LPT: Yearly reminder to check your health insurance benefits for discounts on gym memberships.",
+      "context": "As the new year approaches, don't forget to check your health insurance for potential gym membership discounts—your wallet will thank you.",
       "takeaways": [
-        "Stopping mid-episode helps avoid cliffhangers that keep you watching.",
-        "This strategy might lead to abandoning shows if they drag on too long.",
-        "It's a tactic effective for movies and books too."
+        "Some plans offer extensive gym access for low monthly fees.",
+        "Fitness reimbursements might be available, though they can be taxable.",
+        "January gym crowds shouldn't deter you; everyone is welcome."
       ],
       "topics": [
         "lifeprotips"
@@ -110,28 +110,200 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "1.7K upvotes",
+      "trendLabel": "511 upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yjr6na/lpt_if_you_cant_stop_bingewatching_stop_in_the/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1yluku1/lpt_yearly_reminder_to_check_your_health/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "生活小技巧：如果你无法停止追剧，不妨在一集的中间停止，而不是在结尾",
-          "context": "难以停止追剧？试着在集的中间暂停，而不是在悬念片段处，这样更容易离开。",
+          "headline": "生活小技巧：每年提醒检查健康保险福利以获取健身房会员折扣。",
+          "context": "随着新年的临近，别忘了检查你的健康保险是否有健身房会员折扣——你的钱包会感谢你。",
           "takeaways": [
-            "在剧集的中间停止，有助于避免让你继续观看的悬念。",
-            "如果剧集拖得太长，这个策略可能导致放弃观看。",
-            "这招对电影和书籍也有效。"
+            "一些计划以低月费提供广泛的健身房访问权限。",
+            "可能会有健身费用报销，但可能需要缴税。",
+            "一月的健身房人潮不应阻止你加入；欢迎所有人。"
           ],
-          "trendLabel": "1.7K 赞"
+          "trendLabel": "511 赞"
         }
       }
     },
     {
-      "id": "reddit-1yk4cjj",
+      "id": "reddit-1ylkq85",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "lime",
+      "eyebrow": "r/Dallas",
+      "headline": "Pompeii exhibition opens at the Dallas Museum of Art",
+      "context": "Discover the decadent delights of ancient Pompeii at the Dallas Museum of Art, where history and art collide in a mosaic of experiences.",
+      "takeaways": [
+        "The exhibit takes about 1.5 hours to fully appreciate, featuring highlights like the Cave Canem mosaic.",
+        "Visitors are captivated by the immersive experience, even unmasking themselves to musicians.",
+        "Many are curious about connections to the Cambridge Latin Course and Caecilius."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "215 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1ylkq85/pompeii_exhibition_opens_at_the_dallas_museum_of/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "庞贝展览在达拉斯美术馆开幕",
+          "context": "在达拉斯美术馆，探索古代庞贝的奢华魅力，历史与艺术在此交汇，带来丰富的体验。",
+          "takeaways": [
+            "展览需约1.5小时才能充分欣赏，亮点包括洞犬马赛克。",
+            "参观者被沉浸式体验所吸引，甚至为音乐家摘下面具。",
+            "许多人对与剑桥拉丁课程及凯基利乌斯的联系感到好奇。"
+          ],
+          "trendLabel": "215 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ylpuzw",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL that the Alaska Zoo was founded after a grocery store owner won a tissue paper sales competition in 1966 and chose a baby elephant instead of the $3,000 cash prize. The elephant's arrival eventually inspired the creation of the zoo.",
+      "context": "In 1966, a grocery store owner won an elephant instead of cash, leading to the creation of the Alaska Zoo—a wild prize choice.",
+      "takeaways": [
+        "Annabelle the elephant became a local celebrity, known for her abstract paintings.",
+        "Questions abound about the logistics of caring for an elephant in Alaska before a zoo existed.",
+        "The ethics of prize choices in the past seem quite questionable today."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "8K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1ylpuzw/til_that_the_alaska_zoo_was_founded_after_a/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "有人在1966年赢得了一个小象，结果创办了阿拉斯加动物园。",
+          "context": "1966年，一位杂货店老板赢得了一头小象而不是现金，导致了阿拉斯加动物园的创立——真是个疯狂的奖品选择。",
+          "takeaways": [
+            "安娜贝尔这头大象因其抽象画作而成为当地名人。",
+            "关于在阿拉斯加没有动物园的情况下如何照顾大象的问题令人困惑。",
+            "过去奖品选择的伦理在今天看来似乎相当可疑。"
+          ],
+          "trendLabel": "8K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ylwpkk",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "coral",
+      "eyebrow": "r/AskReddit",
+      "headline": "What baby name immediately makes you lose all respect for the parents and why?",
+      "context": "Discover the names that make people question parenting choices, from fruity monikers to perplexing spellings.",
+      "takeaways": [
+        "Unique names can lead to professional challenges later in life.",
+        "Creative spellings of common names often miss the mark.",
+        "Some names spark immediate judgment from others."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1.5K upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1ylwpkk/what_baby_name_immediately_makes_you_lose_all/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "什么婴儿名字让你对父母失去尊重，为什么？",
+          "context": "发现那些让人质疑父母选择的名字，从水果般的名字到令人困惑的拼写。",
+          "takeaways": [
+            "独特的名字可能在未来的职业生涯中带来挑战。",
+            "常见名字的创意拼写往往不尽人意。",
+            "一些名字立即引发他人的评判。"
+          ],
+          "trendLabel": "1.5K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ylzx9w",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "violet",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: Contain unexpected sink leaks by storing cleaning supplies in a plastic tote underneath the plumbing",
+      "context": "A simple tote could save your cleaning supplies—and your sanity—by catching sneaky sink leaks before they wreak havoc.",
+      "takeaways": [
+        "Using a tote can help spot leaks early, but it's not a foolproof solution.",
+        "Consider investing in leak detectors for more reliable protection.",
+        "Silicone liners can provide extra peace of mind under sinks."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "107 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1ylzx9w/lpt_contain_unexpected_sink_leaks_by_storing/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "LPT: 用塑料托盘储存清洁用品以应对意外的水槽漏水",
+          "context": "一个简单的托盘可以在水槽漏水前捕捉到小意外，拯救你的清洁用品和理智。",
+          "takeaways": [
+            "使用托盘可以帮助及早发现漏水，但并不是万无一失的解决方案。",
+            "考虑投资漏水探测器以获得更可靠的保护。",
+            "在水槽下使用硅胶垫可以额外提供安心。"
+          ],
+          "trendLabel": "107 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ylw5qo",
       "lane": [
         "for-you",
         "everyone",
@@ -140,12 +312,12 @@
       "cardType": "local-trend",
       "theme": "coral",
       "eyebrow": "r/Dallas",
-      "headline": "Dear Porch Pirates:",
-      "context": "A parent turns the tables on porch pirates by preparing a unique surprise package for them after Christmas gifts were stolen.",
+      "headline": "Night drives within 30 min-1 hr",
+      "context": "Need a quiet place for an existential crisis drive in DFW? Here are some dark roads and serene lakes to contemplate life.",
       "takeaways": [
-        "Creative revenge can involve unconventional items like cat poop.",
-        "Many sympathize with the loss of Christmas gifts, encouraging updates on the situation.",
-        "Some suggest extreme measures for porch piracy retaliation."
+        "FM 4 towards Palo Pinto offers a quiet and fun drive.",
+        "Lake Ray Hubbard's windsurfing beach is great for moonlit reflections.",
+        "White Rock Lake is perfect for a scenic drive and a good scream."
       ],
       "topics": [
         "dallas"
@@ -153,42 +325,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "374 upvotes",
+      "trendLabel": "45 upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yk4cjj/dear_porch_pirates/"
+          "url": "https://reddit.com/r/Dallas/comments/1ylw5qo/night_drives_within_30_min1_hr/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "亲爱的盗包者：",
-          "context": "一位家长在圣诞礼物被盗后，准备了一个独特的惊喜包裹来回击盗包者。",
+          "headline": "德克萨斯州DFW地区的夜间驾驶",
+          "context": "想在DFW寻找一个安静的地方进行一次存在主义危机驾驶吗？这里有一些幽暗的道路和宁静的湖泊供你沉思人生。",
           "takeaways": [
-            "创造性的报复可以涉及不寻常的物品，比如猫粪。",
-            "许多人对失去圣诞礼物表示同情，并鼓励更新情况。",
-            "一些人建议采取极端措施来报复盗包行为。"
+            "前往Palo Pinto的FM 4提供了一条安静而有趣的驾驶路线。",
+            "哈伯湖的风帆海滩非常适合月光下的反思。",
+            "白岩湖非常适合风景驾驶和释放情绪。"
           ],
-          "trendLabel": "374 赞"
+          "trendLabel": "45 赞"
         }
       }
     },
     {
-      "id": "reddit-1yk3c9z",
+      "id": "reddit-1yly5bu",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "violet",
+      "theme": "ink",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL Imam Yahya, who ruled Yemen for 30 years until 1948, kept the country so isolated that he refused to be photographed, never left the Yemeni highlands, and never even saw his own country's coastline.",
-      "context": "Imam Yahya ruled Yemen for 30 years, but his isolationist tendencies were so extreme that he never even glimpsed the sea.",
+      "headline": "TIL that in 2015, after passing Ryan's Law, Ontario became the first province in Canada to require schools to let students carry their inhalers. The law was named after 12-year-old Ryan Gibbons, who died after suffering an asthma attack at recess while his inhaler was locked in the office.",
+      "context": "In Ontario, students can now carry inhalers, thanks to Ryan's Law—because locking away lifesaving medication seemed like a good idea at the time.",
       "takeaways": [
-        "The title suggests national isolation, but it primarily highlights the ruler's personal seclusion.",
-        "Historical rulers often skipped the Hajj pilgrimage, which raises questions about their devotion.",
-        "Reddit may not be the best source for accurate historical insights."
+        "It’s baffling that schools would restrict access to essential medications for children.",
+        "Many adults recall carrying their inhalers without issue in their school days.",
+        "Ryan's tragic story highlights the importance of accessible asthma management in schools."
       ],
       "topics": [
         "todayilearned"
@@ -196,28 +368,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "6.5K upvotes",
+      "trendLabel": "3.9K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yk3c9z/til_imam_yahya_who_ruled_yemen_for_30_years_until/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yly5bu/til_that_in_2015_after_passing_ryans_law_ontario/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今日学到：亚哈雅伊玛目统治也门30年，保持国家如此孤立，以至于拒绝拍照，未曾离开也门高地，甚至未见国 coastline。",
-          "context": "亚哈雅伊玛目统治了也门30年，但他的孤立倾向如此极端，以至于他从未看到海洋。",
+          "headline": "今天我学到：2015年，安大略省成为加拿大第一个要求学校允许学生携带吸入器的省份。",
+          "context": "在安大略省，学生现在可以携带吸入器，这得益于瑞安法——因为把救命药锁起来曾被认为是个好主意。",
           "takeaways": [
-            "标题暗示国家孤立，但主要强调的是统治者的个人隐居。",
-            "历史上的统治者常常跳过朝觐，这引发了对他们信仰的质疑。",
-            "Reddit可能不是获取准确历史见解的最佳来源。"
+            "学校限制儿童接触基本药物的做法令人费解。",
+            "许多成年人回忆起在上学时毫无问题地携带吸入器。",
+            "瑞安的悲剧故事突显了学校中可及的哮喘管理的重要性。"
           ],
-          "trendLabel": "6.5K 赞"
+          "trendLabel": "3.9K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yk1fjx",
+      "id": "reddit-1ylskap",
       "lane": [
         "for-you",
         "everyone",
@@ -226,12 +398,12 @@
       "cardType": "community-insight",
       "theme": "ink",
       "eyebrow": "r/AskReddit",
-      "headline": "What’s the “smart kid” from your high school up to now?",
-      "context": "What paths have the genius kids from high school taken? Turns out, brilliance can lead to unexpected life choices.",
+      "headline": "What's a rumor about a celebrity that you think is true?",
+      "context": "From DJ Khaled's literacy to Kanye's culinary preferences, celebrity rumors often blur the line between fact and fiction.",
       "takeaways": [
-        "Pursuing happiness can lead to surprising career shifts, like lumberjacking or managing a restaurant.",
-        "Not all smart kids follow traditional paths; some find fulfillment in unexpected roles.",
-        "Life's unpredictability sometimes leads to tragic outcomes, even for the brightest among us."
+        "Many believe DJ Khaled struggles with reading.",
+        "There are persistent rumors about John Travolta's sexuality.",
+        "Some think outrageous celebrity baby names serve a purpose."
       ],
       "topics": [
         "askreddit"
@@ -239,42 +411,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "3.4K upvotes",
+      "trendLabel": "1.2K upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yk1fjx/whats_the_smart_kid_from_your_high_school_up_to/"
+          "url": "https://reddit.com/r/AskReddit/comments/1ylskap/whats_a_rumor_about_a_celebrity_that_you_think_is/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "你们高中里的“聪明孩子”现在怎么样了？",
-          "context": "高中时的天才们选择了怎样的发展道路？显然，聪明才智可能会引领他们走向意想不到的选择。",
+          "headline": "你认为哪个关于名人的谣言是真的？",
+          "context": "从DJ Khaled的识字能力到Kanye的饮食偏好，名人谣言常常模糊了事实与虚构的界限。",
           "takeaways": [
-            "追求幸福可能导致意想不到的职业转变，比如做木匠或经营餐厅。",
-            "并非所有聪明的孩子都走传统路线；有些人在意想不到的角色中找到满足感。",
-            "生活的不可预测性有时会导致悲剧，甚至对最聪明的人也是如此。"
+            "许多人认为DJ Khaled的阅读能力有问题。",
+            "关于John Travolta性取向的谣言依然存在。",
+            "一些人认为夸张的名人宝宝名字是有目的的。"
           ],
-          "trendLabel": "3.4K 赞"
+          "trendLabel": "1.2K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yjosio",
+      "id": "reddit-1ym0laa",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "coral",
+      "theme": "lime",
       "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Buy your avocados green, then stick them in the fridge as soon as they start getting even the tiniest bit soft.",
-      "context": "Are you tired of battling your avocados' ripeness? Discover the fridge trick that keeps them fresh and ready for your toast.",
+      "headline": "LPT Don’t confuse someone who helps you with someone who takes responsibility.",
+      "context": "When managing your mental load, remember: a true partner acts without being asked, while a helper might just be a reluctant assistant.",
       "takeaways": [
-        "Storing ripe avocados in the fridge can extend their freshness for a week or two.",
-        "Ripening avocados next to bananas can speed up the process.",
-        "Avoiding overripe avocados is possible with proper storage techniques."
+        "Reinforcing behavior can create a feedback loop in relationships.",
+        "Effective communication is key to understanding roles and responsibilities.",
+        "Be cautious about relationship advice from questionable sources."
       ],
       "topics": [
         "lifeprotips"
@@ -282,85 +454,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "791 upvotes",
+      "trendLabel": "39 upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yjosio/lpt_buy_your_avocados_green_then_stick_them_in/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1ym0laa/lpt_dont_confuse_someone_who_helps_you_with/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "小贴士：买绿色鳄梨，稍微变软后立即放入冰箱。",
-          "context": "厌倦了与鳄梨的成熟度作斗争？发现这个冰箱技巧，让它们保持新鲜，随时可以享用。",
+          "headline": "生活小贴士：不要把帮助你的人和负责的人混淆。",
+          "context": "在管理心理负担时，记住：真正的伴侣会主动行动，而帮助者可能只是一个勉强的助手。",
           "takeaways": [
-            "将成熟的鳄梨放入冰箱可以延长一到两周的新鲜度。",
-            "将鳄梨放在香蕉旁边可以加速成熟过程。",
-            "通过正确的存储技巧可以避免过熟的鳄梨。"
+            "强化行为可能在关系中形成反馈循环。",
+            "有效沟通是理解角色和责任的关键。",
+            "对可疑来源的关系建议要保持谨慎。"
           ],
-          "trendLabel": "791 赞"
+          "trendLabel": "39 赞"
         }
       }
     },
     {
-      "id": "reddit-1yk5uoe",
+      "id": "reddit-1ylw7m6",
       "lane": [
         "for-you",
         "everyone",
-        "dallas"
+        "other-worlds"
       ],
-      "cardType": "local-trend",
+      "cardType": "community-insight",
       "theme": "lime",
-      "eyebrow": "r/Dallas",
-      "headline": "Thank you marathon runners! White Rock Lake isn’t the same without the gel packets. Anyone else notice the trail of litter?",
-      "context": "Marathon runners leave their mark, but it's not just on the scoreboard—it's also on the trail with a trail of gel packets.",
-      "takeaways": [
-        "Runners can easily find trash cans at aid stations to dispose of their litter.",
-        "Some individuals are actively cleaning up litter to help preserve natural spaces.",
-        "Many runners express frustration over the lack of responsibility regarding littering."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "206 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yk5uoe/thank_you_marathon_runners_white_rock_lake_isnt/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "感谢马拉松跑者！白岩湖没有了能量胶包装，步道也变了样。有人注意到垃圾的踪迹吗？",
-          "context": "马拉松跑者留下他们的印记，但不仅仅是在成绩榜上——也在步道上留下了能量胶包装的痕迹。",
-          "takeaways": [
-            "跑者在补给站可以轻松找到垃圾桶来处理垃圾。",
-            "一些人积极清理垃圾，以帮助保护自然环境。",
-            "许多跑者对乱扔垃圾的行为表示失望。"
-          ],
-          "trendLabel": "206 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ykblx9",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "coral",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL Author C.S. Lewis nominated his friend J.R.R. Tolkien for the Nobel Prize in Literature, but the committee rejected Tolkien, with one member stating that his prose “has not in any way measured up to storytelling of the highest quality.”",
-      "context": "C.S. Lewis's support for Tolkien highlights the irony of literary recognition, especially in a world that often overlooks genre fiction.",
+      "headline": "TIL The most common age of adult death in the 1700’s was around 70.",
+      "context": "Turns out, surviving childhood was the real test; if you made it, you had a decent shot at 70.",
       "takeaways": [
-        "Tolkien faced mockery from colleagues despite his literary genius.",
-        "The Nobel Prize often reflects geographical biases in literature.",
-        "Genre fiction still struggles for respect compared to literary fiction."
+        "Infant mortality rates skew perceptions of average lifespans.",
+        "Surviving to adulthood greatly increases life expectancy.",
+        "Today's average adult death age in the US is 87."
       ],
       "topics": [
         "todayilearned"
@@ -368,152 +497,23 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "4.2K upvotes",
+      "trendLabel": "2.7K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ykblx9/til_author_cs_lewis_nominated_his_friend_jrr/"
+          "url": "https://reddit.com/r/todayilearned/comments/1ylw7m6/til_the_most_common_age_of_adult_death_in_the/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我学到：C.S.刘易斯提名他的朋友J.R.R.托尔金获得诺贝尔文学奖，但委员会拒绝了托尔金的提名。",
-          "context": "C.S.刘易斯对托尔金的支持凸显了文学认可的讽刺，尤其是在一个常常忽视类型小说的世界里。",
+          "headline": "今天我了解到18世纪成年人的死亡年龄最常见在70岁左右。",
+          "context": "原来，活过童年才是关键；如果你活过来了，活到70岁的把握还不错。",
           "takeaways": [
-            "尽管才华横溢，托尔金却遭同事嘲笑。",
-            "诺贝尔奖常反映文学的地域偏见。",
-            "类型小说相比文学小说仍然难以获得尊重。"
+            "婴儿死亡率扭曲了对平均寿命的认知。",
+            "活到成年大大增加了预期寿命。",
+            "今天美国成年人的平均死亡年龄是87岁。"
           ],
-          "trendLabel": "4.2K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yk2ju5",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ocean",
-      "eyebrow": "r/AskReddit",
-      "headline": "What's a city that's soft that people think is rough/dangerous?",
-      "context": "Cities often labeled as dangerous might just surprise you with their softer sides and misunderstood reputations.",
-      "takeaways": [
-        "Portland and many tourist areas in major cities are often seen as rough but are actually quite safe.",
-        "Tukwila, once called the 'Most Dangerous City in America,' is a bustling retail hub.",
-        "NYC has rough spots, but locals often see it as more nuanced than outsiders perceive."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "996 upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yk2ju5/whats_a_city_thats_soft_that_people_think_is/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "人们认为粗犷危险的城市有哪些其实很温柔？",
-          "context": "那些常被贴上危险标签的城市，可能会让你对它们的温柔面貌感到惊讶。",
-          "takeaways": [
-            "波特兰和许多主要城市的旅游区常被视为粗犷，实际上相当安全。",
-            "图克威拉曾被称为“美国最危险城市”，但如今是一个繁忙的零售中心。",
-            "纽约有粗糙的地方，但当地人通常认为它比外界的看法更复杂。"
-          ],
-          "trendLabel": "996 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yk5yzp",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ocean",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL that future medieval Norwegian king Harald Hardrada fought all across the  Mediterranean in service to Byzantium and was called \"The Thunderbolt of the North\". His death in battle against the last Anglo Saxon king of England Ended the Viking age.",
-      "context": "Meet Harald Hardrada, a king whose life reads like an epic saga of battles and ambitions, ending the Viking age in a dramatic fashion.",
-      "takeaways": [
-        "The end of the Viking Age is debatable; raids continued long after 1066.",
-        "Hardrada's life was filled with legendary adventures from the Varangian Guard to his attempt at the English throne.",
-        "His story inspired a recent Age of Empires 2 campaign, showcasing his fascinating life."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "3.3K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yk5yzp/til_that_future_medieval_norwegian_king_harald/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "今天我学到：未来的挪威国王哈拉尔德·哈德拉达曾在地中海各地作战，服务于拜占庭，被称为“北方的雷霆”。他在与英格兰最后一位盎格鲁-撒克逊国王的战斗中阵亡，结束了维京时代。",
-          "context": "了解哈拉尔德·哈德拉达，这位国王的生活如史诗般波澜壮阔，戏剧性地结束了维京时代。",
-          "takeaways": [
-            "维京时代的结束是有争议的；在1066年后，掠夺活动仍在继续。",
-            "哈德拉达的生活充满传说冒险，从瓦兰吉卫队到他试图争夺英王宝座。",
-            "他的故事激发了最近发布的《帝国时代2》战役，展示了他迷人的生活。"
-          ],
-          "trendLabel": "3.3K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ykbkyp",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ocean",
-      "eyebrow": "r/AskReddit",
-      "headline": "[Serious] HAM radio operators, what’s the creepiest thing you’ve experienced on the airwaves?",
-      "context": "Ever tuned into something so strange on the airwaves that it made you question reality? HAM operators share their creepiest experiences.",
-      "takeaways": [
-        "Some operators encountered unexplainable digital signals during their early days.",
-        "The Duga Radar, known as 'the woodpecker,' is a creepily intriguing radio phenomenon.",
-        "Not all stories are strictly HAM related, but they sure are fascinating."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "440 upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ykbkyp/serious_ham_radio_operators_whats_the_creepiest/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "【严肃】HAM无线电操作员，您在波段上经历过的最诡异的事情是什么？",
-          "context": "有没有调频到某个奇怪的波段，让你怀疑现实？HAM操作员们分享他们最诡异的经历。",
-          "takeaways": [
-            "一些操作员在早期时遇到了无法解释的数字信号。",
-            "杜加雷达，被称为“啄木鸟”，是一个令人毛骨悚然的无线电现象。",
-            "并非所有故事都与HAM直接相关，但确实很迷人。"
-          ],
-          "trendLabel": "440 赞"
+          "trendLabel": "2.7K 赞"
         }
       }
     }
