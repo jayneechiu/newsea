@@ -1,94 +1,8 @@
 {
-  "updatedAt": "2026-12-17T18:26:44+00:00",
+  "updatedAt": "2026-12-19T17:38:02+00:00",
   "cards": [
     {
-      "id": "reddit-1ymkc1l",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "lime",
-      "eyebrow": "r/AskReddit",
-      "headline": "Would you support the next Democratic president demolishing Trump's ballroom and re-building the White House's East Wing? Why or why not?",
-      "context": "A new president could face a tough decision: demolish a controversial ballroom or embrace a 'return to normalcy'?",
-      "takeaways": [
-        "Many believe Trump's legacy should be erased from public spaces.",
-        "Concerns about government spending on such projects are prevalent.",
-        "The East Wing's historical significance is a key point in the debate."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "13.8K upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ymkc1l/would_you_support_the_next_democratic_president/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "你会支持下一位民主党总统拆除特朗普的舞厅并重建白宫东翼吗？为什么？",
-          "context": "新总统可能面临一个艰难的决定：拆除一个有争议的舞厅，还是接受'回归正常'？",
-          "takeaways": [
-            "许多人认为特朗普的遗产应该从公共空间中抹去。",
-            "对政府在此类项目上花费资金的担忧很普遍。",
-            "东翼的历史意义是辩论中的一个关键点。"
-          ],
-          "trendLabel": "13.8K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ymwmhp",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ocean",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL that the original title of the 1999 film American Pie, as a script, was \"Untitled Teenage Sex Comedy That Can Be Made For Under $10 Million That Most Readers Will Probably Hate But I Think You Will Love\". The film's final budget ended up being $11 million.",
-      "context": "Did you know the original title of American Pie was a tongue-in-cheek mouthful that hinted at its budget woes?",
-      "takeaways": [
-        "Eugene Levy's character is now seen as a great dad in modern cinema.",
-        "The title cleverly aimed to catch the eye of studio executives.",
-        "Budget overruns can lead to creative title changes."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "9.7K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ymwmhp/til_that_the_original_title_of_the_1999_film/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "原片名为《未命名的青少年性喜剧，预算低于1000万美元，读者可能会讨厌，但我相信你会喜欢》的1999年电影《美国派》",
-          "context": "你知道《美国派》的原片名是个调侃的长句，暗示了其预算问题吗？",
-          "takeaways": [
-            "尤金·列维的角色现在被视为现代电影中的伟大父亲。",
-            "这个标题巧妙地旨在吸引制片公司的注意。",
-            "预算超支可能导致创意标题的变化。"
-          ],
-          "trendLabel": "9.7K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ymu4gj",
+      "id": "reddit-1yohibr",
       "lane": [
         "for-you",
         "everyone",
@@ -96,13 +10,140 @@
       ],
       "cardType": "community-insight",
       "theme": "coral",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Getting Glasses that work as you get older",
-      "context": "As your eyes age, ensuring you understand your glasses can save you from feeling dizzy and unbalanced—no one wants to be the office pinball.",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL Elvis Presley was declared persona non grata in Mexico after a powerful politician planted a story claiming that Elvis had stated he’d rather kiss three African Americans than one Mexican woman, after Elvis turned down a request to perform at a 15-year-old’s birthday party.",
+      "context": "Elvis Presley faced backlash in Mexico due to a politician's rumor after declining a birthday gig for a teenager.",
       "takeaways": [
-        "Base curve adjustments can cause dizziness if not properly fitted.",
-        "Consider your primary activities when choosing lens types.",
-        "Optometrists typically handle these concerns, so ask questions."
+        "Elvis's manager often rejected international tours for absurd reasons.",
+        "Racist gossip about Elvis persisted, leading to misunderstandings about his views.",
+        "Kissing three women might sound better than kissing just one, regardless of race."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "8.1K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yohibr/til_elvis_presley_was_declared_persona_non_grata/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天我学到了：埃尔维斯·普雷斯利因一位权势政治家的谣言在墨西哥被宣布为不受欢迎的人。",
+          "context": "埃尔维斯·普雷斯利因拒绝为一名青少年的生日派对表演而遭到政治家的谣言攻击，在墨西哥面临反响。",
+          "takeaways": [
+            "埃尔维斯的经理常因荒谬理由拒绝国际巡演。",
+            "关于埃尔维斯的种族主义谣言持续存在，导致对他看法的误解。",
+            "亲吻三个女人听起来可能比亲吻一个要好，无论种族如何。"
+          ],
+          "trendLabel": "8.1K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yom9zn",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/AskReddit",
+      "headline": "What's one Christmas tradition you secretly wish your family would stop doing?",
+      "context": "From food overload to family feuds, Christmas traditions can be quite the mixed bag of joy and stress.",
+      "takeaways": [
+        "Some families bring illness into the holidays with their traditions.",
+        "Stress over perfect preparations can overshadow the spirit of the season.",
+        "Not everyone appreciates a traditional Christmas dinner."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "589 upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yom9zn/whats_one_christmas_tradition_you_secretly_wish/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "你们家有哪些圣诞传统让你暗自希望能停止的？",
+          "context": "从食物过量到家庭争执，圣诞传统常常让快乐与压力交织在一起。",
+          "takeaways": [
+            "有些家庭的传统会让假期带来疾病。",
+            "对完美准备的焦虑可能会掩盖节日的精神。",
+            "并不是每个人都喜欢传统的圣诞晚餐。"
+          ],
+          "trendLabel": "589 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yoqbco",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "ocean",
+      "eyebrow": "r/Dallas",
+      "headline": "Preparing for take off. DFW at sunset.",
+      "context": "When the sky puts on a show, is it a farewell to the day or a greeting to the dawn?",
+      "takeaways": [
+        "The beauty of a sunset often sparks debates over whether it might actually be a sunrise.",
+        "Airports provide stunning views, but timing is everything to catch the perfect moment."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "26 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1yoqbco/preparing_for_take_off_dfw_at_sunset/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "起飞准备。达拉斯-沃斯堡国际机场的日落。",
+          "context": "当天空上演一场秀时，这是向白天的告别还是对黎明的问候？",
+          "takeaways": [
+            "日落的美丽常常引发关于它是否实际上是日出的争论。",
+            "机场提供了惊艳的视野，但捕捉完美时刻的时机至关重要。"
+          ],
+          "trendLabel": "26 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yosqf2",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "violet",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: Striking the edge of a stuck jar lid with the back of a butter knife will allow you to open the jar with ease.",
+      "context": "Stuck jar lids? A butter knife might just be your new best friend in the kitchen.",
+      "takeaways": [
+        "Throwing the jar on the ground works too, but may leave a mess.",
+        "This technique is a kitchen staple for many professionals.",
+        "Some prefer a teaspoon handle to break the seal instead."
       ],
       "topics": [
         "lifeprotips"
@@ -110,329 +151,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "190 upvotes",
+      "trendLabel": "9 upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1ymu4gj/lpt_getting_glasses_that_work_as_you_get_older/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1yosqf2/lpt_striking_the_edge_of_a_stuck_jar_lid_with_the/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "生活小窍门：随着年龄增长选择合适的眼镜",
-          "context": "随着眼睛的衰老，确保理解自己的眼镜可以让你避免头晕和失衡——没有人想成为办公室的弹球。",
+          "headline": "生活小技巧：用黄油刀的背面敲击卡住的罐子盖边缘，可以轻松打开罐子。",
+          "context": "罐子盖卡住了？用黄油刀可能会成为你厨房里的新好帮手。",
           "takeaways": [
-            "基弯度的调整如果不合适可能会导致头晕。",
-            "选择镜片类型时要考虑主要活动。",
-            "验光师通常处理这些问题，因此请提出问题。"
+            "把罐子扔在地上也能打开，但可能会留下麻烦。",
+            "这个技巧是许多专业人士的厨房必备。",
+            "有些人更喜欢用茶匙的手柄破坏密封。"
           ],
-          "trendLabel": "190 赞"
+          "trendLabel": "9 赞"
         }
       }
     },
     {
-      "id": "reddit-1yn4jd1",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "coral",
-      "eyebrow": "r/Dallas",
-      "headline": "People camped out at the new HEB beginning at 6:00 pm yesterday. Videos on Fox Facebook and City of Denton",
-      "context": "When excitement for a new HEB leads to an impromptu camping trip, you know consumer loyalty has reached new heights.",
-      "takeaways": [
-        "The hype around HEB is unmatched in American culture.",
-        "Some people find it amusing how far fans go for a grocery store opening.",
-        "Loyal fans are willing to camp out just to beat the crowd."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "36 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yn4jd1/people_camped_out_at_the_new_heb_beginning_at_600/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "人们从昨晚6点开始在新HEB外露营。福克斯Facebook和邓顿市的视频",
-          "context": "当对新HEB的兴奋导致临时露营时，消费者的忠诚度可见一斑。",
-          "takeaways": [
-            "HEB在美国文化中的热度无与伦比。",
-            "有人觉得粉丝为一家新超市开业所做的努力很有趣。",
-            "忠实粉丝愿意露营以便赶在潮流之前。"
-          ],
-          "trendLabel": "36 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ymv92o",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "violet",
-      "eyebrow": "r/AskReddit",
-      "headline": "Conservatives, what do you make of Trump veto’ing the Epstein Files Transparency Act 2?",
-      "context": "Trump's veto of the Epstein Files Transparency Act has sparked bewilderment among conservatives, questioning both his promises and their loyalty.",
-      "takeaways": [
-        "Many conservatives are confused by Trump's veto, given his previous campaign promises.",
-        "Silence from prominent political figures often precedes a calculated response from media.",
-        "Moderate Republicans are increasingly concerned about Trump's decision-making."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "13.7K upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ymv92o/conservatives_what_do_you_make_of_trump_vetoing/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "保守派对特朗普否决爱泼斯坦档案透明法案2有何看法？",
-          "context": "特朗普否决爱泼斯坦档案透明法案引发保守派的困惑，质疑他的承诺和他们的忠诚。",
-          "takeaways": [
-            "许多保守派对特朗普的否决感到困惑，因为他之前的竞选承诺。",
-            "知名政治人物的沉默往往在媒体反应前出现。",
-            "温和派共和党人对特朗普的决策越来越担忧。"
-          ],
-          "trendLabel": "13.7K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yn1dyf",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ocean",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL that during WWII an Indian maharaja took in hundreds of Polish children who had escaped the Soviet Union, and told them they were no longer orphans because he was now their father",
-      "context": "During WWII, a generous Indian maharaja played father to hundreds of Polish orphans, proving that kindness knows no borders.",
-      "takeaways": [
-        "The maharaja actively embraced the children, promising to be their father and providing a nurturing environment.",
-        "He catered to their needs, even adjusting meals and celebrating their traditions with Santa on a camel.",
-        "The children fondly remember him and their time in India, highlighting the warmth and safety they experienced."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "5.3K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yn1dyf/til_that_during_wwii_an_indian_maharaja_took_in/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "我了解到在二战期间，一位印度大君收留了数百名逃离苏联的波兰儿童，并告诉他们不再是孤儿，因为他现在是他们的父亲",
-          "context": "在二战期间，一位慷慨的印度大君为数百名波兰孤儿提供了父爱，证明了善良无国界。",
-          "takeaways": [
-            "这位大君主动关心孩子们，承诺做他们的父亲，并提供了一个充满关爱的环境。",
-            "他满足他们的需求，甚至调整饮食，并通过骆驼庆祝他们的传统和圣诞节。",
-            "孩子们对他和他们在印度的时光怀有深厚的感情，强调了他们所经历的温暖和安全。"
-          ],
-          "trendLabel": "5.3K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yn46h7",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "ocean",
-      "eyebrow": "r/Dallas",
-      "headline": "Avelo more than doubles McKinney destinations, opens booking into Augus",
-      "context": "Avelo is rolling out more flights from McKinney, but passengers are cautious given the airline's track record and unique practices.",
-      "takeaways": [
-        "Some travelers are wary of Avelo's limited flight frequency and potential cancellation issues.",
-        "Concerns about Avelo's past involvement in deportation flights have been raised.",
-        "Excitement is mixed with skepticism as new routes open."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "20 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yn46h7/avelo_more_than_doubles_mckinney_destinations/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "Avelo在麦金尼增加航线，超过双倍目的地，开放至八月",
-          "context": "Avelo在麦金尼推出更多航班，但鉴于该航空公司的记录，乘客对此持谨慎态度。",
-          "takeaways": [
-            "一些旅客对Avelo航班的有限频率和潜在的取消问题表示担忧。",
-            "有人提到Avelo过去参与驱逐航班的情况。",
-            "新航线开放的同时，兴奋与怀疑并存。"
-          ],
-          "trendLabel": "20 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ymuagv",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ocean",
-      "eyebrow": "r/AskReddit",
-      "headline": "What do you think of Trump vetoing the Epstein bill at the last minute?",
-      "context": "Trump's last-minute veto of the Epstein bill has sparked intense debate about his motives and implications for his own past.",
-      "takeaways": [
-        "The veto raises eyebrows, suggesting desperation amidst a veto-proof majority.",
-        "Critics argue that Trump's actions imply guilt regarding Epstein's allegations.",
-        "Calls for an immediate House vote on the override are growing louder."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "5.4K upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ymuagv/what_do_you_think_of_trump_vetoing_the_epstein/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "你怎么看特朗普在最后一刻否决爱泼斯坦法案？",
-          "context": "特朗普在最后一刻否决爱泼斯坦法案，引发了对他动机和过去的激烈讨论。",
-          "takeaways": [
-            "这一否决引发质疑，似乎在面对有否决权的多数时显得绝望。",
-            "批评者认为特朗普的举动暗示了他在爱泼斯坦指控中有罪。",
-            "对众议院立即投票推翻否决的呼声越来越高。"
-          ],
-          "trendLabel": "5.4K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ymxp70",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "violet",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL that during a 1987 training exercise, Lt. Timothy Dorsey mistakenly shot down a RF-4C Phantom II which was part of the exercise. Though the other pilots were able to eject, one suffered severe injuries requiring 32 back surgeries. Dorsey wasn't permitted to fly ever again and retired in 2014.",
-      "context": "A training exercise turned chaotic when Lt. Dorsey mistakenly shot down a fellow jet, leading to serious injuries and a career-ending decision.",
-      "takeaways": [
-        "Dorsey was promoted three times after the incident but denied an admiral promotion due to his legacy.",
-        "The term 'mistakenly' is debated; some view the act as deliberate but not malicious.",
-        "Questions arise about why live ordnance was used in simulated engagements."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "3.9K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ymxp70/til_that_during_a_1987_training_exercise_lt/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "今天我了解到在1987年的一次训练演习中，蒂莫西·多尔西中尉错误地击落了一架RF-4C幻影II战斗机。",
-          "context": "一次训练演习中，蒂莫西·多尔西中尉错误地击落了同伴飞行器，导致严重受伤和职业生涯的终结。",
-          "takeaways": [
-            "多尔西在事件后晋升三次，但因其遗留问题未能获得海军上将的晋升。",
-            "“错误地”一词存在争议；一些人认为这一行为是故意但非恶意的。",
-            "人们质疑为何在模拟演习中使用实弹。"
-          ],
-          "trendLabel": "3.9K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yn10ap",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "lime",
-      "eyebrow": "r/AskReddit",
-      "headline": "What sitcom character was actually a terrible person, even though the show treated them like the good guy?",
-      "context": "Ever wondered if your favorite sitcom heroes were actually the villains? Turns out, some beloved characters are more problematic than you think.",
-      "takeaways": [
-        "Raymond from 'Everybody Loves Raymond' shirked family responsibilities and let his mother create drama.",
-        "Most characters in 'How I Met Your Mother' were self-centered, with Marshall being the exception.",
-        "'Kevin Can F**k Himself' highlights the impact of a seemingly benign character's actions."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "1.2K upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yn10ap/what_sitcom_character_was_actually_a_terrible/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "哪些情景喜剧角色其实是个坏人，尽管节目把他们当成好人？",
-          "context": "你有没有想过你最喜欢的情景喜剧英雄其实是反派？原来，一些受人喜爱的角色比你想象的更有问题。",
-          "takeaways": [
-            "《人人都爱雷蒙德》中的雷蒙德逃避家庭责任，让母亲制造 drama。",
-            "《老爸老妈浪漫史》中大多数角色都是自私的，马歇尔是例外。",
-            "《凯文可以去死》突显了看似无害角色行为的影响。"
-          ],
-          "trendLabel": "1.2K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yn1iz5",
+      "id": "reddit-1yomk5u",
       "lane": [
         "for-you",
         "everyone",
@@ -441,12 +181,12 @@
       "cardType": "community-insight",
       "theme": "coral",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL about the Hairy Ball Theorem, a theorem in topology that more colloquially states \"you can't comb a hairy ball without creating a cowlick\"",
-      "context": "Ever tried combing a hairy ball? Spoiler: it's a mathematical impossibility that leaves you with cowlicks.",
+      "headline": "TIL Jim Carrey, while method acting as Kaufman for Man in the Moon (1999), once had a 2 hour phone call with Ron Howard for notes on How the Grinch Stole Christmas, while staying in character as Kaufman",
+      "context": "Jim Carrey's commitment to method acting for 'Man on the Moon' led to some curious interactions, including a two-hour call while in character.",
       "takeaways": [
-        "Hairy doughnuts, however, are surprisingly easy to manage.",
-        "Some scientists are humorously dubbed the 'hairy ball guys' due to this theorem.",
-        "This theorem implies that at least one storm exists on Earth at all times."
+        "Paul Giamatti seemed visibly frustrated during Carrey's dedication to method acting.",
+        "Carrey's treatment of Jerry Lawler on set reflected his intense immersion into Kaufman's persona.",
+        "Imagine if Carrey had portrayed the Grinch with Kaufman's flair."
       ],
       "topics": [
         "todayilearned"
@@ -454,23 +194,238 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "1.5K upvotes",
+      "trendLabel": "7.4K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yn1iz5/til_about_the_hairy_ball_theorem_a_theorem_in/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yomk5u/til_jim_carrey_while_method_acting_as_kaufman_for/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "我了解到关于毛茸茸球定理的知识：一个拓扑学定理，更通俗地说就是“你无法梳理毛茸茸的球而不产生牛角”",
-          "context": "你尝试过梳理一个毛茸茸的球吗？剧透：这是一个数学上的不可能，结果总是会有牛角。",
+          "headline": "今天我知道：吉姆·凯瑞在拍摄《人间月亮》时，曾与朗·霍华德保持两个小时的电话联系，完全沉浸在考夫曼的角色中。",
+          "context": "吉姆·凯瑞为《人间月亮》的角色投入了极大的热情，甚至在角色状态下与人通话。",
           "takeaways": [
-            "然而，毛茸茸的甜甜圈却出奇地容易打理。",
-            "一些科学家因这个定理幽默地被称为“毛茸茸球的家伙”。",
-            "这个定理意味着地球上至少存在一个风暴。"
+            "保罗·吉亚马提在吉姆全情投入角色时显得相当沮丧。",
+            "吉姆·凯瑞在片场对杰瑞·劳勒的态度反映了他对考夫曼角色的投入。",
+            "想象一下如果凯瑞以考夫曼的风格来扮演格林奇会怎样。"
           ],
-          "trendLabel": "1.5K 赞"
+          "trendLabel": "7.4K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yomtc9",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ink",
+      "eyebrow": "r/AskReddit",
+      "headline": "What's a Job that makes you a bad person just for doing your job?",
+      "context": "Some jobs might make you question your moral compass—especially if your paycheck depends on others' misfortunes.",
+      "takeaways": [
+        "Data brokers profit from selling sensitive personal information.",
+        "Rejecting health insurance claims can harm those in need.",
+        "Influencers promoting harmful treatments can endanger vulnerable patients."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "409 upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yomtc9/whats_a_job_that_makes_you_a_bad_person_just_for/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "从事什么工作会让你成为坏人？",
+          "context": "某些工作可能会让你质疑自己的道德标准，尤其是当你的薪水依赖于他人的不幸时。",
+          "takeaways": [
+            "数据经纪人通过出售敏感个人信息获利。",
+            "拒绝健康保险索赔可能会伤害那些有需要的人。",
+            "推广有害治疗的影响者可能会危害脆弱患者。"
+          ],
+          "trendLabel": "409 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yoshvg",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "violet",
+      "eyebrow": "r/Dallas",
+      "headline": "Greatest Players in DFW Sports History",
+      "context": "Ranking the greatest DFW sports players is no easy feat, but it seems like some fans have their favorites in mind.",
+      "takeaways": [
+        "Fans believe Seager and Luka deserve higher rankings.",
+        "Miro Heiskanen's absence sparked debate amongst commenters.",
+        "Dirk Nowitzki continues to win hearts in the DFW sports community."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "8 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1yoshvg/greatest_players_in_dfw_sports_history/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "达拉斯-沃斯堡体育历史上最伟大的球员",
+          "context": "对达拉斯-沃斯堡体育球员进行排名并非易事，但似乎一些球迷心中已有所偏爱。",
+          "takeaways": [
+            "球迷认为Seager和Luka应当排名更高。",
+            "Miro Heiskanen的缺席在评论中引发了争论。",
+            "Dirk Nowitzki在DFW体育界继续赢得人们的喜爱。"
+          ],
+          "trendLabel": "8 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yondd8",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "violet",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL Dick Van Dyke grew up thinking his birthday was in March—when it was really four months earlier, in December—because he was conceived out of wedlock, at the time a rather scandalous occurrence, so his parents opted to fudge his actual birthday.",
+      "context": "Dick Van Dyke celebrated his birthday four months late, thanks to his parents' creative approach to an unconventional conception.",
+      "takeaways": [
+        "Genealogy research reveals many early births, highlighting past medical practices.",
+        "First babies often arrive sooner, while subsequent ones typically take the full nine months.",
+        "Van Dyke recounts this story in his memoir, My Lucky Life In and Out of Show Business."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "4.2K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yondd8/til_dick_van_dyke_grew_up_thinking_his_birthday/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天我学到：迪克·范戴克觉得自己的生日在三月——实际上是四个月后的十二月。",
+          "context": "迪克·范戴克的生日晚了四个月，这要归功于他父母对非婚生子的创意处理方式。",
+          "takeaways": [
+            "家谱研究揭示了许多早产的案例，突显了过去的医疗实践。",
+            "第一个孩子通常会早到，而后来的孩子通常需要完整的九个月。",
+            "范戴克在他的回忆录《我幸运的生活》中讲述了这个故事。"
+          ],
+          "trendLabel": "4.2K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yoq8ij",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ink",
+      "eyebrow": "r/AskReddit",
+      "headline": "What's a video game you'd pay to play for the first time again?",
+      "context": "Imagine diving back into your favorite game like it's the first time—what nostalgia would you pay for?",
+      "takeaways": [
+        "Bioshock remains a top choice for its immersive storytelling.",
+        "Outer Wilds offers a unique experience that can't be replicated after the first playthrough.",
+        "The Witcher 3 surprised many with its deep lore and impactful choices."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "185 upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yoq8ij/whats_a_video_game_youd_pay_to_play_for_the_first/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "你愿意为第一次玩哪个视频游戏付费？",
+          "context": "想象一下再次沉浸在你最喜欢的游戏中，就像第一次一样——你会为哪种怀旧买单？",
+          "takeaways": [
+            "《生化奇兵》因其沉浸式故事而备受青睐。",
+            "《外野》提供了独特的体验，无法在第一次之后重复。",
+            "《巫师3》以其丰富的背景故事和影响力选择让许多人感到惊讶。"
+          ],
+          "trendLabel": "185 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yoq5mo",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ocean",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL that in 1973, during the Washington Summit, Richard Nixon gifted a Lincoln Continental to Soviet leader Leonid Brezhnev. Brezhnev promptly got behind the wheel and waved Nixon into the passenger seat, gunning it down the narrow roads of Camp David, ignoring Nixon's pleas to slow down",
+      "context": "In a surprising twist of diplomacy, Nixon's car gift to Brezhnev turned into a high-speed joyride that could have rewritten history.",
+      "takeaways": [
+        "Imagining a crash would spark wild conspiracy theories.",
+        "The Lincoln Continental was likely filled with surveillance devices.",
+        "Leaders' joyrides often lead to amusing historical anecdotes."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1.4K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yoq5mo/til_that_in_1973_during_the_washington_summit/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天了解到：在1973年，尼克松在华盛顿峰会期间赠送给苏联领导人布雷日涅夫一辆林肯大陆车。",
+          "context": "在外交意外的转折中，尼克松赠送给布雷日涅夫的汽车礼物变成了一场高速欢乐之旅，可能会改写历史。",
+          "takeaways": [
+            "想象一下如果发生碰撞，可能会引发疯狂的阴谋论。",
+            "林肯大陆车可能装满了监视设备。",
+            "领导者的欢乐之旅常常带来有趣的历史轶事。"
+          ],
+          "trendLabel": "1.4K 赞"
         }
       }
     }
