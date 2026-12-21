@@ -1,8 +1,180 @@
 {
-  "updatedAt": "2026-12-19T17:38:02+00:00",
+  "updatedAt": "2026-12-21T21:41:26+00:00",
   "cards": [
     {
-      "id": "reddit-1yohibr",
+      "id": "reddit-1ypzt4j",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ocean",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL about \"ghost-shift\" or \"third-shift\" counterfeit manufacturing, where counterfeit goods are manufactured at night in the same factories where the genuine goods are produced during the day. Factory managers can enjoy a separate, off-the-books revenue stream that local leaders will help protect.",
+      "context": "Ever wondered what happens after hours in factories? Turns out, some are moonlighting as counterfeiters, and it's all very hush-hush.",
+      "takeaways": [
+        "In some factories, genuine and counterfeit goods are produced side by side.",
+        "One factory manager built a paper mill off the books during third shift.",
+        "Counterfeit manufacturing has a long history, dating back to the 1930s."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "19.2K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1ypzt4j/til_about_ghostshift_or_thirdshift_counterfeit/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "关于“幽灵班”或“第三班”的假冒制造的了解",
+          "context": "你是否想过工厂在下班后发生了什么？原来，有些工厂在暗中进行假冒生产，一切都非常保密。",
+          "takeaways": [
+            "在一些工厂，正品和假冒商品是并行生产的。",
+            "一位工厂经理在第三班期间私下建造了一个纸厂。",
+            "假冒制造有着悠久的历史，可以追溯到20世纪30年代。"
+          ],
+          "trendLabel": "19.2K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ypxx2a",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "violet",
+      "eyebrow": "r/AskReddit",
+      "headline": "What are some old subreddits that were very popular that no longer exist?",
+      "context": "Remember when Reddit had some wild subreddits? Some were so popular they disappeared faster than a meme's relevance.",
+      "takeaways": [
+        "r/thanksobama was shut down after the joke lost its novelty.",
+        "r/videos has drastically declined in popularity over the years.",
+        "r/Imgoingtohellforthis was infamous for its edgy memes."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "4.4K upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1ypxx2a/what_are_some_old_subreddits_that_were_very/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "有哪些曾经非常流行但现在不再存在的旧版块？",
+          "context": "还记得Reddit上那些疯狂的旧版块吗？有些曾经火爆，如今却迅速消失得无影无踪。",
+          "takeaways": [
+            "r/thanksobama在笑话失去新意后被关闭。",
+            "r/videos的受欢迎程度在这些年中大幅下降。",
+            "r/Imgoingtohellforthis因其尖锐的迷因而臭名昭著。"
+          ],
+          "trendLabel": "4.4K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yq7thv",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "gold",
+      "eyebrow": "r/Dallas",
+      "headline": "And on 635 everybody doing 50 just for the love of the game",
+      "context": "Why slow down for an accident when you can just cruise by at 50? Dallas drivers know the game.",
+      "takeaways": [
+        "Many believe it's okay to ignore accidents on the road.",
+        "Dallas isn't unique in traffic woes; similar issues occur everywhere.",
+        "Wet roads may contribute to slower traffic, but not everyone's taking it easy."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "630 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1yq7thv/and_on_635_everybody_doing_50_just_for_the_love/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "635上大家都在为游戏而以50迈行驶",
+          "context": "为什么在事故旁边减速，当你可以以50迈轻松驶过？达拉斯的司机知道这场游戏。",
+          "takeaways": [
+            "许多人认为在路上忽视事故是可以的。",
+            "达拉斯并不是交通问题独特的城市，其他地方也有类似情况。",
+            "湿滑的道路可能导致交通缓慢，但并不是每个人都在放慢速度。"
+          ],
+          "trendLabel": "630 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yqgzn7",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ink",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT never use your work e-mail for personal business or account creations.",
+      "context": "Using your work email for personal business is like bringing a spoon to a knife fight—unnecessarily risky and bound to end badly.",
+      "takeaways": [
+        "Avoid using work emails for personal accounts to prevent future access issues.",
+        "Leaked emails can lead to embarrassing revelations.",
+        "Always use personal emails for anything outside of work."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "333 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yqgzn7/lpt_never_use_your_work_email_for_personal/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "LPT：绝不要用工作邮箱处理个人事务或创建账户。",
+          "context": "将工作邮箱用于个人事务就像在刀战中带勺子——不必要的风险，注定以糟糕收场。",
+          "takeaways": [
+            "避免将工作邮箱用于个人账户，以免将来无法访问。",
+            "泄露的邮件可能导致尴尬的揭露。",
+            "将个人事务始终使用个人邮箱处理。"
+          ],
+          "trendLabel": "333 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yqbeby",
       "lane": [
         "for-you",
         "everyone",
@@ -11,12 +183,12 @@
       "cardType": "community-insight",
       "theme": "coral",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL Elvis Presley was declared persona non grata in Mexico after a powerful politician planted a story claiming that Elvis had stated he’d rather kiss three African Americans than one Mexican woman, after Elvis turned down a request to perform at a 15-year-old’s birthday party.",
-      "context": "Elvis Presley faced backlash in Mexico due to a politician's rumor after declining a birthday gig for a teenager.",
+      "headline": "TIL that people are about twice as likely to refer to famous males by their last name only (Einstein, Shakespeare, Spielberg) than they are when referring to famous females (Marie Curie, Emily Dickinson, Martha Washington). The pattern holds true even when those names are fictional.",
+      "context": "Is it just me, or do we have a habit of treating famous women like they're still under their husbands' shadows?",
       "takeaways": [
-        "Elvis's manager often rejected international tours for absurd reasons.",
-        "Racist gossip about Elvis persisted, leading to misunderstandings about his views.",
-        "Kissing three women might sound better than kissing just one, regardless of race."
+        "The naming pattern often reflects societal perceptions of fame and legacy.",
+        "Context matters; some names resonate differently based on cultural background.",
+        "Using surnames for women may seem less common, but it can vary by individual."
       ],
       "topics": [
         "todayilearned"
@@ -24,28 +196,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "8.1K upvotes",
+      "trendLabel": "13K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yohibr/til_elvis_presley_was_declared_persona_non_grata/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yqbeby/til_that_people_are_about_twice_as_likely_to/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我学到了：埃尔维斯·普雷斯利因一位权势政治家的谣言在墨西哥被宣布为不受欢迎的人。",
-          "context": "埃尔维斯·普雷斯利因拒绝为一名青少年的生日派对表演而遭到政治家的谣言攻击，在墨西哥面临反响。",
+          "headline": "有趣的是，人们提到著名男性时，使用姓氏的频率是著名女性的两倍。",
+          "context": "难道只有我觉得我们在称呼著名女性时，似乎总是让她们处于丈夫的阴影之下？",
           "takeaways": [
-            "埃尔维斯的经理常因荒谬理由拒绝国际巡演。",
-            "关于埃尔维斯的种族主义谣言持续存在，导致对他看法的误解。",
-            "亲吻三个女人听起来可能比亲吻一个要好，无论种族如何。"
+            "这种命名模式常常反映了社会对名声和遗产的看法。",
+            "上下文很重要；一些名字在不同文化背景下的共鸣不同。",
+            "对女性使用姓氏似乎不太常见，但这可能因人而异。"
           ],
-          "trendLabel": "8.1K 赞"
+          "trendLabel": "13K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yom9zn",
+      "id": "reddit-1yqcoc4",
       "lane": [
         "for-you",
         "everyone",
@@ -54,357 +226,15 @@
       "cardType": "community-insight",
       "theme": "gold",
       "eyebrow": "r/AskReddit",
-      "headline": "What's one Christmas tradition you secretly wish your family would stop doing?",
-      "context": "From food overload to family feuds, Christmas traditions can be quite the mixed bag of joy and stress.",
+      "headline": "Divorce Lawyers of Reddit, what's the most unbelievable reason you've seen a couple get divorced?",
+      "context": "Divorce can stem from surprising sources, like thermostat wars or healthcare loopholes after decades of marriage.",
       "takeaways": [
-        "Some families bring illness into the holidays with their traditions.",
-        "Stress over perfect preparations can overshadow the spirit of the season.",
-        "Not everyone appreciates a traditional Christmas dinner."
+        "Couples can split over seemingly trivial issues like thermostat settings.",
+        "Long-term marriages may end due to practical concerns like medical insurance.",
+        "Divorce reasons can be as serious as health care needs after 40 years together."
       ],
       "topics": [
         "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "589 upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yom9zn/whats_one_christmas_tradition_you_secretly_wish/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "你们家有哪些圣诞传统让你暗自希望能停止的？",
-          "context": "从食物过量到家庭争执，圣诞传统常常让快乐与压力交织在一起。",
-          "takeaways": [
-            "有些家庭的传统会让假期带来疾病。",
-            "对完美准备的焦虑可能会掩盖节日的精神。",
-            "并不是每个人都喜欢传统的圣诞晚餐。"
-          ],
-          "trendLabel": "589 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yoqbco",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "ocean",
-      "eyebrow": "r/Dallas",
-      "headline": "Preparing for take off. DFW at sunset.",
-      "context": "When the sky puts on a show, is it a farewell to the day or a greeting to the dawn?",
-      "takeaways": [
-        "The beauty of a sunset often sparks debates over whether it might actually be a sunrise.",
-        "Airports provide stunning views, but timing is everything to catch the perfect moment."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "26 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yoqbco/preparing_for_take_off_dfw_at_sunset/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "起飞准备。达拉斯-沃斯堡国际机场的日落。",
-          "context": "当天空上演一场秀时，这是向白天的告别还是对黎明的问候？",
-          "takeaways": [
-            "日落的美丽常常引发关于它是否实际上是日出的争论。",
-            "机场提供了惊艳的视野，但捕捉完美时刻的时机至关重要。"
-          ],
-          "trendLabel": "26 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yosqf2",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "violet",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Striking the edge of a stuck jar lid with the back of a butter knife will allow you to open the jar with ease.",
-      "context": "Stuck jar lids? A butter knife might just be your new best friend in the kitchen.",
-      "takeaways": [
-        "Throwing the jar on the ground works too, but may leave a mess.",
-        "This technique is a kitchen staple for many professionals.",
-        "Some prefer a teaspoon handle to break the seal instead."
-      ],
-      "topics": [
-        "lifeprotips"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "9 upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yosqf2/lpt_striking_the_edge_of_a_stuck_jar_lid_with_the/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "生活小技巧：用黄油刀的背面敲击卡住的罐子盖边缘，可以轻松打开罐子。",
-          "context": "罐子盖卡住了？用黄油刀可能会成为你厨房里的新好帮手。",
-          "takeaways": [
-            "把罐子扔在地上也能打开，但可能会留下麻烦。",
-            "这个技巧是许多专业人士的厨房必备。",
-            "有些人更喜欢用茶匙的手柄破坏密封。"
-          ],
-          "trendLabel": "9 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yomk5u",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "coral",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL Jim Carrey, while method acting as Kaufman for Man in the Moon (1999), once had a 2 hour phone call with Ron Howard for notes on How the Grinch Stole Christmas, while staying in character as Kaufman",
-      "context": "Jim Carrey's commitment to method acting for 'Man on the Moon' led to some curious interactions, including a two-hour call while in character.",
-      "takeaways": [
-        "Paul Giamatti seemed visibly frustrated during Carrey's dedication to method acting.",
-        "Carrey's treatment of Jerry Lawler on set reflected his intense immersion into Kaufman's persona.",
-        "Imagine if Carrey had portrayed the Grinch with Kaufman's flair."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "7.4K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yomk5u/til_jim_carrey_while_method_acting_as_kaufman_for/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "今天我知道：吉姆·凯瑞在拍摄《人间月亮》时，曾与朗·霍华德保持两个小时的电话联系，完全沉浸在考夫曼的角色中。",
-          "context": "吉姆·凯瑞为《人间月亮》的角色投入了极大的热情，甚至在角色状态下与人通话。",
-          "takeaways": [
-            "保罗·吉亚马提在吉姆全情投入角色时显得相当沮丧。",
-            "吉姆·凯瑞在片场对杰瑞·劳勒的态度反映了他对考夫曼角色的投入。",
-            "想象一下如果凯瑞以考夫曼的风格来扮演格林奇会怎样。"
-          ],
-          "trendLabel": "7.4K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yomtc9",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ink",
-      "eyebrow": "r/AskReddit",
-      "headline": "What's a Job that makes you a bad person just for doing your job?",
-      "context": "Some jobs might make you question your moral compass—especially if your paycheck depends on others' misfortunes.",
-      "takeaways": [
-        "Data brokers profit from selling sensitive personal information.",
-        "Rejecting health insurance claims can harm those in need.",
-        "Influencers promoting harmful treatments can endanger vulnerable patients."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "409 upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yomtc9/whats_a_job_that_makes_you_a_bad_person_just_for/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "从事什么工作会让你成为坏人？",
-          "context": "某些工作可能会让你质疑自己的道德标准，尤其是当你的薪水依赖于他人的不幸时。",
-          "takeaways": [
-            "数据经纪人通过出售敏感个人信息获利。",
-            "拒绝健康保险索赔可能会伤害那些有需要的人。",
-            "推广有害治疗的影响者可能会危害脆弱患者。"
-          ],
-          "trendLabel": "409 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yoshvg",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "violet",
-      "eyebrow": "r/Dallas",
-      "headline": "Greatest Players in DFW Sports History",
-      "context": "Ranking the greatest DFW sports players is no easy feat, but it seems like some fans have their favorites in mind.",
-      "takeaways": [
-        "Fans believe Seager and Luka deserve higher rankings.",
-        "Miro Heiskanen's absence sparked debate amongst commenters.",
-        "Dirk Nowitzki continues to win hearts in the DFW sports community."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "8 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yoshvg/greatest_players_in_dfw_sports_history/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "达拉斯-沃斯堡体育历史上最伟大的球员",
-          "context": "对达拉斯-沃斯堡体育球员进行排名并非易事，但似乎一些球迷心中已有所偏爱。",
-          "takeaways": [
-            "球迷认为Seager和Luka应当排名更高。",
-            "Miro Heiskanen的缺席在评论中引发了争论。",
-            "Dirk Nowitzki在DFW体育界继续赢得人们的喜爱。"
-          ],
-          "trendLabel": "8 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yondd8",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "violet",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL Dick Van Dyke grew up thinking his birthday was in March—when it was really four months earlier, in December—because he was conceived out of wedlock, at the time a rather scandalous occurrence, so his parents opted to fudge his actual birthday.",
-      "context": "Dick Van Dyke celebrated his birthday four months late, thanks to his parents' creative approach to an unconventional conception.",
-      "takeaways": [
-        "Genealogy research reveals many early births, highlighting past medical practices.",
-        "First babies often arrive sooner, while subsequent ones typically take the full nine months.",
-        "Van Dyke recounts this story in his memoir, My Lucky Life In and Out of Show Business."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "4.2K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yondd8/til_dick_van_dyke_grew_up_thinking_his_birthday/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "今天我学到：迪克·范戴克觉得自己的生日在三月——实际上是四个月后的十二月。",
-          "context": "迪克·范戴克的生日晚了四个月，这要归功于他父母对非婚生子的创意处理方式。",
-          "takeaways": [
-            "家谱研究揭示了许多早产的案例，突显了过去的医疗实践。",
-            "第一个孩子通常会早到，而后来的孩子通常需要完整的九个月。",
-            "范戴克在他的回忆录《我幸运的生活》中讲述了这个故事。"
-          ],
-          "trendLabel": "4.2K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yoq8ij",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ink",
-      "eyebrow": "r/AskReddit",
-      "headline": "What's a video game you'd pay to play for the first time again?",
-      "context": "Imagine diving back into your favorite game like it's the first time—what nostalgia would you pay for?",
-      "takeaways": [
-        "Bioshock remains a top choice for its immersive storytelling.",
-        "Outer Wilds offers a unique experience that can't be replicated after the first playthrough.",
-        "The Witcher 3 surprised many with its deep lore and impactful choices."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "185 upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yoq8ij/whats_a_video_game_youd_pay_to_play_for_the_first/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "你愿意为第一次玩哪个视频游戏付费？",
-          "context": "想象一下再次沉浸在你最喜欢的游戏中，就像第一次一样——你会为哪种怀旧买单？",
-          "takeaways": [
-            "《生化奇兵》因其沉浸式故事而备受青睐。",
-            "《外野》提供了独特的体验，无法在第一次之后重复。",
-            "《巫师3》以其丰富的背景故事和影响力选择让许多人感到惊讶。"
-          ],
-          "trendLabel": "185 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yoq5mo",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ocean",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL that in 1973, during the Washington Summit, Richard Nixon gifted a Lincoln Continental to Soviet leader Leonid Brezhnev. Brezhnev promptly got behind the wheel and waved Nixon into the passenger seat, gunning it down the narrow roads of Camp David, ignoring Nixon's pleas to slow down",
-      "context": "In a surprising twist of diplomacy, Nixon's car gift to Brezhnev turned into a high-speed joyride that could have rewritten history.",
-      "takeaways": [
-        "Imagining a crash would spark wild conspiracy theories.",
-        "The Lincoln Continental was likely filled with surveillance devices.",
-        "Leaders' joyrides often lead to amusing historical anecdotes."
-      ],
-      "topics": [
-        "todayilearned"
       ],
       "audience": "Everyone",
       "sourceCount": 1,
@@ -412,20 +242,278 @@
       "trendLabel": "1.4K upvotes",
       "sources": [
         {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yoq5mo/til_that_in_1973_during_the_washington_summit/"
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yqcoc4/divorce_lawyers_of_reddit_whats_the_most/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天了解到：在1973年，尼克松在华盛顿峰会期间赠送给苏联领导人布雷日涅夫一辆林肯大陆车。",
-          "context": "在外交意外的转折中，尼克松赠送给布雷日涅夫的汽车礼物变成了一场高速欢乐之旅，可能会改写历史。",
+          "headline": "红迪网的离婚律师：你见过的最不可思议的离婚理由是什么？",
+          "context": "离婚的原因可能出乎意料，从温控战争到婚后几十年的医疗保险漏洞。",
           "takeaways": [
-            "想象一下如果发生碰撞，可能会引发疯狂的阴谋论。",
-            "林肯大陆车可能装满了监视设备。",
-            "领导者的欢乐之旅常常带来有趣的历史轶事。"
+            "夫妻因看似琐碎的问题如温控而分手。",
+            "长期婚姻可能因医疗保险等实际问题而结束。",
+            "离婚的理由有时是40年后对健康保障的需求。"
           ],
           "trendLabel": "1.4K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yqha34",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "ink",
+      "eyebrow": "r/Dallas",
+      "headline": "I noticed this at DFW airport.",
+      "context": "A curious observation at DFW airport reveals how reality and digital renderings can blur, leaving us questioning what’s real.",
+      "takeaways": [
+        "The image is a digital architectural rendering, not a photo.",
+        "AI-generated content is improving, making it harder to distinguish from reality.",
+        "One commenter draws a nostalgic connection to a classic album cover."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "66 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1yqha34/i_noticed_this_at_dfw_airport/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "我在达拉斯-沃斯堡机场注意到了这一点。",
+          "context": "在达拉斯-沃斯堡机场的观察引发了我们对现实与数字渲染模糊界限的思考。",
+          "takeaways": [
+            "该图像是数字建筑渲染，而不是照片。",
+            "AI生成的内容正在改善，使我们更难分辨真实与虚拟。",
+            "有评论者将其与经典专辑封面联系在一起。"
+          ],
+          "trendLabel": "66 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yqc95b",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "lime",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: A hot glue gun works pretty darn great for wrapping presents",
+      "context": "Who knew a hot glue gun could double as a wrapping paper lifesaver? Just don't use it on your shirt.",
+      "takeaways": [
+        "Some wrapping paper resists tape, making hot glue a clever alternative.",
+        "Using the right tool, like gift wrapping tape, may save time and hassle.",
+        "Expensive wrapping paper can be hard to use, even if it's pretty."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "263 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yqc95b/lpt_a_hot_glue_gun_works_pretty_darn_great_for/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "LPT：热熔胶枪在包装礼物时效果很好",
+          "context": "谁知道热熔胶枪可以成为包装纸的救星？只是别用在你的衬衫上。",
+          "takeaways": [
+            "某些包装纸不易粘贴，热熔胶是一个聪明的替代方案。",
+            "使用合适的工具，比如礼品包装胶带，可能节省时间和麻烦。",
+            "昂贵的包装纸即使很漂亮，也可能很难使用。"
+          ],
+          "trendLabel": "263 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yqhlgb",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "lime",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL that in NBA 2K14, if the game heard a player swear through an Xbox Kinect or PlayStation Camera, the referee would call a technical foul on their team and give the opponent a free throw.",
+      "context": "In NBA 2K14, swearing could lead to technical fouls, proving that even virtual refs have zero tolerance for bad language.",
+      "takeaways": [
+        "Players enjoyed getting techs for swearing, finding it a funny feature.",
+        "FIFA 12 had a similar mechanic where cursing led to manager consequences.",
+        "Experiencing swearing penalties for the first time was mind-blowing for some players."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "2.8K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yqhlgb/til_that_in_nba_2k14_if_the_game_heard_a_player/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "让我知道，在NBA 2K14中，如果游戏听到玩家骂脏话，裁判会判罚技术犯规并给对手罚球。",
+          "context": "在NBA 2K14中，骂脏话可能导致技术犯规，证明虚拟裁判对不当言辞零容忍。",
+          "takeaways": [
+            "玩家们喜欢因为骂脏话而被判技术犯规，觉得这是一项有趣的功能。",
+            "FIFA 12也有类似机制，骂人会导致经理受到惩罚。",
+            "第一次体验到因骂脏话而遭受惩罚让一些玩家感到震惊。"
+          ],
+          "trendLabel": "2.8K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yq8kjv",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ocean",
+      "eyebrow": "r/AskReddit",
+      "headline": "What fictional character is praised as a hero, but is actually a massive jerk when you think about it?",
+      "context": "Ever wondered if some beloved heroes are actually just self-serving jerks? Let's take a closer look at their questionable actions.",
+      "takeaways": [
+        "Maverick's recklessness makes him a nightmare for teammates.",
+        "Santa's leadership in Rudolph is overshadowed by his jerk-like behavior.",
+        "Willy Wonka's whimsical facade hides a tendency to endanger kids."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1.2K upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yq8kjv/what_fictional_character_is_praised_as_a_hero_but/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "哪些被赞扬为英雄的虚构角色其实是个大混蛋？",
+          "context": "有没有想过一些受人喜爱的英雄其实只是自私的混蛋？让我们仔细看看他们的可疑行为。",
+          "takeaways": [
+            "麦弗里克的鲁莽行为让队友们感到噩梦。",
+            "圣诞老人对鲁道夫的领导被他混蛋的行为所掩盖。",
+            "威利·旺卡的异想天开掩盖了他让孩子们处于危险之中的倾向。"
+          ],
+          "trendLabel": "1.2K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yqg6m2",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "coral",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT- Feel guilty about wrapping paper? Try estate sales!",
+      "context": "Feeling guilty about wrapping paper waste? Estate sales might just make you a planet-saving hero while gifting.",
+      "takeaways": [
+        "Estate sales often have a treasure trove of wrapping supplies.",
+        "Thrift stores can be a sustainable source for wrapping materials.",
+        "Using contractor cardboard can be an eco-friendly alternative."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "83 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yqg6m2/lpt_feel_guilty_about_wrapping_paper_try_estate/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "LPT- 感到对包装纸内疚？试试遗产销售！",
+          "context": "对包装纸的浪费感到内疚？遗产销售可能会让你在赠礼时成为拯救地球的英雄。",
+          "takeaways": [
+            "遗产销售通常有大量的包装材料。",
+            "二手商店可以成为可持续的包装材料来源。",
+            "使用承包商纸板可以成为环保的替代品。"
+          ],
+          "trendLabel": "83 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yq8tih",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "violet",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL that there are more possible games of chess (10¹²⁰) than there are atoms in the observable universe (10⁸⁰). Known as the Shannon Number, this conservative estimate means every chess game played could easily be completely unique.",
+      "context": "Chess has a staggering number of possible games, but most players stick to familiar moves, making uniqueness a bit of a misnomer.",
+      "takeaways": [
+        "The number of possible legal chess positions is about 10^40.",
+        "Most chess games are played within a limited set of popular openings.",
+        "Not all positions are equally likely due to common strategies."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "2.2K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yq8tih/til_that_there_are_more_possible_games_of_chess/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今日学到：国际象棋的可能游戏数量（10¹²⁰）超过可观测宇宙中的原子数量（10⁸⁰）。",
+          "context": "国际象棋的可能游戏数量惊人，但大多数玩家倾向于使用熟悉的走法，使得独特性成为一种误称。",
+          "takeaways": [
+            "合法的国际象棋位置数量约为10^40。",
+            "大多数国际象棋游戏都在有限的常见开局中进行。",
+            "并非所有位置都同样可能，因为常用策略的影响。"
+          ],
+          "trendLabel": "2.2K 赞"
         }
       }
     }
