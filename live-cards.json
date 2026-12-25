@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-23T19:36:40+00:00",
+  "updatedAt": "2026-12-25T19:20:01+00:00",
   "cards": [
     {
-      "id": "reddit-1yrp8yj",
+      "id": "reddit-1ytck5s",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "ink",
+      "theme": "gold",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL about Andrew Stoney, a criminal who married a rich widowed countess. He anonymously wrote articles in a newspaper that criticized her, then he staged a duel with the editor to defend her honor and pretended to be wounded. Moved by his \"chivalry\", the countess married him. He became abusive.",
-      "context": "A charming con artist wooed a countess, but his 'chivalry' masked a darker side, leading to a scandalous end.",
+      "headline": "TIL for the first iPhone presentation the phone’s display was preprogrammed to always show 5 bars of signal strength regardless of its true strength. AT&T also brought in a portable cell tower for strong reception.",
+      "context": "Turns out, the first iPhone's flawless presentation was more about smoke and mirrors than groundbreaking technology.",
       "takeaways": [
-        "The countess funded plant hunts, leading to England's first giraffe skin.",
-        "Mary Eleanor Bowes was referred to as 'The Unhappy Countess' after enduring abuse.",
-        "Stoney's imprisonment for kidnapping ended his tumultuous marriage."
+        "Jobs used multiple preprogrammed phones to avoid crashes during the presentation.",
+        "WiFi and cell service issues at keynotes were a recurring problem.",
+        "The iPhone launch signaled a major shift, impacting big corporations and their stock prices."
       ],
       "topics": [
         "todayilearned"
@@ -24,28 +24,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "13K upvotes",
+      "trendLabel": "11.9K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yrp8yj/til_about_andrew_stoney_a_criminal_who_married_a/"
+          "url": "https://reddit.com/r/todayilearned/comments/1ytck5s/til_for_the_first_iphone_presentation_the_phones/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我了解到安德鲁·斯托尼，一个与富有寡妇伯爵夫人结婚的罪犯。",
-          "context": "一个迷人的骗子追求一位伯爵夫人，但他的“骑士精神”掩盖了更黑暗的一面，导致了丑闻的结局。",
+          "headline": "今天我学到了：首款iPhone发布会上的显示屏被预设为始终显示5格信号强度",
+          "context": "原来，首款iPhone的完美发布会更像是烟雾和镜子的把戏，而非突破性技术。",
           "takeaways": [
-            "伯爵夫人为植物猎人提供资金，带回了英国首个骆驼的皮毛。",
-            "玛丽·埃莉诺·博斯被称为“不幸的伯爵夫人”，因遭受虐待而闻名。",
-            "斯托尼因绑架入狱，结束了他动荡的婚姻。"
+            "乔布斯使用了多部预设的手机以避免演示中出现崩溃。",
+            "发布会上的WiFi和手机信号问题一直是个老大难。",
+            "iPhone的发布标志着重大转变，影响了大企业及其股价。"
           ],
-          "trendLabel": "13K 赞"
+          "trendLabel": "11.9K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yrt9vz",
+      "id": "reddit-1yt0qxp",
       "lane": [
         "for-you",
         "everyone",
@@ -54,12 +54,12 @@
       "cardType": "community-insight",
       "theme": "coral",
       "eyebrow": "r/AskReddit",
-      "headline": "People who have dated a promiscuous person, how did it go?",
-      "context": "Dating someone with a promiscuous past can lead to unexpected twists, from heartbreak to surprisingly good communication.",
+      "headline": "If your life depended on it, and you had just 30 days to make $10K, what would you do? How would you actually go about making that money?",
+      "context": "When faced with a tight deadline to earn $10K, Redditors share some creative and questionable money-making ideas.",
       "takeaways": [
-        "Trust issues can arise quickly after discovering infidelity.",
-        "Clear communication is often a strong suit of those with diverse dating experiences.",
-        "Expecting monogamy can lead to disappointment if both partners aren't on the same page."
+        "Selling a car can quickly generate needed cash.",
+        "High-interest loans may provide a solution but can lead to long-term debt.",
+        "Some suggestions are more unconventional than others."
       ],
       "topics": [
         "askreddit"
@@ -67,85 +67,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "1.9K upvotes",
+      "trendLabel": "4.2K upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yrt9vz/people_who_have_dated_a_promiscuous_person_how/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yt0qxp/if_your_life_depended_on_it_and_you_had_just_30/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "与放荡的人约会的人，经历如何？",
-          "context": "与有放荡历史的人约会可能会带来意想不到的转折，从心碎到出奇良好的沟通。",
+          "headline": "如果你的生命依赖于此，你有30天时间赚10K美元，你会怎么做？",
+          "context": "当面临紧迫的赚取10K美元的最后期限时，Reddit用户分享了一些创造性和可疑的赚钱想法。",
           "takeaways": [
-            "发现不忠后，信任问题可能会迅速出现。",
-            "那些有多样约会经验的人通常沟通能力较强。",
-            "如果双方没有达成共识，期待单一伴侣关系可能会导致失望。"
+            "卖掉汽车可以快速筹集所需资金。",
+            "高利贷可能提供解决方案，但会导致长期债务。",
+            "一些建议比其他建议更为非传统。"
           ],
-          "trendLabel": "1.9K 赞"
+          "trendLabel": "4.2K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yrwofm",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "ocean",
-      "eyebrow": "r/Dallas",
-      "headline": "I can never get over this view",
-      "context": "Sometimes, a picturesque view can spark a debate about urban planning—who knew nature could inspire lane additions?",
-      "takeaways": [
-        "Some viewers humorously suggest improvements to the view.",
-        "Nature can evoke strong emotions and appreciation.",
-        "Dallas has its own unique romantic charm."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "628 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yrwofm/i_can_never_get_over_this_view/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "我永远无法忘记这个景色",
-          "context": "有时候，一个如画的景色会引发关于城市规划的争论——谁能想到大自然会激发车道的增加？",
-          "takeaways": [
-            "一些观众幽默地建议对景色进行改进。",
-            "大自然可以引发强烈的情感和赞赏。",
-            "达拉斯有其独特的浪漫魅力。"
-          ],
-          "trendLabel": "628 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yrp18a",
+      "id": "reddit-1yszc8c",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "ocean",
+      "theme": "coral",
       "eyebrow": "r/LifeProTips",
-      "headline": "LPT. Do not anticipate failure and give up before someone gets the chance to say yes or no.",
-      "context": "Ever thought you were unqualified for a job? You might just be one ask away from a 'yes'—or at least a cookie.",
+      "headline": "LPT: Assemble deviled eggs at your destination for easier transport",
+      "context": "Avoid egg disasters on your way to the party by assembling deviled eggs at your destination instead of at home.",
       "takeaways": [
-        "Don't filter yourself out before the other person gets to decide.",
-        "Asking directly is often more effective than hinting.",
-        "Judging probabilities is important, but don't let fear hold you back."
+        "Deviled eggs are a crowd favorite, so transport them wisely.",
+        "Consider investing in a dedicated deviled egg carrier for easier transport.",
+        "Assembling food upon arrival can provide a welcome break from socializing."
       ],
       "topics": [
         "lifeprotips"
@@ -153,28 +110,69 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "313 upvotes",
+      "trendLabel": "1.2K upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yrp18a/lpt_do_not_anticipate_failure_and_give_up_before/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1yszc8c/lpt_assemble_deviled_eggs_at_your_destination_for/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "LPT：不要在别人有机会说“是”或“否”之前就放弃对失败的预期。",
-          "context": "你是否认为自己不够资格申请工作？你可能只需一次询问就能得到“是”——或者至少得到一块饼干。",
+          "headline": "小贴士：在目的地组装魔鬼蛋以便于运输",
+          "context": "为了避免聚会途中出现蛋的灾难，建议在目的地组装魔鬼蛋，而不是在家里。",
           "takeaways": [
-            "在别人决定之前，不要自己先过滤掉自己。",
-            "直接询问通常比暗示更有效。",
-            "判断结果的概率很重要，但不要让恐惧阻止你前进。"
+            "魔鬼蛋是受欢迎的聚会小吃，因此运输时要谨慎。",
+            "考虑投资一个专用的魔鬼蛋运输盒以便于运输。",
+            "到达后组装食物可以提供一个欢迎的社交休息。"
           ],
-          "trendLabel": "313 赞"
+          "trendLabel": "1.2K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yrw58e",
+      "id": "reddit-1yt4967",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "lime",
+      "eyebrow": "r/Dallas",
+      "headline": "Freedom Friday Post",
+      "context": "It's Freedom Friday in Dallas, where anything goes—except for avoiding major accidents during peak hospital hours.",
+      "takeaways": [
+        "One user emphasizes the importance of safety during busy hospital hours.",
+        "A new Discord group is forming for Dallas-Fort Worth locals to make friends."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "7 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1yt4967/freedom_friday_post/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "自由星期五帖",
+          "context": "今天是达拉斯的自由星期五，几乎任何话题都可以讨论，除了在高峰医院时段避免重大事故。",
+          "takeaways": [
+            "一位用户强调在繁忙的医院时段确保安全的重要性。",
+            "一个新的Discord群组正在为达拉斯-沃斯堡的本地人建立友谊。"
+          ],
+          "trendLabel": "7 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ytc7di",
       "lane": [
         "for-you",
         "everyone",
@@ -183,12 +181,12 @@
       "cardType": "community-insight",
       "theme": "lime",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL when Charles Dickens finished writing A Christmas Carol, he seems to have forgotten about Tiny Tim. The handwritten ending doesn't say if he lives. Dickens only added the famous \"who did NOT die\" line later, before the book was printed",
-      "context": "Turns out Tiny Tim's fate was a last-minute addition; Dickens initially left it to our imaginations—quite the cliffhanger for Christmas.",
+      "headline": "TIL the state of California ran a pilot allowing your car's front license plate to be a decal applied to the front bumper instead of a steel plate. The pilot was successful.",
+      "context": "California's innovative front license plate decal pilot has sparked curiosity and controversy, with mixed reactions from drivers and law enforcement.",
       "takeaways": [
-        "Gonzo's rendition of Tiny Tim's fate is iconic for many fans.",
-        "Tiny Tim still lives on in pop culture, humorously speculated to be nearly 200 years old.",
-        "Expect a superhero comeback for Tiny Tim in 'Avengers Secret Wars'."
+        "Many drivers have faced questions from DMV and police about the decal plates.",
+        "The authorized decal vendor charges over five times the cost of a metal plate.",
+        "Enforcement of front plate laws seems inconsistent across California."
       ],
       "topics": [
         "todayilearned"
@@ -196,42 +194,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "9.2K upvotes",
+      "trendLabel": "5.4K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yrw58e/til_when_charles_dickens_finished_writing_a/"
+          "url": "https://reddit.com/r/todayilearned/comments/1ytc7di/til_the_state_of_california_ran_a_pilot_allowing/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今日学到：查尔斯·狄更斯完成《圣诞颂歌》时似乎忘记了小蒂姆的结局。",
-          "context": "原来小蒂姆的命运是最后时刻才加入的；狄更斯最初让我们自己想象——圣诞节的悬念。",
+          "headline": "我知道加州试点允许汽车前牌照为贴在前保险杠上的贴纸而非钢制牌照",
+          "context": "加州创新的前牌照贴纸试点引发好奇和争议，驾驶者和执法部门反应不一。",
           "takeaways": [
-            "冈佐对小蒂姆命运的演绎对许多粉丝来说是经典。",
-            "小蒂姆仍然在流行文化中生存，幽默地被推测为近200岁。",
-            "期待小蒂姆在《复仇者联盟：秘密战争》中复出。"
+            "许多驾驶者在 DMV 和警察面前被问及贴纸牌照的问题。",
+            "授权的贴纸供应商收费超过金属牌照的五倍。",
+            "加州前牌照法的执行似乎不一致。"
           ],
-          "trendLabel": "9.2K 赞"
+          "trendLabel": "5.4K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yrt4n6",
+      "id": "reddit-1ytc6q7",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "coral",
+      "theme": "lime",
       "eyebrow": "r/AskReddit",
-      "headline": "Do you get upset when someone parks in front of your house? Why?",
-      "context": "Is it just a parking spot or a personal affront? Turns out, it depends on whether your driveway is blocked or not.",
+      "headline": "What's the craziest thing a woman's ever admitted to you?",
+      "context": "Ever heard wild confessions? These Redditors share the jaw-dropping admissions that left them questioning everything they thought they knew.",
       "takeaways": [
-        "Blocking driveways is universally frustrating.",
-        "Curiosity peaks when parking norms are broken on quiet streets.",
-        "Common courtesy in parking can go a long way."
+        "Some women admit to playful lies just for the thrill of it.",
+        "Confessions of infidelity can come with surprising details.",
+        "Unexpected comparisons can arise during intimate moments."
       ],
       "topics": [
         "askreddit"
@@ -239,85 +237,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "652 upvotes",
+      "trendLabel": "750 upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yrt4n6/do_you_get_upset_when_someone_parks_in_front_of/"
+          "url": "https://reddit.com/r/AskReddit/comments/1ytc6q7/whats_the_craziest_thing_a_womans_ever_admitted/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "有人在你家门口停车时，你会生气吗？为什么？",
-          "context": "停车是个小事，还是个人冒犯？显然，这取决于你的车道是否被挡住。",
+          "headline": "女性曾向你坦白过的最疯狂的事情是什么？",
+          "context": "听说过疯狂的坦白吗？这些Reddit用户分享了让他们质疑一切的令人震惊的承认。",
           "takeaways": [
-            "挡住车道是普遍令人沮丧的。",
-            "在安静街道上打破停车规范时好奇心会被激发。",
-            "停车时的基本礼貌能带来很大不同。"
+            "一些女性为了刺激而承认玩弄谎言。",
+            "关于不忠的坦白可能带来意想不到的细节。",
+            "亲密时刻可能会出现意外的比较。"
           ],
-          "trendLabel": "652 赞"
+          "trendLabel": "750 赞"
         }
       }
     },
     {
-      "id": "reddit-1yrw88o",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "violet",
-      "eyebrow": "r/Dallas",
-      "headline": "[D Mag] The 16 Best (and Five Worst) Things Our Dining Critic Ate in Dallas This Year",
-      "context": "A dining critic's best and worst meals in Dallas reveal tasty gems and hidden local favorites, with a dash of festive cheer.",
-      "takeaways": [
-        "The goat taco at Jashan is a must-try.",
-        "Puerto Cocina’s starting snacks are highly praised.",
-        "Yearby's hot link with cornbread stands out in Collin County."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "65 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yrw88o/d_mag_the_16_best_and_five_worst_things_our/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "我们餐饮评论家今年在达拉斯品尝的16道最佳（和5道最差）美食",
-          "context": "一位餐饮评论家的最佳和最差餐点在达拉斯揭示了美味宝藏和隐藏的当地佳肴，夹杂着节日的欢愉。",
-          "takeaways": [
-            "Jashan的山羊“塔可”值得一试。",
-            "Puerto Cocina的开胃小吃备受赞誉。",
-            "Yearby's的热链接搭配玉米面包在科林县脱颖而出。"
-          ],
-          "trendLabel": "65 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yru81b",
+      "id": "reddit-1yswni6",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "ink",
+      "theme": "lime",
       "eyebrow": "r/LifeProTips",
-      "headline": "LPT: If your dog has had the same collar for years. Take a moment to just take it off and inspect it's structural integrity. Consider replacing it with a new one due to wear and tear.",
-      "context": "A snapped collar can lead to unexpected vet bills; maybe it’s time for a pup upgrade before disaster strikes.",
+      "headline": "LPT: Instead of telling a struggling friend \"let me know if you need anything\", offer two specific things they can pick from",
+      "context": "Offering specific help to a struggling friend can be more effective than the vague 'let me know if you need anything.'",
       "takeaways": [
-        "Inspect your dog's collar regularly to avoid mishaps.",
-        "Remember to check under the collar for skin issues.",
-        "Quality collars can save you from costly vet visits."
+        "Make sure your offer is genuine and clear.",
+        "Communicating your availability can encourage connection.",
+        "Specific offers can make it easier for friends to accept help."
       ],
       "topics": [
         "lifeprotips"
@@ -325,42 +280,85 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "248 upvotes",
+      "trendLabel": "177 upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yru81b/lpt_if_your_dog_has_had_the_same_collar_for_years/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1yswni6/lpt_instead_of_telling_a_struggling_friend_let_me/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "LPT：如果你的狗已经戴了多年的项圈。花点时间把它拿下来检查一下结构完整性。",
-          "context": "项圈突然断裂可能导致意外的兽医账单；或许是时候在灾难来临前为狗狗升级了。",
+          "headline": "生活小贴士：与其告诉朋友“如果需要什么就告诉我”，不如提供两个具体的选择让他们选择",
+          "context": "向正在挣扎的朋友提供具体的帮助比模糊的“如果需要什么就告诉我”更有效。",
           "takeaways": [
-            "定期检查狗狗的项圈以避免意外。",
-            "记得检查项圈下方是否有皮肤问题。",
-            "高质量的项圈可以让你避免昂贵的兽医费用。"
+            "确保你的提议是真诚和清晰的。",
+            "沟通你的可用时间可以促进联系。",
+            "具体的提议可以让朋友更容易接受帮助。"
           ],
-          "trendLabel": "248 赞"
+          "trendLabel": "177 赞"
         }
       }
     },
     {
-      "id": "reddit-1yrrx4u",
+      "id": "reddit-1yt8ak5",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "lime",
+      "eyebrow": "r/Dallas",
+      "headline": "What do you think about keeping the Mavericks downtown?",
+      "context": "Dallas is debating the merits of a downtown Mavericks arena, where parking woes meet potential local business booms.",
+      "takeaways": [
+        "A nearby dart rail stop could alleviate game-day traffic issues.",
+        "Public investment raises concerns about corporate welfare benefits.",
+        "An entertainment district could enhance the neighborhood experience for fans."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "6 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1yt8ak5/what_do_you_think_about_keeping_the_mavericks/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "你怎么看待将小牛队安置在市中心？",
+          "context": "达拉斯正在讨论在市中心建立小牛队场馆的利弊，停车问题与潜在的当地商业繁荣相遇。",
+          "takeaways": [
+            "附近的轻轨站可能缓解比赛日的交通问题。",
+            "公共投资引发了对企业福利的担忧。",
+            "娱乐区可能增强球迷的邻里体验。"
+          ],
+          "trendLabel": "6 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ytbi4e",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "coral",
+      "theme": "ocean",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL about Dithmarschen, a medieval self-governing \"peasant republic\" that successfully defended its independence against subjugation and feudalism by nobles and kings for over three centuries.",
-      "context": "In a swampy corner of medieval Europe, peasants managed to keep their independence longer than many kings could hold onto their crowns.",
+      "headline": "TIL in France, a viager is a property sale structured as a life annuity where the buyer pays an upfront lump sum (bouquet) plus recurring payments (rente) until the seller dies, effectively creating a legal wager on how long the seller will live.",
+      "context": "In France, buying a home can turn into a bet on life expectancy, especially if your seller has a record-setting lifespan.",
       "takeaways": [
-        "Friesland had a similar peasant republic story with its own unique governance.",
-        "Dithmarschen's governance resembled an anarcho-syndicalist commune with rotating leadership.",
-        "Their swampy land was likely seen as unattractive for conquest."
+        "A buyer paid for Jeanne Calment's home until he died, 32 years after the deal.",
+        "Making a viager deal with someone like Calment can backfire spectacularly.",
+        "Sweden had a similar system for farms, allowing elderly owners to sell while retaining some income."
       ],
       "topics": [
         "todayilearned"
@@ -368,28 +366,114 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "6.4K upvotes",
+      "trendLabel": "4.5K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yrrx4u/til_about_dithmarschen_a_medieval_selfgoverning/"
+          "url": "https://reddit.com/r/todayilearned/comments/1ytbi4e/til_in_france_a_viager_is_a_property_sale/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我了解到关于迪特马申的历史，一个成功抵御贵族和国王统治的中世纪自主管理“农民共和国”。",
-          "context": "在中世纪欧洲的一个沼泽角落，农民们成功地保持了他们的独立，超过了许多国王的统治时间。",
+          "headline": "在法国，viager是一种以终身年金结构的房地产销售方式",
+          "context": "在法国，购买房屋可能变成一场关于预期寿命的赌注，尤其当卖家是创纪录的长寿者时。",
           "takeaways": [
-            "弗里斯兰有类似的农民共和国故事，拥有自己独特的治理方式。",
-            "迪特马申的治理类似于无政府主义工团制，领导权轮换。",
-            "他们的沼泽土地可能被视为不值得征服的地方。"
+            "一位买家为让·卡尔芒特的房子支付了32年，直到他去世。",
+            "与像卡尔芒特这样的卖家签订viager协议可能会令人措手不及。",
+            "瑞典也曾有类似的农场出售制度，让年长的业主在出售的同时保留一些收入。"
           ],
-          "trendLabel": "6.4K 赞"
+          "trendLabel": "4.5K 赞"
         }
       }
     },
     {
-      "id": "reddit-1ys0rbl",
+      "id": "reddit-1yta1ti",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/AskReddit",
+      "headline": "Which jobs get surprisingly busy once Christmas is over?",
+      "context": "Ever wonder which professions suddenly get swamped after the holiday festivities? Turns out, it's not just the gym that's packed in January.",
+      "takeaways": [
+        "Divorce lawyers see a spike in business every January.",
+        "Social workers deal with increased domestic violence cases post-holidays.",
+        "UPS and retail return desks face a massive influx of returns."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "572 upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yta1ti/which_jobs_get_surprisingly_busy_once_christmas/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "圣诞节过后哪些工作会意外变得忙碌？",
+          "context": "想知道节日过后哪些行业突然繁忙吗？原来不是只有健身房在一月人满为患。",
+          "takeaways": [
+            "离婚律师在每年一月生意激增。",
+            "社工处理节后增加的家庭暴力案件。",
+            "UPS和零售退货处面临大量退货潮。"
+          ],
+          "trendLabel": "572 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ytet60",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL Libya has the cheapest petrol cost at 2.3 US cents per litre.",
+      "context": "Libya's petrol costs are astonishingly low, but the context reveals a deeper story about its economy and human rights issues.",
+      "takeaways": [
+        "Libya's petrol prices have remained unchanged due to government subsidies since the 1970s.",
+        "Bunker Hunt lost his oil fortune when Gaddafi renationalized Libya's oil fields.",
+        "The situation in Libya includes serious human rights concerns beyond just cheap petrol."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "2K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1ytet60/til_libya_has_the_cheapest_petrol_cost_at_23_us/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天我学到了，利比亚的汽油成本是每升2.3美分，全球最低。",
+          "context": "利比亚的汽油价格令人惊讶地低，但背后隐藏着关于其经济和人权问题的更深故事。",
+          "takeaways": [
+            "由于政府补贴，利比亚的汽油价格自1970年代以来一直没有变化。",
+            "班克·亨特在卡扎菲国有化利比亚油田后失去了他的财富。",
+            "利比亚的情况包括超越廉价汽油的人权问题。"
+          ],
+          "trendLabel": "2K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yt9tr3",
       "lane": [
         "for-you",
         "everyone",
@@ -398,12 +482,12 @@
       "cardType": "community-insight",
       "theme": "coral",
       "eyebrow": "r/AskReddit",
-      "headline": "Human composting becomes legal in California on January 1st. How do you feel about this burial alternative?",
-      "context": "California's new law allows human composting—how do people feel about literally becoming part of the earth?",
+      "headline": "You gotta be locked in a room for a year and all they give you is one video game but you get to pick. What game is it?",
+      "context": "Imagine a year in isolation with just one game—Redditors share their picks for the ultimate digital escape.",
       "takeaways": [
-        "Many view composting as a natural return to the earth, feeding the ecosystem.",
-        "Some find humor in the idea of being walked over in life and death.",
-        "For many, the method of disposal is irrelevant once they're gone."
+        "MMOs and grind games offer endless replayability for long sessions.",
+        "Factorio and RimWorld are popular for their complex mechanics and engaging gameplay.",
+        "Stardew Valley is a favorite, whether played vanilla or with mods."
       ],
       "topics": [
         "askreddit"
@@ -411,66 +495,23 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "419 upvotes",
+      "trendLabel": "539 upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ys0rbl/human_composting_becomes_legal_in_california_on/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yt9tr3/you_gotta_be_locked_in_a_room_for_a_year_and_all/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "人类堆肥在加利福尼亚州于1月1日合法化。你对这种埋葬替代方案有何看法？",
-          "context": "加利福尼亚州的新法律允许人类堆肥——人们对此有何看法，甚至不再是地球的一部分？",
+          "headline": "你必须被锁在一个房间里一年，给你一款视频游戏，你会选择哪个游戏？",
+          "context": "想象一下，孤独地度过一年，只能玩一款游戏——Reddit 用户分享了他们的终极数字逃避选择。",
           "takeaways": [
-            "许多人将堆肥视为自然回归大地，滋养生态系统。",
-            "一些人幽默地看待生死，认为在生前和死后都被忽视。",
-            "对许多人来说，一旦离世，处理方式并不重要。"
+            "MMO和刷级游戏提供了无限的重玩性，适合长时间游玩。",
+            "Factorio和RimWorld因其复杂的机制和引人入胜的游戏玩法而受到欢迎。",
+            "Stardew Valley 是热门选择，无论是原版还是使用模组。"
           ],
-          "trendLabel": "419 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yrx7ub",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "coral",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL about the \"hot testicle hypothesis\" for why elephants rarely get cancer: unlike most mammals, elephants have internal testicles that run hot. To protect their sperm from heat-induced DNA damage, scientists suggest they evolved extra copies of the tumor-suppressor gene p53.",
-      "context": "Elephants might have cracked the code to cancer resistance with their 'hot testicle hypothesis'—who knew warmth could be a defensive strategy?",
-      "takeaways": [
-        "Larger animals need stronger cancer defenses due to more cells and longer lifespans.",
-        "The 'hot testicle hypothesis' could explain elephants' unique evolutionary advantage.",
-        "Microwaving your nuts isn't a recommended cancer prevention strategy."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "2.1K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yrx7ub/til_about_the_hot_testicle_hypothesis_for_why/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "关于大象为何罕见癌症的“热睾丸假说”",
-          "context": "大象或许通过“热睾丸假说”破解了癌症抵抗的秘密——谁知道温暖可以成为防御策略？",
-          "takeaways": [
-            "大型动物因细胞数量多和寿命长，需要更强的癌症防御。",
-            "“热睾丸假说”可能解释了大象独特的进化优势。",
-            "微波加热睾丸并不是推荐的癌症预防策略。"
-          ],
-          "trendLabel": "2.1K 赞"
+          "trendLabel": "539 赞"
         }
       }
     }
