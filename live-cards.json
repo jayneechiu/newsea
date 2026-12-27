@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-25T19:20:01+00:00",
+  "updatedAt": "2026-12-27T18:29:31+00:00",
   "cards": [
     {
-      "id": "reddit-1ytck5s",
+      "id": "reddit-1yuio5s",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "gold",
+      "theme": "violet",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL for the first iPhone presentation the phone’s display was preprogrammed to always show 5 bars of signal strength regardless of its true strength. AT&T also brought in a portable cell tower for strong reception.",
-      "context": "Turns out, the first iPhone's flawless presentation was more about smoke and mirrors than groundbreaking technology.",
+      "headline": "TIL that In 1957, a 47yr old Japanese man named Momofuku Ando lost everything to bankruptcy. A year later, he invented instant ramen in the wooden backyard shed of a rented house. Today, the world eats between 120 to 123 billion servings per year.",
+      "context": "From bankruptcy to billions of bowls: Momofuku Ando's journey to inventing instant ramen is a recipe for resilience.",
       "takeaways": [
-        "Jobs used multiple preprogrammed phones to avoid crashes during the presentation.",
-        "WiFi and cell service issues at keynotes were a recurring problem.",
-        "The iPhone launch signaled a major shift, impacting big corporations and their stock prices."
+        "Ando's funeral featured a space-themed decor, honoring his contribution to astronaut food.",
+        "He not only invented instant ramen but also the cup noodle concept.",
+        "His invention has played a crucial role in preventing starvation in some communities."
       ],
       "topics": [
         "todayilearned"
@@ -24,42 +24,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "11.9K upvotes",
+      "trendLabel": "23.2K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ytck5s/til_for_the_first_iphone_presentation_the_phones/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yuio5s/til_that_in_1957_a_47yr_old_japanese_man_named/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我学到了：首款iPhone发布会上的显示屏被预设为始终显示5格信号强度",
-          "context": "原来，首款iPhone的完美发布会更像是烟雾和镜子的把戏，而非突破性技术。",
+          "headline": "我今天学到：1957年，47岁的日本人安藤百福因破产失去一切。一年后，他在租住房子的木制后院小屋里发明了方便面。如今，全球每年食用约1200亿到1230亿份方便面。",
+          "context": "从破产到数十亿碗：安藤百福发明方便面的旅程是韧性的经典范例。",
           "takeaways": [
-            "乔布斯使用了多部预设的手机以避免演示中出现崩溃。",
-            "发布会上的WiFi和手机信号问题一直是个老大难。",
-            "iPhone的发布标志着重大转变，影响了大企业及其股价。"
+            "安藤的葬礼以太空为主题，致敬他对宇航食品的贡献。",
+            "他不仅发明了方便面，还创造了杯面概念。",
+            "他的发明在一些社区中发挥了防止饥饿的关键作用。"
           ],
-          "trendLabel": "11.9K 赞"
+          "trendLabel": "23.2K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yt0qxp",
+      "id": "reddit-1yueq3l",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "coral",
+      "theme": "ink",
       "eyebrow": "r/AskReddit",
-      "headline": "If your life depended on it, and you had just 30 days to make $10K, what would you do? How would you actually go about making that money?",
-      "context": "When faced with a tight deadline to earn $10K, Redditors share some creative and questionable money-making ideas.",
+      "headline": "What’s a secret about hollywood that is 100% true but it hasn’t come out?",
+      "context": "Hollywood secrets can be stranger than fiction, especially when studio executives are just as clueless as some of the actors.",
       "takeaways": [
-        "Selling a car can quickly generate needed cash.",
-        "High-interest loans may provide a solution but can lead to long-term debt.",
-        "Some suggestions are more unconventional than others."
+        "Many studio executives lack actual filmmaking skills.",
+        "Divorce announcements often coincide with movie or album releases.",
+        "Some celebrities tip off paparazzi to stay in the spotlight."
       ],
       "topics": [
         "askreddit"
@@ -67,71 +67,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "4.2K upvotes",
+      "trendLabel": "7.5K upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yt0qxp/if_your_life_depended_on_it_and_you_had_just_30/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yueq3l/whats_a_secret_about_hollywood_that_is_100_true/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "如果你的生命依赖于此，你有30天时间赚10K美元，你会怎么做？",
-          "context": "当面临紧迫的赚取10K美元的最后期限时，Reddit用户分享了一些创造性和可疑的赚钱想法。",
+          "headline": "好莱坞有哪些100%真实但未曝光的秘密？",
+          "context": "好莱坞的秘密比虚构的故事还要离奇，尤其是一些制片高管对电影制作一无所知。",
           "takeaways": [
-            "卖掉汽车可以快速筹集所需资金。",
-            "高利贷可能提供解决方案，但会导致长期债务。",
-            "一些建议比其他建议更为非传统。"
+            "许多制片高管缺乏实际的电影制作技能。",
+            "离婚公告往往与电影或专辑发行同时发布。",
+            "一些名人会提前通知狗仔队以保持曝光率。"
           ],
-          "trendLabel": "4.2K 赞"
+          "trendLabel": "7.5K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yszc8c",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "coral",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Assemble deviled eggs at your destination for easier transport",
-      "context": "Avoid egg disasters on your way to the party by assembling deviled eggs at your destination instead of at home.",
-      "takeaways": [
-        "Deviled eggs are a crowd favorite, so transport them wisely.",
-        "Consider investing in a dedicated deviled egg carrier for easier transport.",
-        "Assembling food upon arrival can provide a welcome break from socializing."
-      ],
-      "topics": [
-        "lifeprotips"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "1.2K upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yszc8c/lpt_assemble_deviled_eggs_at_your_destination_for/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "小贴士：在目的地组装魔鬼蛋以便于运输",
-          "context": "为了避免聚会途中出现蛋的灾难，建议在目的地组装魔鬼蛋，而不是在家里。",
-          "takeaways": [
-            "魔鬼蛋是受欢迎的聚会小吃，因此运输时要谨慎。",
-            "考虑投资一个专用的魔鬼蛋运输盒以便于运输。",
-            "到达后组装食物可以提供一个欢迎的社交休息。"
-          ],
-          "trendLabel": "1.2K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yt4967",
+      "id": "reddit-1yu87br",
       "lane": [
         "for-you",
         "everyone",
@@ -140,11 +97,12 @@
       "cardType": "local-trend",
       "theme": "lime",
       "eyebrow": "r/Dallas",
-      "headline": "Freedom Friday Post",
-      "context": "It's Freedom Friday in Dallas, where anything goes—except for avoiding major accidents during peak hospital hours.",
+      "headline": "Dallas Skyline for Christmas",
+      "context": "The Dallas skyline dazzles, but some skeptics question the glassy Trinity River—who knew reflections could stir such debate?",
       "takeaways": [
-        "One user emphasizes the importance of safety during busy hospital hours.",
-        "A new Discord group is forming for Dallas-Fort Worth locals to make friends."
+        "Dallas's skyline offers stunning views that often go unnoticed.",
+        "Locals are curious about the best spots to enjoy the skyline at night.",
+        "Some believe the Trinity River's appearance is too perfect to be true."
       ],
       "topics": [
         "dallas"
@@ -152,127 +110,41 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "7 upvotes",
+      "trendLabel": "3.4K upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yt4967/freedom_friday_post/"
+          "url": "https://reddit.com/r/Dallas/comments/1yu87br/dallas_skyline_for_christmas/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "自由星期五帖",
-          "context": "今天是达拉斯的自由星期五，几乎任何话题都可以讨论，除了在高峰医院时段避免重大事故。",
+          "headline": "圣诞节的达拉斯天际线",
+          "context": "达拉斯的天际线令人惊艳，但一些怀疑者质疑如镜的三位一体河——反射竟能引发如此讨论？",
           "takeaways": [
-            "一位用户强调在繁忙的医院时段确保安全的重要性。",
-            "一个新的Discord群组正在为达拉斯-沃斯堡的本地人建立友谊。"
+            "达拉斯的天际线提供的美景常常被忽视。",
+            "当地人对夜晚欣赏天际线的最佳地点充满好奇。",
+            "有些人认为三位一体河的外观过于完美，难以置信。"
           ],
-          "trendLabel": "7 赞"
+          "trendLabel": "3.4K 赞"
         }
       }
     },
     {
-      "id": "reddit-1ytc7di",
+      "id": "reddit-1yuxzod",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "lime",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL the state of California ran a pilot allowing your car's front license plate to be a decal applied to the front bumper instead of a steel plate. The pilot was successful.",
-      "context": "California's innovative front license plate decal pilot has sparked curiosity and controversy, with mixed reactions from drivers and law enforcement.",
-      "takeaways": [
-        "Many drivers have faced questions from DMV and police about the decal plates.",
-        "The authorized decal vendor charges over five times the cost of a metal plate.",
-        "Enforcement of front plate laws seems inconsistent across California."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "5.4K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ytc7di/til_the_state_of_california_ran_a_pilot_allowing/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "我知道加州试点允许汽车前牌照为贴在前保险杠上的贴纸而非钢制牌照",
-          "context": "加州创新的前牌照贴纸试点引发好奇和争议，驾驶者和执法部门反应不一。",
-          "takeaways": [
-            "许多驾驶者在 DMV 和警察面前被问及贴纸牌照的问题。",
-            "授权的贴纸供应商收费超过金属牌照的五倍。",
-            "加州前牌照法的执行似乎不一致。"
-          ],
-          "trendLabel": "5.4K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ytc6q7",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "lime",
-      "eyebrow": "r/AskReddit",
-      "headline": "What's the craziest thing a woman's ever admitted to you?",
-      "context": "Ever heard wild confessions? These Redditors share the jaw-dropping admissions that left them questioning everything they thought they knew.",
-      "takeaways": [
-        "Some women admit to playful lies just for the thrill of it.",
-        "Confessions of infidelity can come with surprising details.",
-        "Unexpected comparisons can arise during intimate moments."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "750 upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ytc6q7/whats_the_craziest_thing_a_womans_ever_admitted/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "女性曾向你坦白过的最疯狂的事情是什么？",
-          "context": "听说过疯狂的坦白吗？这些Reddit用户分享了让他们质疑一切的令人震惊的承认。",
-          "takeaways": [
-            "一些女性为了刺激而承认玩弄谎言。",
-            "关于不忠的坦白可能带来意想不到的细节。",
-            "亲密时刻可能会出现意外的比较。"
-          ],
-          "trendLabel": "750 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yswni6",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "lime",
+      "theme": "coral",
       "eyebrow": "r/LifeProTips",
-      "headline": "LPT: Instead of telling a struggling friend \"let me know if you need anything\", offer two specific things they can pick from",
-      "context": "Offering specific help to a struggling friend can be more effective than the vague 'let me know if you need anything.'",
+      "headline": "LPT: When you buy anything with a warranty, take one photo of the receipt next to the serial number and email it to yourself with the product name in the subject line",
+      "context": "Forget about fading receipts; just snap a pic and email it to yourself for hassle-free warranty claims in the future.",
       "takeaways": [
-        "Make sure your offer is genuine and clear.",
-        "Communicating your availability can encourage connection.",
-        "Specific offers can make it easier for friends to accept help."
+        "Saving photos to cloud storage with specific naming helps keep things organized.",
+        "Emailing yourself keeps warranty information easily searchable."
       ],
       "topics": [
         "lifeprotips"
@@ -280,71 +152,27 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "177 upvotes",
+      "trendLabel": "225 upvotes",
       "sources": [
         {
           "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yswni6/lpt_instead_of_telling_a_struggling_friend_let_me/"
+          "url": "https://reddit.com/r/LifeProTips/comments/1yuxzod/lpt_when_you_buy_anything_with_a_warranty_take/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "生活小贴士：与其告诉朋友“如果需要什么就告诉我”，不如提供两个具体的选择让他们选择",
-          "context": "向正在挣扎的朋友提供具体的帮助比模糊的“如果需要什么就告诉我”更有效。",
+          "headline": "生活小贴士：购买任何带有保修的物品时，拍一张收据和序列号的照片并发送给自己。",
+          "context": "别再担心褪色的收据；只需拍张照片并发邮件给自己，未来保修索赔轻松搞定。",
           "takeaways": [
-            "确保你的提议是真诚和清晰的。",
-            "沟通你的可用时间可以促进联系。",
-            "具体的提议可以让朋友更容易接受帮助。"
+            "将照片保存在云存储中并使用特定命名有助于保持组织。",
+            "给自己发邮件使保修信息易于搜索。"
           ],
-          "trendLabel": "177 赞"
+          "trendLabel": "225 赞"
         }
       }
     },
     {
-      "id": "reddit-1yt8ak5",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "lime",
-      "eyebrow": "r/Dallas",
-      "headline": "What do you think about keeping the Mavericks downtown?",
-      "context": "Dallas is debating the merits of a downtown Mavericks arena, where parking woes meet potential local business booms.",
-      "takeaways": [
-        "A nearby dart rail stop could alleviate game-day traffic issues.",
-        "Public investment raises concerns about corporate welfare benefits.",
-        "An entertainment district could enhance the neighborhood experience for fans."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "6 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yt8ak5/what_do_you_think_about_keeping_the_mavericks/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "你怎么看待将小牛队安置在市中心？",
-          "context": "达拉斯正在讨论在市中心建立小牛队场馆的利弊，停车问题与潜在的当地商业繁荣相遇。",
-          "takeaways": [
-            "附近的轻轨站可能缓解比赛日的交通问题。",
-            "公共投资引发了对企业福利的担忧。",
-            "娱乐区可能增强球迷的邻里体验。"
-          ],
-          "trendLabel": "6 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ytbi4e",
+      "id": "reddit-1yus1yh",
       "lane": [
         "for-you",
         "everyone",
@@ -353,12 +181,12 @@
       "cardType": "community-insight",
       "theme": "ocean",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL in France, a viager is a property sale structured as a life annuity where the buyer pays an upfront lump sum (bouquet) plus recurring payments (rente) until the seller dies, effectively creating a legal wager on how long the seller will live.",
-      "context": "In France, buying a home can turn into a bet on life expectancy, especially if your seller has a record-setting lifespan.",
+      "headline": "TIL that the entirety of Jurassic Park III's script was rewritten less then five weeks before production began, when 18 million dollars had already been spent on the original version.",
+      "context": "Jurassic Park III's script underwent a major overhaul just weeks before filming, showcasing the high stakes of blockbuster filmmaking.",
       "takeaways": [
-        "A buyer paid for Jeanne Calment's home until he died, 32 years after the deal.",
-        "Making a viager deal with someone like Calment can backfire spectacularly.",
-        "Sweden had a similar system for farms, allowing elderly owners to sell while retaining some income."
+        "Some scenes from the original book were cut from earlier movies.",
+        "JP3 is seen as the last film to advance paleontological accuracy in the franchise.",
+        "Sam Neill passed on a role in Lord of the Rings for this film."
       ],
       "topics": [
         "todayilearned"
@@ -366,42 +194,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "4.5K upvotes",
+      "trendLabel": "4.3K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ytbi4e/til_in_france_a_viager_is_a_property_sale/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yus1yh/til_that_the_entirety_of_jurassic_park_iiis/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "在法国，viager是一种以终身年金结构的房地产销售方式",
-          "context": "在法国，购买房屋可能变成一场关于预期寿命的赌注，尤其当卖家是创纪录的长寿者时。",
+          "headline": "我了解到《侏罗纪公园3》的剧本在开拍前不到五周被重写，原版剧本已花费了1800万美元。",
+          "context": "《侏罗纪公园3》的剧本在拍摄前几周经历了重大改动，凸显了好莱坞大片制作的高风险。",
           "takeaways": [
-            "一位买家为让·卡尔芒特的房子支付了32年，直到他去世。",
-            "与像卡尔芒特这样的卖家签订viager协议可能会令人措手不及。",
-            "瑞典也曾有类似的农场出售制度，让年长的业主在出售的同时保留一些收入。"
+            "一些来自原著的场景在早期电影中被删减。",
+            "《侏罗纪公园3》被视为该系列中最后一部提升古生物学准确性的电影。",
+            "山姆·尼尔放弃了《指环王》的角色来出演这部电影。"
           ],
-          "trendLabel": "4.5K 赞"
+          "trendLabel": "4.3K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yta1ti",
+      "id": "reddit-1yuucyu",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "gold",
+      "theme": "lime",
       "eyebrow": "r/AskReddit",
-      "headline": "Which jobs get surprisingly busy once Christmas is over?",
-      "context": "Ever wonder which professions suddenly get swamped after the holiday festivities? Turns out, it's not just the gym that's packed in January.",
+      "headline": "What is a socially acceptable habit that is actually a huge red flag?",
+      "context": "Is your friend's late-night work habit actually a cry for help? Let's dive into some socially acceptable red flags.",
       "takeaways": [
-        "Divorce lawyers see a spike in business every January.",
-        "Social workers deal with increased domestic violence cases post-holidays.",
-        "UPS and retail return desks face a massive influx of returns."
+        "Social media addiction often masks deeper issues and hinders real-life connections.",
+        "Bragging about honesty can just be a disguise for rudeness.",
+        "Late work hours may signal unhealthy work-life balance."
       ],
       "topics": [
         "askreddit"
@@ -409,71 +237,69 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "572 upvotes",
+      "trendLabel": "470 upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yta1ti/which_jobs_get_surprisingly_busy_once_christmas/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yuucyu/what_is_a_socially_acceptable_habit_that_is/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "圣诞节过后哪些工作会意外变得忙碌？",
-          "context": "想知道节日过后哪些行业突然繁忙吗？原来不是只有健身房在一月人满为患。",
+          "headline": "什么社会上看似可以接受的习惯实际上是巨大的红旗？",
+          "context": "你朋友的加班习惯真的只是工作努力吗？让我们深入探讨一些社会上可接受的红旗。",
           "takeaways": [
-            "离婚律师在每年一月生意激增。",
-            "社工处理节后增加的家庭暴力案件。",
-            "UPS和零售退货处面临大量退货潮。"
+            "社交媒体成瘾常常掩盖更深层次的问题，妨碍真实生活的连接。",
+            "吹嘘诚实可能只是粗鲁的伪装。",
+            "加班可能意味着不健康的工作与生活平衡。"
           ],
-          "trendLabel": "572 赞"
+          "trendLabel": "470 赞"
         }
       }
     },
     {
-      "id": "reddit-1ytet60",
+      "id": "reddit-1yurwcf",
       "lane": [
         "for-you",
         "everyone",
-        "other-worlds"
+        "dallas"
       ],
-      "cardType": "community-insight",
-      "theme": "gold",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL Libya has the cheapest petrol cost at 2.3 US cents per litre.",
-      "context": "Libya's petrol costs are astonishingly low, but the context reveals a deeper story about its economy and human rights issues.",
+      "cardType": "local-trend",
+      "theme": "coral",
+      "eyebrow": "r/Dallas",
+      "headline": "Here are low- to no-cost domestic dating violence resources across North Texas, US",
+      "context": "Finding help shouldn't break the bank—these North Texas resources for domestic violence support are both affordable and vital.",
       "takeaways": [
-        "Libya's petrol prices have remained unchanged due to government subsidies since the 1970s.",
-        "Bunker Hunt lost his oil fortune when Gaddafi renationalized Libya's oil fields.",
-        "The situation in Libya includes serious human rights concerns beyond just cheap petrol."
+        "Many appreciate the sharing of valuable resources.",
+        "Community awareness is crucial for those in need."
       ],
       "topics": [
-        "todayilearned"
+        "dallas"
       ],
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "2K upvotes",
+      "trendLabel": "26 upvotes",
       "sources": [
         {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ytet60/til_libya_has_the_cheapest_petrol_cost_at_23_us/"
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1yurwcf/here_are_low_to_nocost_domestic_dating_violence/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我学到了，利比亚的汽油成本是每升2.3美分，全球最低。",
-          "context": "利比亚的汽油价格令人惊讶地低，但背后隐藏着关于其经济和人权问题的更深故事。",
+          "headline": "这里是德克萨斯州北部的低成本或无成本的家庭暴力资源",
+          "context": "寻找帮助不应该花费太多——这些德克萨斯州北部的家庭暴力支持资源既实惠又重要。",
           "takeaways": [
-            "由于政府补贴，利比亚的汽油价格自1970年代以来一直没有变化。",
-            "班克·亨特在卡扎菲国有化利比亚油田后失去了他的财富。",
-            "利比亚的情况包括超越廉价汽油的人权问题。"
+            "很多人感激分享这些宝贵的资源。",
+            "提高社区意识对需要帮助的人至关重要。"
           ],
-          "trendLabel": "2K 赞"
+          "trendLabel": "26 赞"
         }
       }
     },
     {
-      "id": "reddit-1yt9tr3",
+      "id": "reddit-1yuxkxs",
       "lane": [
         "for-you",
         "everyone",
@@ -481,37 +307,121 @@
       ],
       "cardType": "community-insight",
       "theme": "coral",
-      "eyebrow": "r/AskReddit",
-      "headline": "You gotta be locked in a room for a year and all they give you is one video game but you get to pick. What game is it?",
-      "context": "Imagine a year in isolation with just one game—Redditors share their picks for the ultimate digital escape.",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: People with flat feet- put your insoles into a pair of slippers at home",
+      "context": "Ever wonder why standing feels harder than walking? Turns out, the secret might just be your lack of supportive footwear at home.",
       "takeaways": [
-        "MMOs and grind games offer endless replayability for long sessions.",
-        "Factorio and RimWorld are popular for their complex mechanics and engaging gameplay.",
-        "Stardew Valley is a favorite, whether played vanilla or with mods."
+        "Slippers with insoles can provide much-needed support for flat feet.",
+        "Many people find relief from foot pain by avoiding being barefoot at home."
       ],
       "topics": [
-        "askreddit"
+        "lifeprotips"
       ],
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "539 upvotes",
+      "trendLabel": "53 upvotes",
       "sources": [
         {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yt9tr3/you_gotta_be_locked_in_a_room_for_a_year_and_all/"
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yuxkxs/lpt_people_with_flat_feet_put_your_insoles_into_a/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "你必须被锁在一个房间里一年，给你一款视频游戏，你会选择哪个游戏？",
-          "context": "想象一下，孤独地度过一年，只能玩一款游戏——Reddit 用户分享了他们的终极数字逃避选择。",
+          "headline": "生活小贴士：平足的人在家里穿上带鞋垫的拖鞋",
+          "context": "是否曾想过为什么站着会比走路更累？原来，秘密可能就是你在家缺乏舒适的鞋子。",
           "takeaways": [
-            "MMO和刷级游戏提供了无限的重玩性，适合长时间游玩。",
-            "Factorio和RimWorld因其复杂的机制和引人入胜的游戏玩法而受到欢迎。",
-            "Stardew Valley 是热门选择，无论是原版还是使用模组。"
+            "带鞋垫的拖鞋可以为平足提供所需的支持。",
+            "许多人发现不赤脚在家可以缓解脚部疼痛。"
           ],
-          "trendLabel": "539 赞"
+          "trendLabel": "53 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yut4sz",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "lime",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL Buzz Aldrin reported that the Apollo 11 flag was blown over by the blast of the rocket exhaust during takeoff. As a result, subsequent crews placed the flags at greater distances from the Lunar module.",
+      "context": "Turns out the Apollo 11 flag had a bit too much excitement during liftoff, prompting future missions to rethink their flag placement strategy.",
+      "takeaways": [
+        "The Apollo 11 flags are likely bleached white by now.",
+        "Some users joke about Buzz Aldrin's driving skills.",
+        "Many people are surprised that six missions landed on the moon."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "2.2K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yut4sz/til_buzz_aldrin_reported_that_the_apollo_11_flag/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天我了解到巴兹·奥尔德林报告称阿波罗11号的旗帜在起飞时被火箭废气吹倒。",
+          "context": "原来阿波罗11号的旗帜在起飞时过于兴奋，促使后来的任务重新考虑旗帜的放置策略。",
+          "takeaways": [
+            "阿波罗11号的旗帜现在可能已经被晒成白色。",
+            "一些用户开玩笑说巴兹·奥尔德林的驾驶技术。",
+            "很多人对六次登月任务感到惊讶。"
+          ],
+          "trendLabel": "2.2K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yuwl10",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "lime",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL that Major League Baseball uses 240,000 baseballs per season.",
+      "context": "Ever wondered how many baseballs the MLB goes through in a season? Let's just say, it's a lot—enough to keep a cow on its toes.",
+      "takeaways": [
+        "The average MLB game uses 100-120 baseballs.",
+        "About 1 cow is sacrificed per baseball game.",
+        "Ball usage has increased; they now replace balls that touch the ground."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "2.1K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yuwl10/til_that_major_league_baseball_uses_240000/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "值得一提的是，职业棒球大联盟每个赛季使用24万个棒球。",
+          "context": "你有没有想过职业棒球大联盟一个赛季要用多少棒球？可以说，这是个庞大的数字——足以让一头牛保持警觉。",
+          "takeaways": [
+            "每场职业棒球比赛使用100-120个棒球。",
+            "每场比赛大约要牺牲1头牛。",
+            "棒球的使用量有所增加；现在一旦球碰到地面就会被更换。"
+          ],
+          "trendLabel": "2.1K 赞"
         }
       }
     }
