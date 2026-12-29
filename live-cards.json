@@ -1,51 +1,8 @@
 {
-  "updatedAt": "2026-12-27T18:29:31+00:00",
+  "updatedAt": "2026-12-29T20:47:54+00:00",
   "cards": [
     {
-      "id": "reddit-1yuio5s",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "violet",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL that In 1957, a 47yr old Japanese man named Momofuku Ando lost everything to bankruptcy. A year later, he invented instant ramen in the wooden backyard shed of a rented house. Today, the world eats between 120 to 123 billion servings per year.",
-      "context": "From bankruptcy to billions of bowls: Momofuku Ando's journey to inventing instant ramen is a recipe for resilience.",
-      "takeaways": [
-        "Ando's funeral featured a space-themed decor, honoring his contribution to astronaut food.",
-        "He not only invented instant ramen but also the cup noodle concept.",
-        "His invention has played a crucial role in preventing starvation in some communities."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "23.2K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yuio5s/til_that_in_1957_a_47yr_old_japanese_man_named/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "我今天学到：1957年，47岁的日本人安藤百福因破产失去一切。一年后，他在租住房子的木制后院小屋里发明了方便面。如今，全球每年食用约1200亿到1230亿份方便面。",
-          "context": "从破产到数十亿碗：安藤百福发明方便面的旅程是韧性的经典范例。",
-          "takeaways": [
-            "安藤的葬礼以太空为主题，致敬他对宇航食品的贡献。",
-            "他不仅发明了方便面，还创造了杯面概念。",
-            "他的发明在一些社区中发挥了防止饥饿的关键作用。"
-          ],
-          "trendLabel": "23.2K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yueq3l",
+      "id": "reddit-1ywlcib",
       "lane": [
         "for-you",
         "everyone",
@@ -53,13 +10,56 @@
       ],
       "cardType": "community-insight",
       "theme": "ink",
-      "eyebrow": "r/AskReddit",
-      "headline": "What’s a secret about hollywood that is 100% true but it hasn’t come out?",
-      "context": "Hollywood secrets can be stranger than fiction, especially when studio executives are just as clueless as some of the actors.",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL that after the Bell telephone monopoly was broken up, all of the subsequent \"Baby Bells\" ended up re-merging into AT&T, Verizon and Lumen, with the exception of Cincinnati Bell, which stayed independent and provides telephone service to the Cincinnati area and the state of Hawaii.",
+      "context": "After breaking up the Bell monopoly, most spin-offs reunited, except Cincinnati Bell, which remains a quirky independent provider.",
       "takeaways": [
-        "Many studio executives lack actual filmmaking skills.",
-        "Divorce announcements often coincide with movie or album releases.",
-        "Some celebrities tip off paparazzi to stay in the spotlight."
+        "Cincinnati Bell's independence is a surprising twist in the Bell monopoly story.",
+        "Many remember the breakup of Ma' Bell, but few know its legacy.",
+        "Cincinnati Bell's local service options led to loyal customer choices."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "7.6K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1ywlcib/til_that_after_the_bell_telephone_monopoly_was/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "值得一提的是，贝尔电话垄断被打破后，所有后来的“婴儿贝尔”公司最终都重新合并为AT&T、Verizon和Lumen，除了辛辛那提贝尔，它保持独立，向辛辛那提地区和夏威夷州提供电话服务。",
+          "context": "在打破贝尔垄断后，大多数子公司重新合并，唯有辛辛那提贝尔保持独立，成为一个独特的服务提供商。",
+          "takeaways": [
+            "辛辛那提贝尔的独立性是贝尔垄断故事中的意外转折。",
+            "许多人记得Ma' Bell的解体，但很少有人了解它的遗产。",
+            "辛辛那提贝尔的本地服务选项促成了客户的忠诚选择。"
+          ],
+          "trendLabel": "7.6K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ywloji",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "violet",
+      "eyebrow": "r/AskReddit",
+      "headline": "People who work 9-5 and go to the gym in the morning, how do you do it?",
+      "context": "Ever wonder how morning gym-goers balance 9-5 jobs? Turns out, it’s all about sleep and discipline, not magic.",
+      "takeaways": [
+        "Prioritize sleep; without it, morning workouts are a lost cause.",
+        "Prepare the night before to streamline your morning routine.",
+        "Motivation might be absent, but the post-gym satisfaction is undeniable."
       ],
       "topics": [
         "askreddit"
@@ -67,28 +67,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "7.5K upvotes",
+      "trendLabel": "1.1K upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yueq3l/whats_a_secret_about_hollywood_that_is_100_true/"
+          "url": "https://reddit.com/r/AskReddit/comments/1ywloji/people_who_work_95_and_go_to_the_gym_in_the/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "好莱坞有哪些100%真实但未曝光的秘密？",
-          "context": "好莱坞的秘密比虚构的故事还要离奇，尤其是一些制片高管对电影制作一无所知。",
+          "headline": "早上去健身房的9-5上班族，你们是怎么做到的？",
+          "context": "想知道早上去健身的上班族是如何平衡9-5工作的？原来，这一切都与睡眠和纪律有关，而不是魔法。",
           "takeaways": [
-            "许多制片高管缺乏实际的电影制作技能。",
-            "离婚公告往往与电影或专辑发行同时发布。",
-            "一些名人会提前通知狗仔队以保持曝光率。"
+            "优先保证睡眠，没有它，早晨锻炼就没戏。",
+            "提前准备，以简化你的早晨例行程序。",
+            "动力可能缺失，但锻炼后的满足感是无可否认的。"
           ],
-          "trendLabel": "7.5K 赞"
+          "trendLabel": "1.1K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yu87br",
+      "id": "reddit-1ywgdu9",
       "lane": [
         "for-you",
         "everyone",
@@ -97,12 +97,12 @@
       "cardType": "local-trend",
       "theme": "lime",
       "eyebrow": "r/Dallas",
-      "headline": "Dallas Skyline for Christmas",
-      "context": "The Dallas skyline dazzles, but some skeptics question the glassy Trinity River—who knew reflections could stir such debate?",
+      "headline": "Arlington 12/29/26",
+      "context": "In a surprising twist, Arlington residents reflect on political changes while navigating the complexities of international relations.",
       "takeaways": [
-        "Dallas's skyline offers stunning views that often go unnoticed.",
-        "Locals are curious about the best spots to enjoy the skyline at night.",
-        "Some believe the Trinity River's appearance is too perfect to be true."
+        "Living in a blue state has become a source of pride for some.",
+        "Criticism of certain perspectives on solidarity with Cuba has surfaced.",
+        "Calls to avoid sensationalizing the unemployed in public discourse are growing."
       ],
       "topics": [
         "dallas"
@@ -110,69 +110,157 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "3.4K upvotes",
+      "trendLabel": "249 upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yu87br/dallas_skyline_for_christmas/"
+          "url": "https://reddit.com/r/Dallas/comments/1ywgdu9/arlington_122926/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "圣诞节的达拉斯天际线",
-          "context": "达拉斯的天际线令人惊艳，但一些怀疑者质疑如镜的三位一体河——反射竟能引发如此讨论？",
+          "headline": "阿灵顿 12/29/26",
+          "context": "在一个令人惊讶的转折中，阿灵顿居民反思政治变化，同时应对国际关系的复杂性。",
           "takeaways": [
-            "达拉斯的天际线提供的美景常常被忽视。",
-            "当地人对夜晚欣赏天际线的最佳地点充满好奇。",
-            "有些人认为三位一体河的外观过于完美，难以置信。"
+            "在蓝州生活已成为某些人的骄傲。",
+            "对某些关于古巴团结的观点的批评浮出水面。",
+            "避免在公共话语中渲染失业者的呼声日益增强。"
           ],
-          "trendLabel": "3.4K 赞"
+          "trendLabel": "249 赞"
         }
       }
     },
     {
-      "id": "reddit-1yuxzod",
+      "id": "reddit-1ywfzm4",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "coral",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT: When you buy anything with a warranty, take one photo of the receipt next to the serial number and email it to yourself with the product name in the subject line",
-      "context": "Forget about fading receipts; just snap a pic and email it to yourself for hassle-free warranty claims in the future.",
+      "theme": "lime",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL that when female peacock tarantulas reach sexual maturity at the age of 5 to 7 years, all their male peers are already long dead, having lived a full life with sexual maturity at one year and a natural death at the age of two years. The females have a lifespan of 10 to 18 years.",
+      "context": "Turns out, female peacock tarantulas are the true long-term relationship experts, while their male counterparts have a much shorter dating window.",
       "takeaways": [
-        "Saving photos to cloud storage with specific naming helps keep things organized.",
-        "Emailing yourself keeps warranty information easily searchable."
+        "Male peacock tarantulas mature quickly but have a short lifespan, unlike females.",
+        "This lifespan discrepancy helps prevent inbreeding among tarantulas.",
+        "Most male tarantulas stop eating after their final molt."
       ],
       "topics": [
-        "lifeprotips"
+        "todayilearned"
       ],
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "225 upvotes",
+      "trendLabel": "5.2K upvotes",
       "sources": [
         {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yuxzod/lpt_when_you_buy_anything_with_a_warranty_take/"
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1ywfzm4/til_that_when_female_peacock_tarantulas_reach/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "生活小贴士：购买任何带有保修的物品时，拍一张收据和序列号的照片并发送给自己。",
-          "context": "别再担心褪色的收据；只需拍张照片并发邮件给自己，未来保修索赔轻松搞定。",
+          "headline": "有趣的是，雌孔雀狼蛛在5到7岁时达到性成熟，而它们的雄性同伴早已去世。",
+          "context": "原来，雌孔雀狼蛛才是真正的长期关系专家，而它们的雄性同伴则有更短的交往时间。",
           "takeaways": [
-            "将照片保存在云存储中并使用特定命名有助于保持组织。",
-            "给自己发邮件使保修信息易于搜索。"
+            "雄性孔雀狼蛛快速成熟，但寿命短，雌性则相对较长。",
+            "这种寿命差异有助于防止狼蛛之间的近亲繁殖。",
+            "大多数雄性狼蛛在最后一次蜕皮后会停止进食。"
           ],
-          "trendLabel": "225 赞"
+          "trendLabel": "5.2K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yus1yh",
+      "id": "reddit-1ywiwzt",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "lime",
+      "eyebrow": "r/AskReddit",
+      "headline": "What something you started doing & the weight \"just\" fell off?",
+      "context": "Sometimes the simplest changes, like fixing your sleep schedule or cutting out alcohol, can lead to surprising weight loss results.",
+      "takeaways": [
+        "Fixing sleep schedules can have a major impact on weight.",
+        "Eating protein at breakfast and avoiding late-night snacks works better than detoxes.",
+        "Stopping alcohol and exercising boost confidence and aid weight loss."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "827 upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1ywiwzt/what_something_you_started_doing_the_weight_just/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "你开始做了什么，体重“就这样”掉了？",
+          "context": "有时候，最简单的改变，比如调整睡眠时间或戒酒，可能会带来意想不到的减重效果。",
+          "takeaways": [
+            "调整睡眠时间对体重影响很大。",
+            "早餐摄入足够的蛋白质，避免深夜零食效果胜过排毒。",
+            "戒酒和锻炼提升自信，帮助减重。"
+          ],
+          "trendLabel": "827 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ywmfa7",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "coral",
+      "eyebrow": "r/Dallas",
+      "headline": "Altercation at Dallas Mall.",
+      "context": "A holiday brawl at a Dallas mall turns chaotic, leaving one man face down and the police wondering what just happened.",
+      "takeaways": [
+        "A viral video gets a holiday twist, but it's not new.",
+        "Ignoring police instructions during a fight rarely ends well.",
+        "Tasers are apparently more popular than handcuffs in this situation."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "64 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1ywmfa7/altercation_at_dallas_mall/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "达拉斯购物中心的冲突",
+          "context": "达拉斯购物中心的一场节日斗殴变得混乱，一名男子面朝下，警察对此感到困惑。",
+          "takeaways": [
+            "一段病毒视频带来了节日的转折，但并不新鲜。",
+            "在打斗中无视警察的指示通常不会有好结果。",
+            "在这种情况下，电击枪显然比手铐更受欢迎。"
+          ],
+          "trendLabel": "64 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1ywpahi",
       "lane": [
         "for-you",
         "everyone",
@@ -181,12 +269,12 @@
       "cardType": "community-insight",
       "theme": "ocean",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL that the entirety of Jurassic Park III's script was rewritten less then five weeks before production began, when 18 million dollars had already been spent on the original version.",
-      "context": "Jurassic Park III's script underwent a major overhaul just weeks before filming, showcasing the high stakes of blockbuster filmmaking.",
+      "headline": "TIL During a firefight, a Barrett M107 rifle malfunctioned. The marine called customer service, where the armourer talked him through how to fix it. The Marine thanked him and went back to the battle.",
+      "context": "In the midst of battle, a marine turned to customer service for rifle repair—talk about a unique tech support experience.",
       "takeaways": [
-        "Some scenes from the original book were cut from earlier movies.",
-        "JP3 is seen as the last film to advance paleontological accuracy in the franchise.",
-        "Sam Neill passed on a role in Lord of the Rings for this film."
+        "Sometimes, the best fix is just a call away, even in combat.",
+        "Customer service can literally mean life or death in some situations.",
+        "Who knew a rifle malfunction could lead to a five-star review?"
       ],
       "topics": [
         "todayilearned"
@@ -194,42 +282,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "4.3K upvotes",
+      "trendLabel": "3K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yus1yh/til_that_the_entirety_of_jurassic_park_iiis/"
+          "url": "https://reddit.com/r/todayilearned/comments/1ywpahi/til_during_a_firefight_a_barrett_m107_rifle/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "我了解到《侏罗纪公园3》的剧本在开拍前不到五周被重写，原版剧本已花费了1800万美元。",
-          "context": "《侏罗纪公园3》的剧本在拍摄前几周经历了重大改动，凸显了好莱坞大片制作的高风险。",
+          "headline": "我知道了：在激烈的战斗中，一把巴雷特M107步枪出现故障，海军陆战队员拨打了客服电话，武器维修员指导他修理，随后他回到了战斗中。",
+          "context": "在战斗中，一名海军陆战队员拨打客服电话修理步枪，这真是独特的技术支持体验。",
           "takeaways": [
-            "一些来自原著的场景在早期电影中被删减。",
-            "《侏罗纪公园3》被视为该系列中最后一部提升古生物学准确性的电影。",
-            "山姆·尼尔放弃了《指环王》的角色来出演这部电影。"
+            "有时候，最好的解决办法就是拨打电话，即使在战斗中。",
+            "客服在某些情况下可能意味着生死。",
+            "谁能想到步枪故障会导致五星评价？"
           ],
-          "trendLabel": "4.3K 赞"
+          "trendLabel": "3K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yuucyu",
+      "id": "reddit-1ywlf02",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "lime",
+      "theme": "ink",
       "eyebrow": "r/AskReddit",
-      "headline": "What is a socially acceptable habit that is actually a huge red flag?",
-      "context": "Is your friend's late-night work habit actually a cry for help? Let's dive into some socially acceptable red flags.",
+      "headline": "What is the most severe under represented tragedy going on right now?",
+      "context": "While debates rage on social media, some tragedies remain tragically under the radar, like civil wars and the decline of teen job opportunities.",
       "takeaways": [
-        "Social media addiction often masks deeper issues and hinders real-life connections.",
-        "Bragging about honesty can just be a disguise for rudeness.",
-        "Late work hours may signal unhealthy work-life balance."
+        "The civil war in Sudan is a pressing and underreported crisis.",
+        "Myanmar is facing severe civil unrest with devastating consequences.",
+        "Teenagers are losing crucial job opportunities and life skills."
       ],
       "topics": [
         "askreddit"
@@ -237,41 +325,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "470 upvotes",
+      "trendLabel": "468 upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yuucyu/what_is_a_socially_acceptable_habit_that_is/"
+          "url": "https://reddit.com/r/AskReddit/comments/1ywlf02/what_is_the_most_severe_under_represented_tragedy/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "什么社会上看似可以接受的习惯实际上是巨大的红旗？",
-          "context": "你朋友的加班习惯真的只是工作努力吗？让我们深入探讨一些社会上可接受的红旗。",
+          "headline": "现在最严重的被低估的悲剧是什么？",
+          "context": "尽管社交媒体上争论不休，但一些悲剧仍然悲惨地被忽视，比如内战和青少年就业机会的减少。",
           "takeaways": [
-            "社交媒体成瘾常常掩盖更深层次的问题，妨碍真实生活的连接。",
-            "吹嘘诚实可能只是粗鲁的伪装。",
-            "加班可能意味着不健康的工作与生活平衡。"
+            "苏丹的内战是一个紧迫且被低估的危机。",
+            "缅甸面临严重的内乱，后果惨重。",
+            "青少年正在失去重要的工作机会和生活技能。"
           ],
-          "trendLabel": "470 赞"
+          "trendLabel": "468 赞"
         }
       }
     },
     {
-      "id": "reddit-1yurwcf",
+      "id": "reddit-1yw8w7o",
       "lane": [
         "for-you",
         "everyone",
         "dallas"
       ],
       "cardType": "local-trend",
-      "theme": "coral",
+      "theme": "gold",
       "eyebrow": "r/Dallas",
-      "headline": "Here are low- to no-cost domestic dating violence resources across North Texas, US",
-      "context": "Finding help shouldn't break the bank—these North Texas resources for domestic violence support are both affordable and vital.",
+      "headline": "DFW Events - 12/28/2026 to 01/03/2027",
+      "context": "New Year's festivities in DFW are plentiful—just make sure to save some energy for next week's concerts.",
       "takeaways": [
-        "Many appreciate the sharing of valuable resources.",
-        "Community awareness is crucial for those in need."
+        "More events are coming up in early January.",
+        "Concerts include Funky Good-Time Mondays and Big D & The Kids Table.",
+        "LAN enthusiasts are looking forward to the gathering."
       ],
       "topics": [
         "dallas"
@@ -279,82 +368,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "26 upvotes",
+      "trendLabel": "31 upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yurwcf/here_are_low_to_nocost_domestic_dating_violence/"
+          "url": "https://reddit.com/r/Dallas/comments/1yw8w7o/dfw_events_12282026_to_01032027/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "这里是德克萨斯州北部的低成本或无成本的家庭暴力资源",
-          "context": "寻找帮助不应该花费太多——这些德克萨斯州北部的家庭暴力支持资源既实惠又重要。",
+          "headline": "DFW活动 - 2026年12月28日至2027年1月3日",
+          "context": "达拉斯沃斯堡的庆祝新年活动丰富多彩，确保留点精力迎接下周的音乐会。",
           "takeaways": [
-            "很多人感激分享这些宝贵的资源。",
-            "提高社区意识对需要帮助的人至关重要。"
+            "一月初还有更多活动即将来临。",
+            "音乐会包括Funky Good-Time Mondays和Big D & The Kids Table。",
+            "LAN爱好者期待聚会。"
           ],
-          "trendLabel": "26 赞"
+          "trendLabel": "31 赞"
         }
       }
     },
     {
-      "id": "reddit-1yuxkxs",
+      "id": "reddit-1ywpdgl",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "coral",
-      "eyebrow": "r/LifeProTips",
-      "headline": "LPT: People with flat feet- put your insoles into a pair of slippers at home",
-      "context": "Ever wonder why standing feels harder than walking? Turns out, the secret might just be your lack of supportive footwear at home.",
-      "takeaways": [
-        "Slippers with insoles can provide much-needed support for flat feet.",
-        "Many people find relief from foot pain by avoiding being barefoot at home."
-      ],
-      "topics": [
-        "lifeprotips"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "53 upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yuxkxs/lpt_people_with_flat_feet_put_your_insoles_into_a/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "生活小贴士：平足的人在家里穿上带鞋垫的拖鞋",
-          "context": "是否曾想过为什么站着会比走路更累？原来，秘密可能就是你在家缺乏舒适的鞋子。",
-          "takeaways": [
-            "带鞋垫的拖鞋可以为平足提供所需的支持。",
-            "许多人发现不赤脚在家可以缓解脚部疼痛。"
-          ],
-          "trendLabel": "53 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yut4sz",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "lime",
+      "theme": "ocean",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL Buzz Aldrin reported that the Apollo 11 flag was blown over by the blast of the rocket exhaust during takeoff. As a result, subsequent crews placed the flags at greater distances from the Lunar module.",
-      "context": "Turns out the Apollo 11 flag had a bit too much excitement during liftoff, prompting future missions to rethink their flag placement strategy.",
+      "headline": "TIL that in Greek mythology, there was an all-male tribe called the Gargareans who lived near the Amazons and met with them for two months each spring to have children, keeping the boys while the Amazons raised the girls.",
+      "context": "Greek mythology introduces us to the Gargareans, an all-male tribe with a rather unique springtime parenting strategy.",
       "takeaways": [
-        "The Apollo 11 flags are likely bleached white by now.",
-        "Some users joke about Buzz Aldrin's driving skills.",
-        "Many people are surprised that six missions landed on the moon."
+        "The Gargareans were uncivilized but skilled in agriculture, earning them the title 'agrarian barbarian gargareans.'",
+        "This arrangement seems more rational than many other mythological tales.",
+        "There's untapped potential for Gargareans in modern fantasy, especially for those who appreciate a bit of beefcake."
       ],
       "topics": [
         "todayilearned"
@@ -362,66 +411,23 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "2.2K upvotes",
+      "trendLabel": "1.8K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yut4sz/til_buzz_aldrin_reported_that_the_apollo_11_flag/"
+          "url": "https://reddit.com/r/todayilearned/comments/1ywpdgl/til_that_in_greek_mythology_there_was_an_allmale/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我了解到巴兹·奥尔德林报告称阿波罗11号的旗帜在起飞时被火箭废气吹倒。",
-          "context": "原来阿波罗11号的旗帜在起飞时过于兴奋，促使后来的任务重新考虑旗帜的放置策略。",
+          "headline": "今天我学到：在希腊神话中，有一个名为Gargareans的全男性部落",
+          "context": "希腊神话为我们介绍了Gargareans，一个全男性部落，他们有一种相当独特的春季育儿策略。",
           "takeaways": [
-            "阿波罗11号的旗帜现在可能已经被晒成白色。",
-            "一些用户开玩笑说巴兹·奥尔德林的驾驶技术。",
-            "很多人对六次登月任务感到惊讶。"
+            "Gargareans虽然不文明，但在农业方面很有技能，因此被称为'农业野蛮人Gargareans'。",
+            "这种安排似乎比许多其他神话故事更合理。",
+            "Gargareans在现代奇幻中有潜在的开发空间，尤其适合欣赏健美身材的人。"
           ],
-          "trendLabel": "2.2K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yuwl10",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "lime",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL that Major League Baseball uses 240,000 baseballs per season.",
-      "context": "Ever wondered how many baseballs the MLB goes through in a season? Let's just say, it's a lot—enough to keep a cow on its toes.",
-      "takeaways": [
-        "The average MLB game uses 100-120 baseballs.",
-        "About 1 cow is sacrificed per baseball game.",
-        "Ball usage has increased; they now replace balls that touch the ground."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "2.1K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yuwl10/til_that_major_league_baseball_uses_240000/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "值得一提的是，职业棒球大联盟每个赛季使用24万个棒球。",
-          "context": "你有没有想过职业棒球大联盟一个赛季要用多少棒球？可以说，这是个庞大的数字——足以让一头牛保持警觉。",
-          "takeaways": [
-            "每场职业棒球比赛使用100-120个棒球。",
-            "每场比赛大约要牺牲1头牛。",
-            "棒球的使用量有所增加；现在一旦球碰到地面就会被更换。"
-          ],
-          "trendLabel": "2.1K 赞"
+          "trendLabel": "1.8K 赞"
         }
       }
     }
