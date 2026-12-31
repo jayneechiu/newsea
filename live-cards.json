@@ -1,51 +1,8 @@
 {
-  "updatedAt": "2026-12-29T20:47:54+00:00",
+  "updatedAt": "2026-12-31T20:32:41+00:00",
   "cards": [
     {
-      "id": "reddit-1ywlcib",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ink",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL that after the Bell telephone monopoly was broken up, all of the subsequent \"Baby Bells\" ended up re-merging into AT&T, Verizon and Lumen, with the exception of Cincinnati Bell, which stayed independent and provides telephone service to the Cincinnati area and the state of Hawaii.",
-      "context": "After breaking up the Bell monopoly, most spin-offs reunited, except Cincinnati Bell, which remains a quirky independent provider.",
-      "takeaways": [
-        "Cincinnati Bell's independence is a surprising twist in the Bell monopoly story.",
-        "Many remember the breakup of Ma' Bell, but few know its legacy.",
-        "Cincinnati Bell's local service options led to loyal customer choices."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "7.6K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ywlcib/til_that_after_the_bell_telephone_monopoly_was/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "值得一提的是，贝尔电话垄断被打破后，所有后来的“婴儿贝尔”公司最终都重新合并为AT&T、Verizon和Lumen，除了辛辛那提贝尔，它保持独立，向辛辛那提地区和夏威夷州提供电话服务。",
-          "context": "在打破贝尔垄断后，大多数子公司重新合并，唯有辛辛那提贝尔保持独立，成为一个独特的服务提供商。",
-          "takeaways": [
-            "辛辛那提贝尔的独立性是贝尔垄断故事中的意外转折。",
-            "许多人记得Ma' Bell的解体，但很少有人了解它的遗产。",
-            "辛辛那提贝尔的本地服务选项促成了客户的忠诚选择。"
-          ],
-          "trendLabel": "7.6K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ywloji",
+      "id": "reddit-1yya46d",
       "lane": [
         "for-you",
         "everyone",
@@ -53,99 +10,13 @@
       ],
       "cardType": "community-insight",
       "theme": "violet",
-      "eyebrow": "r/AskReddit",
-      "headline": "People who work 9-5 and go to the gym in the morning, how do you do it?",
-      "context": "Ever wonder how morning gym-goers balance 9-5 jobs? Turns out, it’s all about sleep and discipline, not magic.",
-      "takeaways": [
-        "Prioritize sleep; without it, morning workouts are a lost cause.",
-        "Prepare the night before to streamline your morning routine.",
-        "Motivation might be absent, but the post-gym satisfaction is undeniable."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "1.1K upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ywloji/people_who_work_95_and_go_to_the_gym_in_the/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "早上去健身房的9-5上班族，你们是怎么做到的？",
-          "context": "想知道早上去健身的上班族是如何平衡9-5工作的？原来，这一切都与睡眠和纪律有关，而不是魔法。",
-          "takeaways": [
-            "优先保证睡眠，没有它，早晨锻炼就没戏。",
-            "提前准备，以简化你的早晨例行程序。",
-            "动力可能缺失，但锻炼后的满足感是无可否认的。"
-          ],
-          "trendLabel": "1.1K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ywgdu9",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "lime",
-      "eyebrow": "r/Dallas",
-      "headline": "Arlington 12/29/26",
-      "context": "In a surprising twist, Arlington residents reflect on political changes while navigating the complexities of international relations.",
-      "takeaways": [
-        "Living in a blue state has become a source of pride for some.",
-        "Criticism of certain perspectives on solidarity with Cuba has surfaced.",
-        "Calls to avoid sensationalizing the unemployed in public discourse are growing."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "249 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1ywgdu9/arlington_122926/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "阿灵顿 12/29/26",
-          "context": "在一个令人惊讶的转折中，阿灵顿居民反思政治变化，同时应对国际关系的复杂性。",
-          "takeaways": [
-            "在蓝州生活已成为某些人的骄傲。",
-            "对某些关于古巴团结的观点的批评浮出水面。",
-            "避免在公共话语中渲染失业者的呼声日益增强。"
-          ],
-          "trendLabel": "249 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ywfzm4",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "lime",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL that when female peacock tarantulas reach sexual maturity at the age of 5 to 7 years, all their male peers are already long dead, having lived a full life with sexual maturity at one year and a natural death at the age of two years. The females have a lifespan of 10 to 18 years.",
-      "context": "Turns out, female peacock tarantulas are the true long-term relationship experts, while their male counterparts have a much shorter dating window.",
+      "headline": "TIL Hayden Christensen once got recognized by someone who was robbing his house. The burglar gave him his stuff back & apologized so Hayden let him have some clothes and a pair of shoes.",
+      "context": "Imagine robbing a house only to find Darth Vader asking for your shoes back. That's one way to make a life choice.",
       "takeaways": [
-        "Male peacock tarantulas mature quickly but have a short lifespan, unlike females.",
-        "This lifespan discrepancy helps prevent inbreeding among tarantulas.",
-        "Most male tarantulas stop eating after their final molt."
+        "Hayden's compassion shines through even in unusual circumstances.",
+        "The burglar's story is likely a popular one among his friends.",
+        "Regret can lead to unexpected kindness, but not always follow-through."
       ],
       "topics": [
         "todayilearned"
@@ -153,28 +24,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "5.2K upvotes",
+      "trendLabel": "9.4K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ywfzm4/til_that_when_female_peacock_tarantulas_reach/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yya46d/til_hayden_christensen_once_got_recognized_by/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "有趣的是，雌孔雀狼蛛在5到7岁时达到性成熟，而它们的雄性同伴早已去世。",
-          "context": "原来，雌孔雀狼蛛才是真正的长期关系专家，而它们的雄性同伴则有更短的交往时间。",
+          "headline": "今天我了解到海登·克里斯滕森曾被一名抢劫他家的人认出来",
+          "context": "想象一下，抢劫一所房子却发现达斯·维达在要回你的鞋子。这是一种选择人生的方式。",
           "takeaways": [
-            "雄性孔雀狼蛛快速成熟，但寿命短，雌性则相对较长。",
-            "这种寿命差异有助于防止狼蛛之间的近亲繁殖。",
-            "大多数雄性狼蛛在最后一次蜕皮后会停止进食。"
+            "海登在意外情况下体现了同情心。",
+            "抢劫者的故事很可能在他朋友中广为流传。",
+            "悔恨可能导致意想不到的善意，但未必总能兑现。"
           ],
-          "trendLabel": "5.2K 赞"
+          "trendLabel": "9.4K 赞"
         }
       }
     },
     {
-      "id": "reddit-1ywiwzt",
+      "id": "reddit-1yxypij",
       "lane": [
         "for-you",
         "everyone",
@@ -183,12 +54,12 @@
       "cardType": "community-insight",
       "theme": "lime",
       "eyebrow": "r/AskReddit",
-      "headline": "What something you started doing & the weight \"just\" fell off?",
-      "context": "Sometimes the simplest changes, like fixing your sleep schedule or cutting out alcohol, can lead to surprising weight loss results.",
+      "headline": "How are you fucked?",
+      "context": "Life has a way of piling on the challenges, from health battles to unexpected repairs, just in time for the holidays.",
       "takeaways": [
-        "Fixing sleep schedules can have a major impact on weight.",
-        "Eating protein at breakfast and avoiding late-night snacks works better than detoxes.",
-        "Stopping alcohol and exercising boost confidence and aid weight loss."
+        "Health issues can strike unexpectedly, complicating life further.",
+        "Job loss can come at the worst possible moments.",
+        "Sometimes, ignoring problems just leads to more expensive fixes."
       ],
       "topics": [
         "askreddit"
@@ -196,28 +67,200 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "827 upvotes",
+      "trendLabel": "4.1K upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ywiwzt/what_something_you_started_doing_the_weight_just/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yxypij/how_are_you_fucked/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "你开始做了什么，体重“就这样”掉了？",
-          "context": "有时候，最简单的改变，比如调整睡眠时间或戒酒，可能会带来意想不到的减重效果。",
+          "headline": "你怎么会被搞得一团糟？",
+          "context": "生活总是在关键时刻给我们带来挑战，从健康问题到意外的维修，节日气氛也难以掩盖。",
           "takeaways": [
-            "调整睡眠时间对体重影响很大。",
-            "早餐摄入足够的蛋白质，避免深夜零食效果胜过排毒。",
-            "戒酒和锻炼提升自信，帮助减重。"
+            "健康问题可能会在意想不到的时候出现，进一步复杂化生活。",
+            "失业可能会在最糟糕的时刻来临。",
+            "有时候，忽视问题只会导致更昂贵的修复。"
           ],
-          "trendLabel": "827 赞"
+          "trendLabel": "4.1K 赞"
         }
       }
     },
     {
-      "id": "reddit-1ywmfa7",
+      "id": "reddit-1yxz47t",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "coral",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: have something graduating in 2027? Grab cheap decor after New Years.",
+      "context": "Why pay full price for graduation decor when you can snag New Year's clearance? It's a party hack worth celebrating.",
+      "takeaways": [
+        "Clearance sales post-New Year offer great savings for graduation decor.",
+        "New Year's banners can double as graduation decorations.",
+        "Timing is key: buy early for the best deals."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "476 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yxz47t/lpt_have_something_graduating_in_2027_grab_cheap/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "生活小窍门：2027年毕业的朋友，过完新年后赶紧买便宜的装饰品",
+          "context": "为什么要为毕业装饰品支付全价，您可以在新年清仓时捡便宜货？这是一种值得庆祝的聚会技巧。",
+          "takeaways": [
+            "新年后的清仓销售为毕业装饰品提供了很大的节省。",
+            "新年横幅可以作为毕业装饰使用。",
+            "时机至关重要：提前购买以获得最佳优惠。"
+          ],
+          "trendLabel": "476 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yxxwos",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "ink",
+      "eyebrow": "r/Dallas",
+      "headline": "Found this male dog in East Dallas right off E Grand Ave, looking for owner or resources.",
+      "context": "A lost dog in East Dallas is stirring up community support—will he find a forever home or just a temporary foster?",
+      "takeaways": [
+        "Community members are eager to help find resources or a new home for the dog.",
+        "The dog is at risk of euthanasia, prompting urgent action from the finder.",
+        "Local rescues like Operation Kindness and Stray to Play are recommended for assistance."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "132 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1yxxwos/found_this_male_dog_in_east_dallas_right_off_e/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "在东达拉斯发现这只雄性狗，寻找主人或资源。",
+          "context": "一只丢失的狗在东达拉斯引发了社区的支持——它会找到一个永久的家还是一个临时的寄养呢？",
+          "takeaways": [
+            "社区成员渴望帮助寻找资源或新家。",
+            "这只狗面临安乐死的风险，促使寻找者采取紧急行动。",
+            "当地救助组织如Operation Kindness和Stray to Play被推荐寻求帮助。"
+          ],
+          "trendLabel": "132 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yy5a88",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ocean",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL after assassinating President Garfield in 1881, Charles J. Guiteau wrote to the new president, Chester A. Arthur, arguing he should be freed because he had elevated Arthur to the presidency and raised his salary from $8,000 to $50,000.",
+      "context": "Charles J. Guiteau believed his assassination of Garfield was a favor to Chester A. Arthur, raising the question of presidential gratitude.",
+      "takeaways": [
+        "The miniseries 'Death By Lightning' is worth watching for more on this story.",
+        "Guiteau's choice of a gun was influenced by his empty wallet.",
+        "With the right circumstances, even absurd logic could find a way."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "2.2K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yy5a88/til_after_assassinating_president_garfield_in/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "今天我了解到：在1881年刺杀加菲尔德总统后，查尔斯·J·吉特奥给新总统切斯特·A·阿瑟写信，认为自己应该被释放，因为他使阿瑟成为总统，并将他的工资从8000美元提高到50000美元。",
+          "context": "查尔斯·J·吉特奥认为刺杀加菲尔德是对切斯特·A·阿瑟的恩惠，这引发了对总统感激之情的思考。",
+          "takeaways": [
+            "迷你剧《死亡之雷》值得一看，了解更多这个故事。",
+            "吉特奥选择手枪是因为口袋空空。",
+            "在合适的情况下，甚至荒谬的逻辑也有可能找到出路。"
+          ],
+          "trendLabel": "2.2K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yy5w9m",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ocean",
+      "eyebrow": "r/AskReddit",
+      "headline": "IT / Tech Support of Reddit: Is the \"younger generations don't know how basic computers work (files, folders, troubleshooting)\" thing actually real? What's the wildest example you've seen?",
+      "context": "Do younger generations really struggle with basic computer skills, or is it just an exaggeration? IT support has some eye-opening examples.",
+      "takeaways": [
+        "Many young adults can't find downloaded files or use basic shortcuts.",
+        "New programmers often know coding but lack basic computer knowledge.",
+        "Even middle school students can struggle with simple instructions."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1.6K upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yy5w9m/it_tech_support_of_reddit_is_the_younger/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "IT / 技术支持: 年轻人真的不知道基本的电脑操作吗？你见过最离谱的例子是什么？",
+          "context": "年轻一代真的在基本电脑技能上有困难，还是只是夸大其词？IT支持提供了一些发人深省的例子。",
+          "takeaways": [
+            "许多年轻人无法找到下载的文件或使用基本快捷键。",
+            "新程序员通常懂编码，但缺乏基本电脑知识。",
+            "甚至中学生在简单指令上也会感到困惑。"
+          ],
+          "trendLabel": "1.6K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yy2pkr",
       "lane": [
         "for-you",
         "everyone",
@@ -226,12 +269,11 @@
       "cardType": "local-trend",
       "theme": "coral",
       "eyebrow": "r/Dallas",
-      "headline": "Altercation at Dallas Mall.",
-      "context": "A holiday brawl at a Dallas mall turns chaotic, leaving one man face down and the police wondering what just happened.",
+      "headline": "Expanded hours now provided at the Fort Worth Public Library's Northwest Library. The Open Access program gives eligible library cardholders additional hours to visit Northwest Library in Fort Worth.",
+      "context": "Fort Worth Public Library expands access, but don't plan a late-night read on holidays—those doors stay locked.",
       "takeaways": [
-        "A viral video gets a holiday twist, but it's not new.",
-        "Ignoring police instructions during a fight rarely ends well.",
-        "Tasers are apparently more popular than handcuffs in this situation."
+        "Open Access allows cardholders extra hours at Northwest Library.",
+        "Library holidays mean no access under the Open Access program."
       ],
       "topics": [
         "dallas"
@@ -239,42 +281,41 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "64 upvotes",
+      "trendLabel": "17 upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1ywmfa7/altercation_at_dallas_mall/"
+          "url": "https://reddit.com/r/Dallas/comments/1yy2pkr/expanded_hours_now_provided_at_the_fort_worth/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "达拉斯购物中心的冲突",
-          "context": "达拉斯购物中心的一场节日斗殴变得混乱，一名男子面朝下，警察对此感到困惑。",
+          "headline": "沃斯堡公共图书馆西北图书馆现在提供扩展开放时间",
+          "context": "沃斯堡公共图书馆扩大开放时间，但节假日别指望晚上读书——那扇门可打不开。",
           "takeaways": [
-            "一段病毒视频带来了节日的转折，但并不新鲜。",
-            "在打斗中无视警察的指示通常不会有好结果。",
-            "在这种情况下，电击枪显然比手铐更受欢迎。"
+            "开放访问让持卡人可以在西北图书馆享受额外开放时间。",
+            "节假日则无法使用开放访问计划。"
           ],
-          "trendLabel": "64 赞"
+          "trendLabel": "17 赞"
         }
       }
     },
     {
-      "id": "reddit-1ywpahi",
+      "id": "reddit-1yy4abk",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "ocean",
+      "theme": "gold",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL During a firefight, a Barrett M107 rifle malfunctioned. The marine called customer service, where the armourer talked him through how to fix it. The Marine thanked him and went back to the battle.",
-      "context": "In the midst of battle, a marine turned to customer service for rifle repair—talk about a unique tech support experience.",
+      "headline": "TIL a 2019 Danish study tested whether \"blondes have more fun\" on a waterslide and found no evidence of it. The 21 researchers included 10 blondes, 9 non-blondes, and 2 with \"missing data (bald).\"",
+      "context": "A Danish study on waterslides humorously explores whether hair color influences fun, leaving us all wondering about the true science of enjoyment.",
       "takeaways": [
-        "Sometimes, the best fix is just a call away, even in combat.",
-        "Customer service can literally mean life or death in some situations.",
-        "Who knew a rifle malfunction could lead to a five-star review?"
+        "The study's funding might just be an excuse for a water park day.",
+        "Non-blondes seemed confused about the fun hypothesis.",
+        "Updating hair color to 'missing data' is a clever twist."
       ],
       "topics": [
         "todayilearned"
@@ -282,42 +323,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "3K upvotes",
+      "trendLabel": "1.7K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ywpahi/til_during_a_firefight_a_barrett_m107_rifle/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yy4abk/til_a_2019_danish_study_tested_whether_blondes/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "我知道了：在激烈的战斗中，一把巴雷特M107步枪出现故障，海军陆战队员拨打了客服电话，武器维修员指导他修理，随后他回到了战斗中。",
-          "context": "在战斗中，一名海军陆战队员拨打客服电话修理步枪，这真是独特的技术支持体验。",
+          "headline": "今天我学到：2019年一项丹麦研究测试了金发是否更有乐趣，并未发现证据。",
+          "context": "一项丹麦的滑水研究幽默地探索了发色是否影响乐趣，让我们都在思考享受的真正科学。",
           "takeaways": [
-            "有时候，最好的解决办法就是拨打电话，即使在战斗中。",
-            "客服在某些情况下可能意味着生死。",
-            "谁能想到步枪故障会导致五星评价？"
+            "这项研究的资金可能只是去水上乐园的借口。",
+            "非金发的人似乎对乐趣假设感到困惑。",
+            "将发色更新为'缺失数据'是个聪明的点子。"
           ],
-          "trendLabel": "3K 赞"
+          "trendLabel": "1.7K 赞"
         }
       }
     },
     {
-      "id": "reddit-1ywlf02",
+      "id": "reddit-1yy7157",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "ink",
+      "theme": "gold",
       "eyebrow": "r/AskReddit",
-      "headline": "What is the most severe under represented tragedy going on right now?",
-      "context": "While debates rage on social media, some tragedies remain tragically under the radar, like civil wars and the decline of teen job opportunities.",
+      "headline": "What's a discontinued product you'd immediately buy again if it returned?",
+      "context": "Some discontinued treats still linger in our memories, begging for a triumphant return to grocery store shelves.",
       "takeaways": [
-        "The civil war in Sudan is a pressing and underreported crisis.",
-        "Myanmar is facing severe civil unrest with devastating consequences.",
-        "Teenagers are losing crucial job opportunities and life skills."
+        "Nostalgia fuels a desire for classic products like Jello Pudding Pops and original Herbal Essence shampoo.",
+        "Many crave ice cream cakes and unique candies that have vanished from store aisles.",
+        "Fast food enthusiasts miss nostalgic items like Taco Bell's original Double Decker taco."
       ],
       "topics": [
         "askreddit"
@@ -325,85 +366,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "468 upvotes",
+      "trendLabel": "807 upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1ywlf02/what_is_the_most_severe_under_represented_tragedy/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yy7157/whats_a_discontinued_product_youd_immediately_buy/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "现在最严重的被低估的悲剧是什么？",
-          "context": "尽管社交媒体上争论不休，但一些悲剧仍然悲惨地被忽视，比如内战和青少年就业机会的减少。",
+          "headline": "你会立即再次购买的停产产品是什么？",
+          "context": "一些停产的美味仍在我们的记忆中徘徊，渴望重新回到超市货架上。",
           "takeaways": [
-            "苏丹的内战是一个紧迫且被低估的危机。",
-            "缅甸面临严重的内乱，后果惨重。",
-            "青少年正在失去重要的工作机会和生活技能。"
+            "怀旧情绪驱动着人们对经典产品的渴望，如果冻布丁冰棒和原版的Herbal Essence洗发水。",
+            "许多人渴望那些已经消失在商店货架上的冰淇淋蛋糕和独特糖果。",
+            "快餐爱好者怀念像塔可钟的原版双层塔可这样的怀旧产品。"
           ],
-          "trendLabel": "468 赞"
+          "trendLabel": "807 赞"
         }
       }
     },
     {
-      "id": "reddit-1yw8w7o",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "gold",
-      "eyebrow": "r/Dallas",
-      "headline": "DFW Events - 12/28/2026 to 01/03/2027",
-      "context": "New Year's festivities in DFW are plentiful—just make sure to save some energy for next week's concerts.",
-      "takeaways": [
-        "More events are coming up in early January.",
-        "Concerts include Funky Good-Time Mondays and Big D & The Kids Table.",
-        "LAN enthusiasts are looking forward to the gathering."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "31 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yw8w7o/dfw_events_12282026_to_01032027/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "DFW活动 - 2026年12月28日至2027年1月3日",
-          "context": "达拉斯沃斯堡的庆祝新年活动丰富多彩，确保留点精力迎接下周的音乐会。",
-          "takeaways": [
-            "一月初还有更多活动即将来临。",
-            "音乐会包括Funky Good-Time Mondays和Big D & The Kids Table。",
-            "LAN爱好者期待聚会。"
-          ],
-          "trendLabel": "31 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1ywpdgl",
+      "id": "reddit-1yybk4q",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "ocean",
+      "theme": "violet",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL that in Greek mythology, there was an all-male tribe called the Gargareans who lived near the Amazons and met with them for two months each spring to have children, keeping the boys while the Amazons raised the girls.",
-      "context": "Greek mythology introduces us to the Gargareans, an all-male tribe with a rather unique springtime parenting strategy.",
+      "headline": "TIL in 2001, in an effort to protect children from ultraviolet rays, California passed a law giving students the right to wear hats outside at school. The law overturned parts of dress codes in some school districts.",
+      "context": "In California, it took a law for kids to wear hats outside, proving that sometimes, common sense needs a little legal nudging.",
       "takeaways": [
-        "The Gargareans were uncivilized but skilled in agriculture, earning them the title 'agrarian barbarian gargareans.'",
-        "This arrangement seems more rational than many other mythological tales.",
-        "There's untapped potential for Gargareans in modern fantasy, especially for those who appreciate a bit of beefcake."
+        "The sun's intensity in California can be dangerously high, especially in Western states.",
+        "Some schools had strict dress codes that banned hats, complicating sun protection.",
+        "It's surprising that a law was necessary for such a simple health measure."
       ],
       "topics": [
         "todayilearned"
@@ -411,23 +409,23 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "1.8K upvotes",
+      "trendLabel": "892 upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1ywpdgl/til_that_in_greek_mythology_there_was_an_allmale/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yybk4q/til_in_2001_in_an_effort_to_protect_children_from/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我学到：在希腊神话中，有一个名为Gargareans的全男性部落",
-          "context": "希腊神话为我们介绍了Gargareans，一个全男性部落，他们有一种相当独特的春季育儿策略。",
+          "headline": "我了解到在2001年，加利福尼亚州通过了一项法律，允许学生在学校外戴帽子以保护儿童免受紫外线伤害。",
+          "context": "在加利福尼亚州，孩子们戴帽子需要法律支持，这证明有时常识也需要一点法律推动。",
           "takeaways": [
-            "Gargareans虽然不文明，但在农业方面很有技能，因此被称为'农业野蛮人Gargareans'。",
-            "这种安排似乎比许多其他神话故事更合理。",
-            "Gargareans在现代奇幻中有潜在的开发空间，尤其适合欣赏健美身材的人。"
+            "加州阳光强烈，尤其是在西部州，可能危害健康。",
+            "一些学校有严格的着装规定，禁止戴帽子，增加了防晒难度。",
+            "令人惊讶的是，为如此简单的健康措施竟需立法。"
           ],
-          "trendLabel": "1.8K 赞"
+          "trendLabel": "892 赞"
         }
       }
     }
