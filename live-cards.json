@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T20:32:41+00:00",
+  "updatedAt": "2027-01-01T20:52:40+00:00",
   "cards": [
     {
-      "id": "reddit-1yya46d",
+      "id": "reddit-1yys2as",
       "lane": [
         "for-you",
         "everyone",
@@ -11,12 +11,12 @@
       "cardType": "community-insight",
       "theme": "violet",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL Hayden Christensen once got recognized by someone who was robbing his house. The burglar gave him his stuff back & apologized so Hayden let him have some clothes and a pair of shoes.",
-      "context": "Imagine robbing a house only to find Darth Vader asking for your shoes back. That's one way to make a life choice.",
+      "headline": "TIL that after Polynesian seafarers reached Samoa and Tonga, they paused for nearly 2,000 years, before a megadrought and changing wind patterns likely prompted them to rapidly settle Hawaii and New Zealand.",
+      "context": "Polynesian seafarers paused in paradise for nearly 2,000 years, only to be nudged by the weather to explore further.",
       "takeaways": [
-        "Hayden's compassion shines through even in unusual circumstances.",
-        "The burglar's story is likely a popular one among his friends.",
-        "Regret can lead to unexpected kindness, but not always follow-through."
+        "The 'Long Pause' explains the 2,000-year migration halt in Samoa and Tonga.",
+        "Changing weather patterns eventually motivated the Polynesians to seek new islands.",
+        "Genetic evidence suggests pre-Columbian contact between Polynesians and South America."
       ],
       "topics": [
         "todayilearned"
@@ -24,28 +24,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "9.4K upvotes",
+      "trendLabel": "13.8K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yya46d/til_hayden_christensen_once_got_recognized_by/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yys2as/til_that_after_polynesian_seafarers_reached_samoa/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "今天我了解到海登·克里斯滕森曾被一名抢劫他家的人认出来",
-          "context": "想象一下，抢劫一所房子却发现达斯·维达在要回你的鞋子。这是一种选择人生的方式。",
+          "headline": "我今天学到：波利尼西亚海员到达萨摩亚和汤加后，暂停了近2000年，直到大干旱和气候变化促使他们迅速定居夏威夷和新西兰。",
+          "context": "波利尼西亚海员在天堂般的环境中停留了近2000年，最终因天气变化而被促使去探索新的岛屿。",
           "takeaways": [
-            "海登在意外情况下体现了同情心。",
-            "抢劫者的故事很可能在他朋友中广为流传。",
-            "悔恨可能导致意想不到的善意，但未必总能兑现。"
+            "‘长暂停’解释了萨摩亚和汤加近2000年的迁移停滞。",
+            "气候变化最终促使波利尼西亚人寻找新的岛屿。",
+            "基因证据表明波利尼西亚人与南美之间可能存在前哥伦布时期的接触。"
           ],
-          "trendLabel": "9.4K 赞"
+          "trendLabel": "13.8K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yxypij",
+      "id": "reddit-1yymah3",
       "lane": [
         "for-you",
         "everyone",
@@ -54,12 +54,12 @@
       "cardType": "community-insight",
       "theme": "lime",
       "eyebrow": "r/AskReddit",
-      "headline": "How are you fucked?",
-      "context": "Life has a way of piling on the challenges, from health battles to unexpected repairs, just in time for the holidays.",
+      "headline": "What is a 'boring' adult purchase that genuinely improved your daily quality of life?",
+      "context": "Sometimes the most mundane purchases can turn your daily drudgery into a surprisingly pleasant experience—who knew a pillow could change your life?",
       "takeaways": [
-        "Health issues can strike unexpectedly, complicating life further.",
-        "Job loss can come at the worst possible moments.",
-        "Sometimes, ignoring problems just leads to more expensive fixes."
+        "Investing in quality kitchenware enhances cooking experiences.",
+        "A good pillow can significantly improve sleep quality.",
+        "Innovative lighting can transform your home atmosphere."
       ],
       "topics": [
         "askreddit"
@@ -67,42 +67,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "4.1K upvotes",
+      "trendLabel": "4K upvotes",
       "sources": [
         {
           "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yxypij/how_are_you_fucked/"
+          "url": "https://reddit.com/r/AskReddit/comments/1yymah3/what_is_a_boring_adult_purchase_that_genuinely/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "你怎么会被搞得一团糟？",
-          "context": "生活总是在关键时刻给我们带来挑战，从健康问题到意外的维修，节日气氛也难以掩盖。",
+          "headline": "什么是让你生活质量真正提升的“无聊”成人购物？",
+          "context": "有时候，最平凡的购物可以让你的日常生活变得意外愉快——谁能想到一个枕头可以改变你的生活？",
           "takeaways": [
-            "健康问题可能会在意想不到的时候出现，进一步复杂化生活。",
-            "失业可能会在最糟糕的时刻来临。",
-            "有时候，忽视问题只会导致更昂贵的修复。"
+            "投资高品质厨具能提升烹饪体验。",
+            "一个好的枕头能显著改善睡眠质量。",
+            "创新的照明可以改变家庭氛围。"
           ],
-          "trendLabel": "4.1K 赞"
+          "trendLabel": "4K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yxz47t",
+      "id": "reddit-1yyi1wl",
       "lane": [
         "for-you",
         "everyone",
         "other-worlds"
       ],
       "cardType": "community-insight",
-      "theme": "coral",
+      "theme": "lime",
       "eyebrow": "r/LifeProTips",
-      "headline": "LPT: have something graduating in 2027? Grab cheap decor after New Years.",
-      "context": "Why pay full price for graduation decor when you can snag New Year's clearance? It's a party hack worth celebrating.",
+      "headline": "LPT: new gym goers- ignore all those memes/videos about the gym being crowded",
+      "context": "New gym-goers, don't let viral memes scare you off; we actually want you around for the long haul.",
       "takeaways": [
-        "Clearance sales post-New Year offer great savings for graduation decor.",
-        "New Year's banners can double as graduation decorations.",
-        "Timing is key: buy early for the best deals."
+        "Headphones are your friend; enjoy your music without disturbing others.",
+        "Don't hesitate to ask for help; gym enthusiasts love sharing their knowledge.",
+        "Start with diet and walking before diving into the gym scene."
       ],
       "topics": [
         "lifeprotips"
@@ -110,170 +110,42 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "476 upvotes",
-      "sources": [
-        {
-          "label": "r/LifeProTips thread",
-          "url": "https://reddit.com/r/LifeProTips/comments/1yxz47t/lpt_have_something_graduating_in_2027_grab_cheap/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "生活小窍门：2027年毕业的朋友，过完新年后赶紧买便宜的装饰品",
-          "context": "为什么要为毕业装饰品支付全价，您可以在新年清仓时捡便宜货？这是一种值得庆祝的聚会技巧。",
-          "takeaways": [
-            "新年后的清仓销售为毕业装饰品提供了很大的节省。",
-            "新年横幅可以作为毕业装饰使用。",
-            "时机至关重要：提前购买以获得最佳优惠。"
-          ],
-          "trendLabel": "476 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yxxwos",
-      "lane": [
-        "for-you",
-        "everyone",
-        "dallas"
-      ],
-      "cardType": "local-trend",
-      "theme": "ink",
-      "eyebrow": "r/Dallas",
-      "headline": "Found this male dog in East Dallas right off E Grand Ave, looking for owner or resources.",
-      "context": "A lost dog in East Dallas is stirring up community support—will he find a forever home or just a temporary foster?",
-      "takeaways": [
-        "Community members are eager to help find resources or a new home for the dog.",
-        "The dog is at risk of euthanasia, prompting urgent action from the finder.",
-        "Local rescues like Operation Kindness and Stray to Play are recommended for assistance."
-      ],
-      "topics": [
-        "dallas"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "132 upvotes",
-      "sources": [
-        {
-          "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yxxwos/found_this_male_dog_in_east_dallas_right_off_e/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "在东达拉斯发现这只雄性狗，寻找主人或资源。",
-          "context": "一只丢失的狗在东达拉斯引发了社区的支持——它会找到一个永久的家还是一个临时的寄养呢？",
-          "takeaways": [
-            "社区成员渴望帮助寻找资源或新家。",
-            "这只狗面临安乐死的风险，促使寻找者采取紧急行动。",
-            "当地救助组织如Operation Kindness和Stray to Play被推荐寻求帮助。"
-          ],
-          "trendLabel": "132 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yy5a88",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ocean",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL after assassinating President Garfield in 1881, Charles J. Guiteau wrote to the new president, Chester A. Arthur, arguing he should be freed because he had elevated Arthur to the presidency and raised his salary from $8,000 to $50,000.",
-      "context": "Charles J. Guiteau believed his assassination of Garfield was a favor to Chester A. Arthur, raising the question of presidential gratitude.",
-      "takeaways": [
-        "The miniseries 'Death By Lightning' is worth watching for more on this story.",
-        "Guiteau's choice of a gun was influenced by his empty wallet.",
-        "With the right circumstances, even absurd logic could find a way."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "2.2K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yy5a88/til_after_assassinating_president_garfield_in/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "今天我了解到：在1881年刺杀加菲尔德总统后，查尔斯·J·吉特奥给新总统切斯特·A·阿瑟写信，认为自己应该被释放，因为他使阿瑟成为总统，并将他的工资从8000美元提高到50000美元。",
-          "context": "查尔斯·J·吉特奥认为刺杀加菲尔德是对切斯特·A·阿瑟的恩惠，这引发了对总统感激之情的思考。",
-          "takeaways": [
-            "迷你剧《死亡之雷》值得一看，了解更多这个故事。",
-            "吉特奥选择手枪是因为口袋空空。",
-            "在合适的情况下，甚至荒谬的逻辑也有可能找到出路。"
-          ],
-          "trendLabel": "2.2K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yy5w9m",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "ocean",
-      "eyebrow": "r/AskReddit",
-      "headline": "IT / Tech Support of Reddit: Is the \"younger generations don't know how basic computers work (files, folders, troubleshooting)\" thing actually real? What's the wildest example you've seen?",
-      "context": "Do younger generations really struggle with basic computer skills, or is it just an exaggeration? IT support has some eye-opening examples.",
-      "takeaways": [
-        "Many young adults can't find downloaded files or use basic shortcuts.",
-        "New programmers often know coding but lack basic computer knowledge.",
-        "Even middle school students can struggle with simple instructions."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
       "trendLabel": "1.6K upvotes",
       "sources": [
         {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yy5w9m/it_tech_support_of_reddit_is_the_younger/"
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yyi1wl/lpt_new_gym_goers_ignore_all_those_memesvideos/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "IT / 技术支持: 年轻人真的不知道基本的电脑操作吗？你见过最离谱的例子是什么？",
-          "context": "年轻一代真的在基本电脑技能上有困难，还是只是夸大其词？IT支持提供了一些发人深省的例子。",
+          "headline": "生活小贴士：新健身者——忽略那些关于健身房拥挤的恶搞视频",
+          "context": "新健身者们，不要让病毒式的恶搞视频吓跑你；我们实际上希望你能长期在这里。",
           "takeaways": [
-            "许多年轻人无法找到下载的文件或使用基本快捷键。",
-            "新程序员通常懂编码，但缺乏基本电脑知识。",
-            "甚至中学生在简单指令上也会感到困惑。"
+            "耳机是你的好朋友；享受音乐，同时不打扰他人。",
+            "不要犹豫问问题；健身爱好者喜欢分享知识。",
+            "先从饮食和步行开始，再深入健身房。"
           ],
           "trendLabel": "1.6K 赞"
         }
       }
     },
     {
-      "id": "reddit-1yy2pkr",
+      "id": "reddit-1yypjtw",
       "lane": [
         "for-you",
         "everyone",
         "dallas"
       ],
       "cardType": "local-trend",
-      "theme": "coral",
+      "theme": "ocean",
       "eyebrow": "r/Dallas",
-      "headline": "Expanded hours now provided at the Fort Worth Public Library's Northwest Library. The Open Access program gives eligible library cardholders additional hours to visit Northwest Library in Fort Worth.",
-      "context": "Fort Worth Public Library expands access, but don't plan a late-night read on holidays—those doors stay locked.",
+      "headline": "New Year Same Dallas",
+      "context": "A New Year's mishap in Dallas reminds us that some traditions are best left unbroken, even if the parking situation isn't ideal.",
       "takeaways": [
-        "Open Access allows cardholders extra hours at Northwest Library.",
-        "Library holidays mean no access under the Open Access program."
+        "The 2027 in the background adds an ironic touch to the chaos.",
+        "Some commenters are glad to avoid the scene altogether.",
+        "No significant traffic issues reported after the initial incident."
       ],
       "topics": [
         "dallas"
@@ -281,113 +153,28 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "17 upvotes",
+      "trendLabel": "903 upvotes",
       "sources": [
         {
           "label": "r/Dallas thread",
-          "url": "https://reddit.com/r/Dallas/comments/1yy2pkr/expanded_hours_now_provided_at_the_fort_worth/"
+          "url": "https://reddit.com/r/Dallas/comments/1yypjtw/new_year_same_dallas/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "沃斯堡公共图书馆西北图书馆现在提供扩展开放时间",
-          "context": "沃斯堡公共图书馆扩大开放时间，但节假日别指望晚上读书——那扇门可打不开。",
+          "headline": "新年同样的达拉斯",
+          "context": "达拉斯的新年混乱提醒我们，有些传统最好保持不变，即使停车情况不理想。",
           "takeaways": [
-            "开放访问让持卡人可以在西北图书馆享受额外开放时间。",
-            "节假日则无法使用开放访问计划。"
+            "背景中的2027为混乱增添了讽刺的色彩。",
+            "一些评论者很高兴能避免现场。",
+            "事件发生后未报告重大交通问题。"
           ],
-          "trendLabel": "17 赞"
+          "trendLabel": "903 赞"
         }
       }
     },
     {
-      "id": "reddit-1yy4abk",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "gold",
-      "eyebrow": "r/todayilearned",
-      "headline": "TIL a 2019 Danish study tested whether \"blondes have more fun\" on a waterslide and found no evidence of it. The 21 researchers included 10 blondes, 9 non-blondes, and 2 with \"missing data (bald).\"",
-      "context": "A Danish study on waterslides humorously explores whether hair color influences fun, leaving us all wondering about the true science of enjoyment.",
-      "takeaways": [
-        "The study's funding might just be an excuse for a water park day.",
-        "Non-blondes seemed confused about the fun hypothesis.",
-        "Updating hair color to 'missing data' is a clever twist."
-      ],
-      "topics": [
-        "todayilearned"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "1.7K upvotes",
-      "sources": [
-        {
-          "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yy4abk/til_a_2019_danish_study_tested_whether_blondes/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "今天我学到：2019年一项丹麦研究测试了金发是否更有乐趣，并未发现证据。",
-          "context": "一项丹麦的滑水研究幽默地探索了发色是否影响乐趣，让我们都在思考享受的真正科学。",
-          "takeaways": [
-            "这项研究的资金可能只是去水上乐园的借口。",
-            "非金发的人似乎对乐趣假设感到困惑。",
-            "将发色更新为'缺失数据'是个聪明的点子。"
-          ],
-          "trendLabel": "1.7K 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yy7157",
-      "lane": [
-        "for-you",
-        "everyone",
-        "other-worlds"
-      ],
-      "cardType": "community-insight",
-      "theme": "gold",
-      "eyebrow": "r/AskReddit",
-      "headline": "What's a discontinued product you'd immediately buy again if it returned?",
-      "context": "Some discontinued treats still linger in our memories, begging for a triumphant return to grocery store shelves.",
-      "takeaways": [
-        "Nostalgia fuels a desire for classic products like Jello Pudding Pops and original Herbal Essence shampoo.",
-        "Many crave ice cream cakes and unique candies that have vanished from store aisles.",
-        "Fast food enthusiasts miss nostalgic items like Taco Bell's original Double Decker taco."
-      ],
-      "topics": [
-        "askreddit"
-      ],
-      "audience": "Everyone",
-      "sourceCount": 1,
-      "communityCount": 1,
-      "trendLabel": "807 upvotes",
-      "sources": [
-        {
-          "label": "r/AskReddit thread",
-          "url": "https://reddit.com/r/AskReddit/comments/1yy7157/whats_a_discontinued_product_youd_immediately_buy/"
-        }
-      ],
-      "i18n": {
-        "zh": {
-          "headline": "你会立即再次购买的停产产品是什么？",
-          "context": "一些停产的美味仍在我们的记忆中徘徊，渴望重新回到超市货架上。",
-          "takeaways": [
-            "怀旧情绪驱动着人们对经典产品的渴望，如果冻布丁冰棒和原版的Herbal Essence洗发水。",
-            "许多人渴望那些已经消失在商店货架上的冰淇淋蛋糕和独特糖果。",
-            "快餐爱好者怀念像塔可钟的原版双层塔可这样的怀旧产品。"
-          ],
-          "trendLabel": "807 赞"
-        }
-      }
-    },
-    {
-      "id": "reddit-1yybk4q",
+      "id": "reddit-1yywjyh",
       "lane": [
         "for-you",
         "everyone",
@@ -396,12 +183,12 @@
       "cardType": "community-insight",
       "theme": "violet",
       "eyebrow": "r/todayilearned",
-      "headline": "TIL in 2001, in an effort to protect children from ultraviolet rays, California passed a law giving students the right to wear hats outside at school. The law overturned parts of dress codes in some school districts.",
-      "context": "In California, it took a law for kids to wear hats outside, proving that sometimes, common sense needs a little legal nudging.",
+      "headline": "TIL Bessie Coleman, the first African-American woman and first Native American to hold a pilot's license, had to learn French in Chicago and move to Paris to get it because American flight schools of the time admitted neither women nor black people.",
+      "context": "Bessie Coleman learned French and moved to Paris just to become a pilot—talk about going the extra mile, or in her case, the extra ocean.",
       "takeaways": [
-        "The sun's intensity in California can be dangerously high, especially in Western states.",
-        "Some schools had strict dress codes that banned hats, complicating sun protection.",
-        "It's surprising that a law was necessary for such a simple health measure."
+        "O'Hare Airport features a road named after Bessie Coleman.",
+        "Mae Jemison honored Coleman by bringing her photo into space.",
+        "Both racism and misogyny limit opportunities based on unjust birthright assumptions."
       ],
       "topics": [
         "todayilearned"
@@ -409,23 +196,324 @@
       "audience": "Everyone",
       "sourceCount": 1,
       "communityCount": 1,
-      "trendLabel": "892 upvotes",
+      "trendLabel": "11.6K upvotes",
       "sources": [
         {
           "label": "r/todayilearned thread",
-          "url": "https://reddit.com/r/todayilearned/comments/1yybk4q/til_in_2001_in_an_effort_to_protect_children_from/"
+          "url": "https://reddit.com/r/todayilearned/comments/1yywjyh/til_bessie_coleman_the_first_africanamerican/"
         }
       ],
       "i18n": {
         "zh": {
-          "headline": "我了解到在2001年，加利福尼亚州通过了一项法律，允许学生在学校外戴帽子以保护儿童免受紫外线伤害。",
-          "context": "在加利福尼亚州，孩子们戴帽子需要法律支持，这证明有时常识也需要一点法律推动。",
+          "headline": "今天我学到了：贝西·科尔曼是第一位获得飞行执照的非洲裔美国女性和第一位土著美国人。",
+          "context": "贝西·科尔曼为了成为飞行员，学习法语并搬到巴黎，真是走了一条不寻常的路。",
           "takeaways": [
-            "加州阳光强烈，尤其是在西部州，可能危害健康。",
-            "一些学校有严格的着装规定，禁止戴帽子，增加了防晒难度。",
-            "令人惊讶的是，为如此简单的健康措施竟需立法。"
+            "芝加哥奥黑尔国际机场有一条以贝西·科尔曼命名的道路。",
+            "梅·杰米森在太空任务中带上了科尔曼的照片以示敬意。",
+            "种族主义和厌女主义都基于不公正的出生权假设，限制机会。"
           ],
-          "trendLabel": "892 赞"
+          "trendLabel": "11.6K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yyu38u",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "gold",
+      "eyebrow": "r/AskReddit",
+      "headline": "People who's 2027 is already off to a bad start, what happened?",
+      "context": "2027 is off to a rough start for many, with life serving up its usual challenges, from health crises to job losses.",
+      "takeaways": [
+        "Many are facing severe health issues, both personally and with loved ones.",
+        "Job loss during the holidays can add to the stress of life’s challenges.",
+        "Pet loss is hitting hard for those navigating tough times."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "2K upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yyu38u/people_whos_2027_is_already_off_to_a_bad_start/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "2027年已经开始不顺，发生了什么？",
+          "context": "2027年对许多人来说开局不佳，生活继续带来各种挑战，从健康危机到失业。",
+          "takeaways": [
+            "许多人面临严重的健康问题，无论是自己还是亲人。",
+            "节日期间失业会加重生活挑战的压力。",
+            "宠物的离世让那些经历艰难时刻的人感到痛苦。"
+          ],
+          "trendLabel": "2K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yynsoc",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "coral",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: The fastest path to achieve your goals is to find mentors and actually do what they suggest",
+      "context": "Finding a mentor can be a fast track to achieving your goals, but it might not be as straightforward as asking outright.",
+      "takeaways": [
+        "Mentorship often develops naturally over time rather than through direct requests.",
+        "Building a relationship before asking for mentorship can feel more comfortable.",
+        "Some people may struggle to find mentors in large, political workplaces."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1K upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yynsoc/lpt_the_fastest_path_to_achieve_your_goals_is_to/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "LPT: 实现目标的最快途径是找到导师并实际执行他们的建议",
+          "context": "找到导师可以快速实现目标，但这可能并不像直接请求那样简单。",
+          "takeaways": [
+            "导师关系通常是随着时间的推移自然发展，而不是直接请求的结果。",
+            "在请求导师之前建立关系会让人感觉更自在。",
+            "一些人可能会在大型政治化工作场所中难以找到导师。"
+          ],
+          "trendLabel": "1K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yyyqzg",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "ink",
+      "eyebrow": "r/Dallas",
+      "headline": "2026 was DFW's hottest year ever",
+      "context": "In 2026, DFW decided to crank up the heat, leaving records in the dust and residents longing for cooler days.",
+      "takeaways": [
+        "The new temperature record surpassed the old one by 1.4 degrees F, a significant change.",
+        "Current weather patterns show a dry and warm winter, compounding the heat issue.",
+        "Historical summers, like in 1902, might have been even less bearable."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "202 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1yyyqzg/2026_was_dfws_hottest_year_ever/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "2026年达拉斯-沃斯堡地区创下历史最高气温",
+          "context": "在2026年，达拉斯-沃斯堡地区决定调高温度，留下了记录在尘埃中，居民们渴望凉爽的日子。",
+          "takeaways": [
+            "新的气温记录比旧记录高出1.4华氏度，变化相当显著。",
+            "当前的天气模式显示冬季干燥且温暖，进一步加剧了高温问题。",
+            "历史上的夏季，例如1902年，可能更难以忍受。"
+          ],
+          "trendLabel": "202 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yyxjvg",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "violet",
+      "eyebrow": "r/todayilearned",
+      "headline": "TIL that McDonald's sells roughly 4,500 burgers a minute. That’s 270,000 burgers an hour, 6.48 million burgers per day, or over 2.36 billion per year.",
+      "context": "McDonald's serves burgers at a staggering rate, but can you imagine the sheer volume of cows required for that feast?",
+      "takeaways": [
+        "Selling a trillion burgers would take over 400 years.",
+        "Remember when McDonald's proudly displayed their total burger sales?",
+        "6.5 million daily burgers only translate to 2.4 billion annually."
+      ],
+      "topics": [
+        "todayilearned"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "2.9K upvotes",
+      "sources": [
+        {
+          "label": "r/todayilearned thread",
+          "url": "https://reddit.com/r/todayilearned/comments/1yyxjvg/til_that_mcdonalds_sells_roughly_4500_burgers_a/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "有趣的是，麦当劳每分钟大约售出4500个汉堡。每小时270,000个，每天648万，每年超过23.6亿。",
+          "context": "麦当劳的汉堡销量让人震惊，但你能想象需要多少头牛来满足这个需求吗？",
+          "takeaways": [
+            "卖到一万亿个汉堡需要超过400年。",
+            "记得麦当劳曾自豪地展示他们的汉堡销售总数吗？",
+            "每天648万汉堡一年仅相当于24亿个。"
+          ],
+          "trendLabel": "2.9K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yywzhv",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ocean",
+      "eyebrow": "r/AskReddit",
+      "headline": "What do you not buy anymore because the price went up too much?",
+      "context": "Inflation strikes again, leaving soda lovers and concertgoers alike questioning their spending choices.",
+      "takeaways": [
+        "Soda prices have skyrocketed, making it hard to justify a 12-pack purchase.",
+        "Computer parts are now a luxury rather than a necessity for many.",
+        "Concert tickets have become too expensive, diminishing the joy of live music."
+      ],
+      "topics": [
+        "askreddit"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "1.5K upvotes",
+      "sources": [
+        {
+          "label": "r/AskReddit thread",
+          "url": "https://reddit.com/r/AskReddit/comments/1yywzhv/what_do_you_not_buy_anymore_because_the_price/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "因为价格上涨，你不再购买什么？",
+          "context": "通货膨胀再次袭来，让爱喝汽水和看演唱会的人们开始反思自己的消费选择。",
+          "takeaways": [
+            "汽水价格飙升，让人难以再为一打的购买付出。",
+            "电脑配件现在成了奢侈品，而不是许多人所需的必需品。",
+            "演唱会门票变得过于昂贵，减弱了现场音乐的乐趣。"
+          ],
+          "trendLabel": "1.5K 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yz1syf",
+      "lane": [
+        "for-you",
+        "everyone",
+        "other-worlds"
+      ],
+      "cardType": "community-insight",
+      "theme": "ink",
+      "eyebrow": "r/LifeProTips",
+      "headline": "LPT: When your real estate agent says \"it's an easy fix\" it's not",
+      "context": "When your agent claims a fix is easy, brace yourself for a weekend project and a possible contractor bill shock.",
+      "takeaways": [
+        "Choose a real estate agent you can trust.",
+        "If it's truly an easy fix, the sellers would have handled it.",
+        "What seems like a minor issue can escalate quickly."
+      ],
+      "topics": [
+        "lifeprotips"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "544 upvotes",
+      "sources": [
+        {
+          "label": "r/LifeProTips thread",
+          "url": "https://reddit.com/r/LifeProTips/comments/1yz1syf/lpt_when_your_real_estate_agent_says_its_an_easy/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "生活小贴士：当你的房地产经纪人说“这很简单”时，通常不是",
+          "context": "当你的经纪人声称修理很简单时，准备好迎接一个周末的项目和可能的承包商账单冲击。",
+          "takeaways": [
+            "选择一个你可以信任的房地产经纪人。",
+            "如果确实是个简单的修理，卖家早就解决了。",
+            "看似小问题可能会迅速升级。"
+          ],
+          "trendLabel": "544 赞"
+        }
+      }
+    },
+    {
+      "id": "reddit-1yynf04",
+      "lane": [
+        "for-you",
+        "everyone",
+        "dallas"
+      ],
+      "cardType": "local-trend",
+      "theme": "gold",
+      "eyebrow": "r/Dallas",
+      "headline": "Freedom Friday Post",
+      "context": "It's Freedom Friday in Dallas, where virtually anything goes—just don’t mention the weather, we all know it’s unpredictable.",
+      "takeaways": [
+        "Users are excited to share unconventional topics today.",
+        "There's a mix of local news and personal updates.",
+        "Some users are promoting local events and businesses."
+      ],
+      "topics": [
+        "dallas"
+      ],
+      "audience": "Everyone",
+      "sourceCount": 1,
+      "communityCount": 1,
+      "trendLabel": "3 upvotes",
+      "sources": [
+        {
+          "label": "r/Dallas thread",
+          "url": "https://reddit.com/r/Dallas/comments/1yynf04/freedom_friday_post/"
+        }
+      ],
+      "i18n": {
+        "zh": {
+          "headline": "自由星期五发帖",
+          "context": "在达拉斯的自由星期五，几乎任何话题都可以讨论——只要别提天气，我们都知道它多变。",
+          "takeaways": [
+            "用户们很高兴能分享非常规话题。",
+            "这里有本地新闻和个人动态的混合。",
+            "一些用户在宣传本地活动和商业。"
+          ],
+          "trendLabel": "3 赞"
         }
       }
     }
